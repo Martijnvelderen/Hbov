@@ -7,9 +7,8 @@ on:
 permissions: { contents: read, pages: write, id-token: write }
 concurrency: { group: pages, cancel-in-progress: true }
 jobs:
-  publiceer:
+  bouw:
     runs-on: ubuntu-latest
-    environment: { name: github-pages, url: '${{ steps.pages.outputs.page_url }}' }
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -18,5 +17,11 @@ jobs:
       - run: npm run build
       - uses: actions/upload-pages-artifact@v5
         with: { path: dist }
+  # Een aparte taak: direct na het uploaden vindt GitHub het pakket soms nog niet.
+  publiceer:
+    needs: bouw
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: '${{ steps.pages.outputs.page_url }}' }
+    steps:
       - id: pages
         uses: actions/deploy-pages@v5
