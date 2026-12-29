@@ -19,7 +19,7 @@ export default defineConfig(({ mode }) => ({
     manifest: {
       name: app.naam, short_name: app.korteNaam, description: app.ondertitel, lang: 'nl', display: 'standalone', start_url: './', scope: './',
       background_color: '#fbf3e7', theme_color: '#fbf3e7',
-      icons: [{ src: 'icoon-192.png', sizes: '192x192', type: 'image/png' }, { src: 'icoon-512.png', sizes: '512x512', type: 'image/png' }, { src: 'icoon-maskable.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' }],
+      icons: [{ src: 'klopt-192.png', sizes: '192x192', type: 'image/png' }, { src: 'klopt-512.png', sizes: '512x512', type: 'image/png' }, { src: 'klopt-maskable.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' }],
     },
   })])],
 }))
