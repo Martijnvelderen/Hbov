@@ -16,7 +16,7 @@ In Chromium op 375 pixels en 1280 pixels: alle drie de spellen uitgespeeld, fout
 ### Nog niet getest of nog niet af
 - Niet getest op een echte iPhone of Android-telefoon, en niet in Safari.
 - Geluid is niet beluisterd.
-- De code is nog niet online gezet; installeren op de telefoon kan pas daarna.
+- De code staat op GitHub. Het webadres werkt pas als GitHub Pages is aangezet (Settings > Pages > Source: GitHub Actions).
 - Niveaus vrijspelen en de instaptoets komen zodra er een thema met twee niveaus is. De 80%-teller werkt al.
 
 ## Fase 2 tot en met 7
