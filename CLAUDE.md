@@ -40,4 +40,4 @@ Leerspel voor de hbo-v (Avans Breda, start september 2027). De gebruiker is geen
 - Nooit alleen kleur als signaal. Knoppen minstens 44 pixels hoog. Licht en donker. Animaties en geluid kunnen uit.
 - Fouten kosten niets. Een gemiste dag zet de reeks nooit terug.
 - Verander je het opslagformaat, zorg dan dat oude voortgang en back-ups blijven werken.
-- Updates lopen via `src/update.ts`: bij openen en hervatten kijkt de app naar een nieuwe versie, en nooit tijdens een spel wordt er herladen. `skipWaiting` en `clientsClaim` in `vite.config.ts` zijn daarvoor nodig.
+- Updates lopen via `src/update.ts` en `public/sw-hulp.js` (vervangt een geopende oude versie): bij openen en hervatten kijkt de app naar een nieuwe versie, en nooit tijdens een spel wordt er herladen. `skipWaiting` en `clientsClaim` in `vite.config.ts` zijn daarvoor nodig.

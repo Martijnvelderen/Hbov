@@ -13,6 +13,7 @@ export function startUpdates() {
   if (!import.meta.env.PROD || import.meta.env.MODE === 'voorproef' || !('serviceWorker' in navigator)) return
   const hadAl = !!navigator.serviceWorker.controller // bij de allereerste keer openen is er niets te vernieuwen
   navigator.serviceWorker.addEventListener('controllerchange', () => { if (hadAl) { wacht = true; herlaad() } })
+  navigator.serviceWorker.addEventListener('message', e => { if (e.data === 'ben-je-nieuw') e.ports[0]?.postMessage(true) }) // zie public/sw-hulp.js
   addEventListener('hashchange', herlaad)
   navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' }).then(r => { reg = r }, e => console.error('Offline gebruik lukt niet', e))
   // Een app op het beginscherm wordt vaak alleen hervat, niet opnieuw geladen. Kijk dan ook.

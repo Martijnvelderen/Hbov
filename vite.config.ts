@@ -15,7 +15,7 @@ export default defineConfig(({ mode }) => ({
   plugins: [react(), naam, ...(mode === 'voorproef' ? [viteSingleFile()] : [VitePWA({
     registerType: 'autoUpdate',
     injectRegister: false, // zie src/update.ts
-    workbox: { globPatterns: ['**/*.{js,css,html,svg,png,woff2}'], cleanupOutdatedCaches: true, skipWaiting: true, clientsClaim: true },
+    workbox: { globPatterns: ['**/*.{js,css,html,svg,png,woff2}'], cleanupOutdatedCaches: true, importScripts: ['sw-hulp.js'], skipWaiting: true, clientsClaim: true },
     manifest: {
       name: app.naam, short_name: app.korteNaam, description: app.ondertitel, lang: 'nl', display: 'standalone', start_url: './', scope: './',
       background_color: '#fbf3e7', theme_color: '#fbf3e7',
