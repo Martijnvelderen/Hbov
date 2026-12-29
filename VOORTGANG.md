@@ -16,7 +16,7 @@ In Chromium op 375 pixels en 1280 pixels: alle drie de spellen uitgespeeld, fout
 ### Nog niet getest of nog niet af
 - Niet getest op een echte iPhone of Android-telefoon, en niet in Safari.
 - Geluid is niet beluisterd.
-- De code staat op GitHub. Het webadres werkt pas als GitHub Pages is aangezet (Settings > Pages > Source: GitHub Actions).
+- Online op https://martijnvelderen.github.io/Hbov/. Elke wijziging op `main` wordt vanzelf gepubliceerd.
 - Niveaus vrijspelen en de instaptoets komen zodra er een thema met twee niveaus is. De 80%-teller werkt al.
 
 ## Fase 2 tot en met 7
@@ -28,3 +28,4 @@ Nog niet begonnen. Fase 2 is: rekenen compleet (14 onderdelen, 6 spelvormen).
 - Op de foutenlijst staat wat je de laatste keer fout had. Goed gemaakt is eraf.
 - Kaartenrace telt een term fout als de eerste poging niet klopt.
 - "Speelniveau" (XP) heet anders dan "niveau 0 tot en met 4" (leerstof), om verwarring te voorkomen.
+- De app heette eerst ZusterQuest, met een otter. Op verzoek vervangen: nu "Klopt", met een hart op gympen (Klop) en een hart met vinkje als icoon.

@@ -4,13 +4,13 @@ import type { BronT } from '../inhoud/schema'
 import { useWinkel } from '../opslag/winkel'
 import { ga } from '../route'
 import { Icoon } from './Icoon'
-import { Otter } from './Otter'
+import { Mascotte } from './Mascotte'
 
 export const Later = () => <span className="later"><Icoon naam="klok" maat={14} /> Komt later</span>
 export const Balk = ({ nu, doel, label }: { nu: number; doel: number; label: string }) => <div className="balk" role="progressbar" aria-label={label} aria-valuenow={nu} aria-valuemin={0} aria-valuemax={doel}><i style={{ width: `${Math.min(100, (nu / doel) * 100)}%` }} /></div>
 export const Terug = ({ pad, naam }: { pad: string; naam: string }) => <a className="terug" href={`#/${pad}`}><Icoon naam="terug" maat={20} /> {naam}</a>
 export const Leermiddel = () => <p className="leermiddel">{app.disclaimer}</p>
-export const Leeg = ({ titel, tekst, knop, pad }: { titel: string; tekst: string; knop?: string; pad?: string }) => <section className="leeg"><Otter maat={88} /><h2>{titel}</h2><p>{tekst}</p>{knop && <button className="knop" onClick={() => ga(pad!)}>{knop}</button>}</section>
+export const Leeg = ({ titel, tekst, knop, pad }: { titel: string; tekst: string; knop?: string; pad?: string }) => <section className="leeg"><Mascotte maat={88} /><h2>{titel}</h2><p>{tekst}</p>{knop && <button className="knop" onClick={() => ga(pad!)}>{knop}</button>}</section>
 export const datumNl = (d: string) => d.split('-').reverse().map(Number).join('-')
 export const Bron = ({ x }: { x: { bron: BronT; controledatum: string; status: string } }) => <p className="bron">Bron: <a href={x.bron.url} target="_blank" rel="noreferrer">{x.bron.naam}</a>, opgezocht op {datumNl(x.controledatum)}. Status: <b>{x.status}</b></p>
 
@@ -30,7 +30,7 @@ export function Klaar({ goed, totaal, terug, opnieuw, children }: { goed: number
   const { profiel } = useWinkel(), sterk = goed >= totaal * 0.8
   return (
     <section className="klaar">
-      <Otter stemming={sterk ? 'juicht' : 'blij'} maat={profiel.instellingen.animaties ? 136 : 128} />
+      <Mascotte stemming={sterk ? 'juicht' : 'blij'} maat={profiel.instellingen.animaties ? 136 : 128} />
       <h1>{goed === totaal ? 'Alles goed!' : sterk ? 'Sterk gedaan!' : 'Klaar, goed geoefend!'}</h1>
       <p><b>{goed} van {totaal}</b> in één keer goed. Je krijgt {goed * 10 + (totaal - goed) * 2} XP.{goed < totaal && ' Wat fout ging, staat op je foutenlijst.'}</p>
       {children}
@@ -41,5 +41,5 @@ export function Klaar({ goed, totaal, terug, opnieuw, children }: { goed: number
   )
 }
 export function Uitleg({ alineas, onthoud, knop, klaar }: { alineas: string[]; onthoud: string; knop: string; klaar: () => void }) {
-  return <section className="uitleg"><Otter stemming="denkt" maat={84} />{alineas.map(x => <p key={x}>{x}</p>)}<p className="onthoud"><Icoon naam="lamp" /> <span><b>Onthoud:</b> {onthoud}</span></p><button className="knop groot" onClick={klaar}>{knop}</button></section>
+  return <section className="uitleg"><Mascotte stemming="denkt" maat={84} />{alineas.map(x => <p key={x}>{x}</p>)}<p className="onthoud"><Icoon naam="lamp" /> <span><b>Onthoud:</b> {onthoud}</span></p><button className="knop groot" onClick={klaar}>{knop}</button></section>
 }

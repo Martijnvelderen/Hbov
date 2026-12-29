@@ -3,7 +3,7 @@ import { foutenVan, isSom, MISSIE, missieVan, rangVan, reeksVan, xpVan } from '.
 import { useWinkel } from '../opslag/winkel'
 import { ga } from '../route'
 import { Icoon } from '../ui/Icoon'
-import { Otter } from '../ui/Otter'
+import { Mascotte } from '../ui/Mascotte'
 import { Balk, Leermiddel } from '../ui/ui'
 
 const SPELNAAM: Record<string, string> = { woordlab: 'Woordlab', kaartenrace: 'Kaartenrace', stap: 'Stap voor Stap' }
@@ -22,7 +22,7 @@ export function Home() {
     <>
       <header className="welkom">
         <div><p className="merkje">{app.naam}</p><h1>{m.klaar ? 'Missie binnen!' : nieuw ? 'Welkom! Zullen we beginnen?' : 'Fijn dat je er bent'}</h1><p>{nieuw ? `Ik ben ${app.mascotte}. Samen maken we van moeilijke woorden en sommen kleine stukjes.` : m.klaar ? 'Je bent klaar voor vandaag. Meer mag, maar hoeft niet.' : 'Vijf minuten is genoeg voor vandaag.'}</p></div>
-        <Otter stemming={m.klaar ? 'juicht' : 'blij'} maat={124} />
+        <Mascotte stemming={m.klaar ? 'juicht' : 'blij'} maat={124} />
       </header>
       <button className="verder" onClick={() => ga(verder.pad)}><span><b>{nieuw ? 'Begin hier' : 'Ga verder'}</b><small>{verder.tekst}</small></span><Icoon naam="terug" maat={28} /></button>
       <section className="kaart missie">
