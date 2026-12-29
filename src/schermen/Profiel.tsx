@@ -2,6 +2,7 @@ import { useRef, useState } from 'react'
 import { app, onderdelen, themas } from '../inhoud'
 import { badgesVan, dagVan, rangVan, reeksVan, score, xpVan } from '../opslag/model'
 import { leesBackup, maakBackup, useWinkel, wijzigInstelling, zetBackup } from '../opslag/winkel'
+import { useUpdateTekst, versie, zoekUpdate } from '../update'
 import { Icoon } from '../ui/Icoon'
 import { Balk, datumNl, Schakelaar, Segment } from '../ui/ui'
 
@@ -21,6 +22,10 @@ function Backup() {
     {klaar && <div className="melding" role="alert"><p>Deze back-up is van {datumNl(klaar.gemaakt.slice(0, 10))} en bevat {klaar.antwoorden.length} antwoorden. Je huidige voortgang ({antwoorden.length} antwoorden) wordt vervangen.</p><div className="duo-knop"><button className="knop" onClick={() => zetBackup(klaar).then(() => zetBericht('Je voortgang is teruggezet.'), () => zetBericht('Terugzetten lukte niet. Er is niets veranderd.')).finally(() => zetKlaar(null))}>Vervangen</button><button className="knop licht" onClick={() => zetKlaar(null)}>Niet doen</button></div></div>}
     {bericht && <p role="status"><b>{bericht}</b></p>}</section>
 }
+function Versie() {
+  const tekst = useUpdateTekst()
+  return <><p className="zacht">Versie van {versie}</p><button className="knop licht" onClick={zoekUpdate}>Zoek naar een nieuwe versie</button>{tekst && <p role="status"><b>{tekst}</b></p>}</>
+}
 export function Profiel() {
   const { antwoorden: a, profiel: p } = useWinkel(), i = p.instellingen, xp = xpVan(a, p), r = rangVan(xp)
   const rijen = [...themas.filter(t => t.niveaus.some(n => n.status === 'speelbaar')).map(t => [t.naam, score(a.filter(x => x.thema === t.id))] as const), ...onderdelen.filter(o => o.status === 'speelbaar').map(o => [`Rekenen: ${o.naam}`, score(a.filter(x => x.item.startsWith(`som:${o.id}:`)))] as const)]
@@ -32,5 +37,5 @@ export function Profiel() {
       <Schakelaar label="Animaties" aan={i.animaties} zet={animaties => wijzigInstelling({ animaties })} /><Schakelaar label="Geluid" aan={i.geluid} zet={geluid => wijzigInstelling({ geluid })} />
       <Schakelaar label="Klok in Kaartenrace" uitleg="Te laat zijn kost nooit iets" aan={i.klok} zet={klok => wijzigInstelling({ klok })} /><Schakelaar label="Rekenmachine bij sommen" uitleg="Zet uit om hoofdrekenen te oefenen" aan={i.rekenmachine} zet={rekenmachine => wijzigInstelling({ rekenmachine })} /></section>
     <Backup />
-    <section className="kaart"><h2>Over deze app</h2><p><b>{app.disclaimer}</b></p><p>{app.nietOfficieel} Middelen in sommen zijn verzonnen. Alle lesstof heeft nu de status "concept": nog niet door een mens gecontroleerd.</p><p>Geen account, geen advertenties en geen tracking.</p></section></>
+    <section className="kaart"><h2>Over deze app</h2><p><b>{app.disclaimer}</b></p><p>{app.nietOfficieel} Middelen in sommen zijn verzonnen. Alle lesstof heeft nu de status "concept": nog niet door een mens gecontroleerd.</p><p>Geen account, geen advertenties en geen tracking.</p><Versie /></section></>
 }

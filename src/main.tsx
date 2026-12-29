@@ -5,5 +5,7 @@ import './stijl.css'
 import { createRoot } from 'react-dom/client'
 import { App } from './App'
 import { start } from './opslag/winkel'
+import { startUpdates } from './update'
 start()
+startUpdates()
 createRoot(document.getElementById('root')!).render(<App />)
