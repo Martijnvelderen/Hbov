@@ -1,0 +1,89 @@
+{
+  "lessen": [
+    {
+      "id": "tempo",
+      "titel": "Te veel, te weinig, te snel",
+      "niveau": 0,
+      "uitleg": [
+        "Veel medische woorden zijn bouwpakketjes. Ken je de stukjes, dan kun je een nieuw woord vaak zelf ontcijferen.",
+        "Het eerste stukje zegt vaak hoe iets gaat. Hyper is te veel of te hoog, hypo is te weinig of te laag. Brady is traag, tachy is snel.",
+        "Daarna komt waar het over gaat. Cardie is het hart. Dus brady + cardie = trage hartslag."
+      ],
+      "onthoud": "Hypo zit laag, hyper zit hoog.",
+      "status": "concept",
+      "controledatum": "2026-12-29",
+      "bron": {
+        "naam": "MedlinePlus: Word Parts and What They Mean",
+        "url": "https://medlineplus.gov/appendixa.html"
+      }
+    },
+    {
+      "id": "klachten",
+      "titel": "Klachten en toestanden",
+      "niveau": 0,
+      "uitleg": [
+        "Dys betekent dat iets moeilijk of gestoord gaat. A of an betekent zonder, of te weinig.",
+        "Het laatste stukje vertelt wat er niet goed gaat. Pneu is ademhaling, fagie is slikken, fonie is stem en fasie is taal.",
+        "Zo is dys + pneu benauwdheid, en dys + fagie moeite met slikken."
+      ],
+      "onthoud": "Dys is moeizaam, a of an is zonder.",
+      "status": "concept",
+      "controledatum": "2026-12-29",
+      "bron": {
+        "naam": "MedlinePlus: Word Parts and What They Mean",
+        "url": "https://medlineplus.gov/appendixa.html"
+      }
+    },
+    {
+      "id": "ontsteking1",
+      "titel": "Ontstekingen, deel 1",
+      "niveau": 0,
+      "uitleg": [
+        "Eindigt een woord op -itis? Dan gaat het meestal om een ontsteking.",
+        "Het stuk ervoor vertelt waar. Cyst is blaas, hepat is lever, artr is gewricht, dermat is huid en ot is oor.",
+        "Je leest zo'n woord dus van achter naar voren: hepat + itis = ontsteking van de lever."
+      ],
+      "onthoud": "-itis is ontsteking. Wat ervoor staat, is de plek.",
+      "status": "concept",
+      "controledatum": "2026-12-29",
+      "bron": {
+        "naam": "MedlinePlus: Word Parts and What They Mean",
+        "url": "https://medlineplus.gov/appendixa.html"
+      }
+    },
+    {
+      "id": "ontsteking2",
+      "titel": "Ontstekingen, deel 2, en bloed",
+      "niveau": 0,
+      "uitleg": [
+        "We gaan door met -itis: mening zijn de hersenvliezen, rhin is de neus en mast is de borst.",
+        "Hemat betekent bloed. Met -urie erachter zit het bloed in de urine.",
+        "-oom staat voor een zwelling of gezwel. Dat hoeft geen kanker te zijn: een lipoom is een vetbultje."
+      ],
+      "onthoud": "Hemat is bloed, hepat is lever.",
+      "status": "concept",
+      "controledatum": "2026-12-29",
+      "bron": {
+        "naam": "MedlinePlus: Word Parts and What They Mean",
+        "url": "https://medlineplus.gov/appendixa.html"
+      }
+    },
+    {
+      "id": "kijken",
+      "titel": "Kijken, vastleggen en weghalen",
+      "niveau": 0,
+      "uitleg": [
+        "Drie eindstukjes vertellen wat een arts gaat doen.",
+        "-scopie is kijken met een instrument, -grafie is een beeld vastleggen en -ectomie is weghalen.",
+        "Vooraan staat weer de plek: gastro is maag, artro is gewricht en cyst of cysto is blaas."
+      ],
+      "onthoud": "Scopie kijkt, grafie legt vast, ectomie haalt weg.",
+      "status": "concept",
+      "controledatum": "2026-12-29",
+      "bron": {
+        "naam": "MedlinePlus: Word Parts and What They Mean",
+        "url": "https://medlineplus.gov/appendixa.html"
+      }
+    }
+  ]
+}

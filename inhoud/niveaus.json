@@ -1,0 +1,29 @@
+{
+  "niveaus": [
+    {
+      "nummer": 0,
+      "naam": "Snuffelstage",
+      "kort": "Vóór de start"
+    },
+    {
+      "nummer": 1,
+      "naam": "Jaar 1: Basis",
+      "kort": "Jaar 1"
+    },
+    {
+      "nummer": 2,
+      "naam": "Jaar 2: Verdieping",
+      "kort": "Jaar 2"
+    },
+    {
+      "nummer": 3,
+      "naam": "Jaar 3: Complexe zorg",
+      "kort": "Jaar 3"
+    },
+    {
+      "nummer": 4,
+      "naam": "Jaar 4: Bijna verpleegkundige",
+      "kort": "Jaar 4"
+    }
+  ]
+}

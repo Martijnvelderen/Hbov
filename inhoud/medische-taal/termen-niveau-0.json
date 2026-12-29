@@ -1,0 +1,692 @@
+{
+  "thema": "medische-taal",
+  "niveau": 0,
+  "termen": [
+    {
+      "id": "bradycardie",
+      "les": "tempo",
+      "term": "bradycardie",
+      "delen": [
+        "brady",
+        "cardie"
+      ],
+      "betekenis": "trage hartslag",
+      "weetje": "Wat telt als \"traag\" hangt af van leeftijd en situatie.",
+      "bron": {
+        "naam": "Farmacotherapeutisch Kompas",
+        "url": "https://www.farmacotherapeutischkompas.nl/bladeren/indicatieteksten/ritmestoornissen"
+      },
+      "controledatum": "2026-12-29",
+      "status": "concept"
+    },
+    {
+      "id": "tachycardie",
+      "les": "tempo",
+      "term": "tachycardie",
+      "delen": [
+        "tachy",
+        "cardie"
+      ],
+      "betekenis": "snelle hartslag",
+      "weetje": "Tachy lijkt op \"tachograaf\": het apparaat dat snelheid vastlegt.",
+      "bron": {
+        "naam": "Farmacotherapeutisch Kompas",
+        "url": "https://www.farmacotherapeutischkompas.nl/bladeren/indicatieteksten/ritmestoornissen"
+      },
+      "controledatum": "2026-12-29",
+      "status": "concept"
+    },
+    {
+      "id": "hypertensie",
+      "les": "tempo",
+      "term": "hypertensie",
+      "delen": [
+        "hyper",
+        "tensie"
+      ],
+      "betekenis": "hoge bloeddruk",
+      "weetje": "Hyper is te hoog, tensie is druk.",
+      "bron": {
+        "naam": "Thuisarts",
+        "url": "https://www.thuisarts.nl/hoge-bloeddruk/ik-ga-zelf-thuis-mijn-bloeddruk-meten"
+      },
+      "controledatum": "2026-12-29",
+      "status": "concept"
+    },
+    {
+      "id": "hyperventilatie",
+      "les": "tempo",
+      "term": "hyperventilatie",
+      "delen": [
+        "hyper",
+        "ventilatie"
+      ],
+      "betekenis": "te snel ademhalen",
+      "weetje": "Ventileren is lucht verversen, net als in huis.",
+      "bron": {
+        "naam": "Thuisarts",
+        "url": "https://www.thuisarts.nl/te-snel-ademen/ik-adem-te-snel"
+      },
+      "controledatum": "2026-12-29",
+      "status": "concept"
+    },
+    {
+      "id": "hypothermie",
+      "les": "tempo",
+      "term": "hypothermie",
+      "delen": [
+        "hypo",
+        "therm",
+        "ie"
+      ],
+      "betekenis": "te lage lichaamstemperatuur",
+      "weetje": "Denk aan een thermometer: therm gaat over warmte.",
+      "bron": {
+        "naam": "Thuisarts",
+        "url": "https://www.thuisarts.nl/lichaams-temperatuur/mijn-lichaams-temperatuur-is-te-laag"
+      },
+      "controledatum": "2026-12-29",
+      "status": "concept"
+    },
+    {
+      "id": "hypoglykemie",
+      "les": "tempo",
+      "term": "hypoglykemie",
+      "delen": [
+        "hypo",
+        "glyk",
+        "emie"
+      ],
+      "betekenis": "te lage bloedsuiker",
+      "weetje": "Mensen met diabetes noemen dit kort een \"hypo\".",
+      "bron": {
+        "naam": "Thuisarts",
+        "url": "https://www.thuisarts.nl/diabetes-type-2/ik-heb-diabetes-type-2-en-mijn-bloedsuiker-is-te-laag"
+      },
+      "controledatum": "2026-12-29",
+      "status": "concept"
+    },
+    {
+      "id": "hypothyreoidie",
+      "les": "tempo",
+      "term": "hypothyreoïdie",
+      "delen": [
+        "hypo",
+        "thyreo"
+      ],
+      "betekenis": "te langzaam werkende schildklier",
+      "weetje": "De o van hypo hoort bij \"onder\".",
+      "bron": {
+        "naam": "Thuisarts",
+        "url": "https://www.thuisarts.nl/te-langzaam-werkende-schildklier/mijn-schildklier-werkt-te-langzaam"
+      },
+      "controledatum": "2026-12-29",
+      "status": "concept"
+    },
+    {
+      "id": "hyperthyreoidie",
+      "les": "tempo",
+      "term": "hyperthyreoïdie",
+      "delen": [
+        "hyper",
+        "thyreo"
+      ],
+      "betekenis": "te snel werkende schildklier",
+      "weetje": "Hyper: de schildklier staat te hard aan.",
+      "bron": {
+        "naam": "Thuisarts",
+        "url": "https://www.thuisarts.nl/te-snel-werkende-schildklier/mijn-schildklier-werkt-te-snel"
+      },
+      "controledatum": "2026-12-29",
+      "status": "concept"
+    },
+    {
+      "id": "dyspneu",
+      "les": "klachten",
+      "term": "dyspneu",
+      "delen": [
+        "dys",
+        "pneu"
+      ],
+      "betekenis": "benauwdheid, moeite met ademen",
+      "weetje": "Dys kom je vaak tegen als iets moeizaam gaat.",
+      "bron": {
+        "naam": "Thuisarts",
+        "url": "https://www.thuisarts.nl/benauwd-zijn-bij-ongeneeslijke-ziekte/ongeneeslijke-ziekte-en-benauwd"
+      },
+      "controledatum": "2026-12-29",
+      "status": "concept"
+    },
+    {
+      "id": "dysfagie",
+      "les": "klachten",
+      "term": "dysfagie",
+      "delen": [
+        "dys",
+        "fagie"
+      ],
+      "betekenis": "problemen met slikken",
+      "weetje": "Fagie gaat over eten en slikken.",
+      "bron": {
+        "naam": "Thuisarts",
+        "url": "https://www.thuisarts.nl/slikproblemen/ik-kan-moeilijk-slikken"
+      },
+      "controledatum": "2026-12-29",
+      "status": "concept"
+    },
+    {
+      "id": "dysfonie",
+      "les": "klachten",
+      "term": "dysfonie",
+      "delen": [
+        "dys",
+        "fonie"
+      ],
+      "betekenis": "heesheid",
+      "weetje": "Fonie herken je in telefoon: geluid, stem.",
+      "bron": {
+        "naam": "Thuisarts",
+        "url": "https://www.thuisarts.nl/hees/ik-ben-hees"
+      },
+      "controledatum": "2026-12-29",
+      "status": "concept"
+    },
+    {
+      "id": "afasie",
+      "les": "klachten",
+      "term": "afasie",
+      "delen": [
+        "a",
+        "fasie"
+      ],
+      "betekenis": "moeite met taal door hersenschade",
+      "weetje": "Kan ontstaan na een herseninfarct of hersenbloeding.",
+      "bron": {
+        "naam": "Thuisarts",
+        "url": "https://www.thuisarts.nl/beroerte/omgaan-met-gevolgen-herseninfarct-of-hersenbloeding"
+      },
+      "controledatum": "2026-12-29",
+      "status": "concept"
+    },
+    {
+      "id": "anemie",
+      "les": "klachten",
+      "term": "anemie",
+      "delen": [
+        "an",
+        "emie"
+      ],
+      "betekenis": "bloedarmoede",
+      "weetje": "Letterlijk \"zonder bloed\", maar bedoeld is een tekort.",
+      "bron": {
+        "naam": "Thuisarts",
+        "url": "https://www.thuisarts.nl/bloedarmoede/ik-heb-bloedarmoede"
+      },
+      "controledatum": "2026-12-29",
+      "status": "concept"
+    },
+    {
+      "id": "dehydratie",
+      "les": "klachten",
+      "term": "dehydratie",
+      "delen": [
+        "de",
+        "hydratie"
+      ],
+      "betekenis": "uitdroging",
+      "weetje": "Hydratie gaat over water, zoals bij een hydrant.",
+      "bron": {
+        "naam": "Thuisarts",
+        "url": "https://www.thuisarts.nl/uitdrogen/hoe-zorg-ik-dat-ik-niet-uitdroog"
+      },
+      "controledatum": "2026-12-29",
+      "status": "concept"
+    },
+    {
+      "id": "polyneuropathie",
+      "les": "klachten",
+      "term": "polyneuropathie",
+      "delen": [
+        "poly",
+        "neuro",
+        "pathie"
+      ],
+      "betekenis": "schade aan meerdere zenuwen",
+      "weetje": "Drie delen: veel, zenuw, ziekte.",
+      "bron": {
+        "naam": "Thuisarts",
+        "url": "https://www.thuisarts.nl/polyneuropathie/ik-krijg-onderzoek-naar-polyneuropathie"
+      },
+      "controledatum": "2026-12-29",
+      "status": "concept"
+    },
+    {
+      "id": "pneumothorax",
+      "les": "klachten",
+      "term": "pneumothorax",
+      "delen": [
+        "pneumo",
+        "thorax"
+      ],
+      "betekenis": "klaplong",
+      "weetje": "Er zit lucht in de borstkas waar die niet hoort.",
+      "bron": {
+        "naam": "Thuisarts",
+        "url": "https://www.thuisarts.nl/klaplong/ik-heb-vanzelf-klaplong-gekregen"
+      },
+      "controledatum": "2026-12-29",
+      "status": "concept"
+    },
+    {
+      "id": "cystitis",
+      "les": "ontsteking1",
+      "term": "cystitis",
+      "delen": [
+        "cyst",
+        "itis"
+      ],
+      "betekenis": "blaasontsteking",
+      "weetje": "Eindigt een woord op -itis? Denk aan ontsteking.",
+      "bron": {
+        "naam": "Thuisarts",
+        "url": "https://www.thuisarts.nl/blaasontsteking-bij-vrouwen/ik-heb-vaak-blaasontsteking-vrouw"
+      },
+      "controledatum": "2026-12-29",
+      "status": "concept"
+    },
+    {
+      "id": "pyelonefritis",
+      "les": "ontsteking1",
+      "term": "pyelonefritis",
+      "delen": [
+        "pyelo",
+        "nefr",
+        "itis"
+      ],
+      "betekenis": "nierbekkenontsteking",
+      "weetje": "Pyelo is het nierbekken, nefr is de nier.",
+      "bron": {
+        "naam": "Thuisarts",
+        "url": "https://www.thuisarts.nl/nierbekken-ontsteking/ik-heb-nierbekken-ontsteking"
+      },
+      "controledatum": "2026-12-29",
+      "status": "concept"
+    },
+    {
+      "id": "prostatitis",
+      "les": "ontsteking1",
+      "term": "prostatitis",
+      "delen": [
+        "prostat",
+        "itis"
+      ],
+      "betekenis": "prostaatontsteking",
+      "weetje": "Hier herken je het orgaan meteen in het woord.",
+      "bron": {
+        "naam": "Thuisarts",
+        "url": "https://www.thuisarts.nl/prostaat-ontsteking/ik-heb-prostaat-ontsteking"
+      },
+      "controledatum": "2026-12-29",
+      "status": "concept"
+    },
+    {
+      "id": "proctitis",
+      "les": "ontsteking1",
+      "term": "proctitis",
+      "delen": [
+        "proct",
+        "itis"
+      ],
+      "betekenis": "ontsteking van de endeldarm",
+      "weetje": "De endeldarm is het laatste stuk van de darm.",
+      "bron": {
+        "naam": "Thuisarts",
+        "url": "https://www.thuisarts.nl/ontsteking-van-endeldarm/ik-heb-ontsteking-van-endeldarm"
+      },
+      "controledatum": "2026-12-29",
+      "status": "concept"
+    },
+    {
+      "id": "hepatitis",
+      "les": "ontsteking1",
+      "term": "hepatitis",
+      "delen": [
+        "hepat",
+        "itis"
+      ],
+      "betekenis": "leverontsteking",
+      "weetje": "Verwar hepat (lever) niet met hemat (bloed).",
+      "bron": {
+        "naam": "Thuisarts",
+        "url": "https://www.thuisarts.nl/hepatitis-b/ik-heb-hepatitis-b"
+      },
+      "controledatum": "2026-12-29",
+      "status": "concept"
+    },
+    {
+      "id": "artritis",
+      "les": "ontsteking1",
+      "term": "artritis",
+      "delen": [
+        "artr",
+        "itis"
+      ],
+      "betekenis": "gewrichtsontsteking",
+      "weetje": "Let op: artritis is een ontsteking, artrose is iets anders.",
+      "bron": {
+        "naam": "Thuisarts",
+        "url": "https://www.thuisarts.nl/gewrichtsklachten/ik-heb-reactieve-gewrichtsontsteking"
+      },
+      "controledatum": "2026-12-29",
+      "status": "concept"
+    },
+    {
+      "id": "dermatitis",
+      "les": "ontsteking1",
+      "term": "dermatitis",
+      "delen": [
+        "dermat",
+        "itis"
+      ],
+      "betekenis": "huidontsteking",
+      "weetje": "Een dermatoloog is een huidarts.",
+      "bron": {
+        "naam": "Thuisarts",
+        "url": "https://www.thuisarts.nl/ontsteking-van-huid-rond-mond-clowns-eczeem/ik-heb-ontsteking-van-huid-rond-mijn-mond-clowns-eczeem"
+      },
+      "controledatum": "2026-12-29",
+      "status": "concept"
+    },
+    {
+      "id": "otitis",
+      "les": "ontsteking1",
+      "term": "otitis",
+      "delen": [
+        "ot",
+        "itis"
+      ],
+      "betekenis": "oorontsteking",
+      "weetje": "Met een extra woord erbij weet je waar: otitis media zit in het middenoor.",
+      "bron": {
+        "naam": "Thuisarts",
+        "url": "https://www.thuisarts.nl/oorontsteking-middenoor/mijn-kind-heeft-middenoor-ontsteking"
+      },
+      "controledatum": "2026-12-29",
+      "status": "concept"
+    },
+    {
+      "id": "meningitis",
+      "les": "ontsteking2",
+      "term": "meningitis",
+      "delen": [
+        "mening",
+        "itis"
+      ],
+      "betekenis": "hersenvliesontsteking",
+      "weetje": "Het gaat om de vliezen, niet om de hersenen zelf.",
+      "bron": {
+        "naam": "Thuisarts",
+        "url": "https://www.thuisarts.nl/hersenvlies-ontsteking/ik-heb-misschien-hersenvlies-ontsteking"
+      },
+      "controledatum": "2026-12-29",
+      "status": "concept"
+    },
+    {
+      "id": "mastitis",
+      "les": "ontsteking2",
+      "term": "mastitis",
+      "delen": [
+        "mast",
+        "itis"
+      ],
+      "betekenis": "borstontsteking",
+      "weetje": "Mast en mammo betekenen allebei borst.",
+      "bron": {
+        "naam": "Thuisarts",
+        "url": "https://www.thuisarts.nl/borstontsteking-bij-borstvoeding/ik-geef-borstvoeding-en-heb-borstontsteking"
+      },
+      "controledatum": "2026-12-29",
+      "status": "concept"
+    },
+    {
+      "id": "rhinitis",
+      "les": "ontsteking2",
+      "term": "rhinitis",
+      "delen": [
+        "rhin",
+        "itis"
+      ],
+      "betekenis": "verkoudheid, ontstoken neusslijmvlies",
+      "weetje": "Een neushoorn heet in het Engels rhino: rhin is neus.",
+      "bron": {
+        "naam": "Thuisarts",
+        "url": "https://www.thuisarts.nl/verkouden/ik-ben-verkouden"
+      },
+      "controledatum": "2026-12-29",
+      "status": "concept"
+    },
+    {
+      "id": "endocarditis",
+      "les": "ontsteking2",
+      "term": "endocarditis",
+      "delen": [
+        "endo",
+        "card",
+        "itis"
+      ],
+      "betekenis": "ontsteking van de binnenkant van het hart",
+      "weetje": "Drie delen: binnen, hart, ontsteking.",
+      "bron": {
+        "naam": "Thuisarts",
+        "url": "https://www.thuisarts.nl/ontsteking-van-binnenkant-van-hart/ik-heb-hartafwijking-en-wil-ontsteking-van-mijn-hart-voorkomen"
+      },
+      "controledatum": "2026-12-29",
+      "status": "concept"
+    },
+    {
+      "id": "tromboflebitis",
+      "les": "ontsteking2",
+      "term": "tromboflebitis",
+      "delen": [
+        "trombo",
+        "fleb",
+        "itis"
+      ],
+      "betekenis": "aderontsteking met een bloedprop",
+      "weetje": "Trombo herken je ook in trombose.",
+      "bron": {
+        "naam": "Thuisarts",
+        "url": "https://www.thuisarts.nl/aderontsteking-met-bloedprop/ik-heb-aderontsteking-met-bloedprop"
+      },
+      "controledatum": "2026-12-29",
+      "status": "concept"
+    },
+    {
+      "id": "hematurie",
+      "les": "ontsteking2",
+      "term": "hematurie",
+      "delen": [
+        "hemat",
+        "urie"
+      ],
+      "betekenis": "bloed in de urine",
+      "weetje": "Urie achteraan betekent: het zit in de urine.",
+      "bron": {
+        "naam": "Thuisarts",
+        "url": "https://www.thuisarts.nl/bloed-in-urine/ik-heb-bloed-in-urine"
+      },
+      "controledatum": "2026-12-29",
+      "status": "concept"
+    },
+    {
+      "id": "hematoom",
+      "les": "ontsteking2",
+      "term": "hematoom",
+      "delen": [
+        "hemat",
+        "oom"
+      ],
+      "betekenis": "blauwe plek, bloeduitstorting",
+      "weetje": "Oom betekent hier zwelling, niet per se kanker.",
+      "bron": {
+        "naam": "Thuisarts",
+        "url": "https://www.thuisarts.nl/blauwe-plek/ik-heb-blauwe-plek"
+      },
+      "controledatum": "2026-12-29",
+      "status": "concept"
+    },
+    {
+      "id": "lipoom",
+      "les": "ontsteking2",
+      "term": "lipoom",
+      "delen": [
+        "lip",
+        "oom"
+      ],
+      "betekenis": "vetbultje",
+      "weetje": "Lip betekent hier vet, niet de lip van je mond.",
+      "bron": {
+        "naam": "Thuisarts",
+        "url": "https://www.thuisarts.nl/vetbultje/ik-heb-vetbultje"
+      },
+      "controledatum": "2026-12-29",
+      "status": "concept"
+    },
+    {
+      "id": "gastroscopie",
+      "les": "kijken",
+      "term": "gastroscopie",
+      "delen": [
+        "gastro",
+        "scopie"
+      ],
+      "betekenis": "kijkonderzoek van de maag",
+      "weetje": "Gastro ken je ook van gastronomie: eten.",
+      "bron": {
+        "naam": "Thuisarts",
+        "url": "https://www.thuisarts.nl/maagklachten/ik-krijg-kijkonderzoek-van-mijn-maag"
+      },
+      "controledatum": "2026-12-29",
+      "status": "concept"
+    },
+    {
+      "id": "coloscopie",
+      "les": "kijken",
+      "term": "coloscopie",
+      "delen": [
+        "colo",
+        "scopie"
+      ],
+      "betekenis": "kijkonderzoek van de dikke darm",
+      "weetje": "Ook wel colonoscopie genoemd.",
+      "bron": {
+        "naam": "Thuisarts",
+        "url": "https://www.thuisarts.nl/kijkonderzoek-van-je-darmen/ik-krijg-kijkonderzoek-van-mijn-darmen"
+      },
+      "controledatum": "2026-12-29",
+      "status": "concept"
+    },
+    {
+      "id": "cystoscopie",
+      "les": "kijken",
+      "term": "cystoscopie",
+      "delen": [
+        "cysto",
+        "scopie"
+      ],
+      "betekenis": "kijkonderzoek van de blaas",
+      "weetje": "Dezelfde cyst als in cystitis.",
+      "bron": {
+        "naam": "Thuisarts",
+        "url": "https://www.thuisarts.nl/blaaskanker/ik-krijg-onderzoeken-om-te-weten-of-ik-blaaskanker-heb"
+      },
+      "controledatum": "2026-12-29",
+      "status": "concept"
+    },
+    {
+      "id": "artroscopie",
+      "les": "kijken",
+      "term": "artroscopie",
+      "delen": [
+        "artro",
+        "scopie"
+      ],
+      "betekenis": "kijkoperatie van een gewricht",
+      "weetje": "Bijvoorbeeld van de knie.",
+      "bron": {
+        "naam": "Thuisarts",
+        "url": "https://www.thuisarts.nl/kijkoperatie-van-knie/ik-krijg-kijkoperatie-van-mijn-knie"
+      },
+      "controledatum": "2026-12-29",
+      "status": "concept"
+    },
+    {
+      "id": "laparoscopie",
+      "les": "kijken",
+      "term": "laparoscopie",
+      "delen": [
+        "laparo",
+        "scopie"
+      ],
+      "betekenis": "kijkoperatie in de buik",
+      "weetje": "Laparo wijst naar de buik.",
+      "bron": {
+        "naam": "Thuisarts",
+        "url": "https://www.thuisarts.nl/kijkoperatie-in-buik/ik-krijg-kijkoperatie-in-mijn-buik-laparoscopie"
+      },
+      "controledatum": "2026-12-29",
+      "status": "concept"
+    },
+    {
+      "id": "mammografie",
+      "les": "kijken",
+      "term": "mammografie",
+      "delen": [
+        "mammo",
+        "grafie"
+      ],
+      "betekenis": "röntgenfoto van de borsten",
+      "weetje": "Grafie is vastleggen, net als bij fotografie.",
+      "bron": {
+        "naam": "Thuisarts",
+        "url": "https://www.thuisarts.nl/borsten-onderzoeken/borstfotos-laten-maken-bevolkingsonderzoek-borstkanker"
+      },
+      "controledatum": "2026-12-29",
+      "status": "concept"
+    },
+    {
+      "id": "cystectomie",
+      "les": "kijken",
+      "term": "cystectomie",
+      "delen": [
+        "cyst",
+        "ectomie"
+      ],
+      "betekenis": "operatie om de blaas weg te halen",
+      "weetje": "Ectomie is weghalen, scopie is kijken.",
+      "bron": {
+        "naam": "Thuisarts",
+        "url": "https://www.thuisarts.nl/blaaskanker/doorgroei-spierlaag-welke-behandeling"
+      },
+      "controledatum": "2026-12-29",
+      "status": "concept"
+    },
+    {
+      "id": "trombectomie",
+      "les": "kijken",
+      "term": "trombectomie",
+      "delen": [
+        "tromb",
+        "ectomie"
+      ],
+      "betekenis": "bloedprop weghalen uit een bloedvat",
+      "weetje": "Kan soms bij een herseninfarct, met een slangetje via de lies.",
+      "bron": {
+        "naam": "Thuisarts",
+        "url": "https://www.thuisarts.nl/beroerte/herseninfarct-infuus-medicijnen-of-behandeling-via-lies"
+      },
+      "controledatum": "2026-12-29",
+      "status": "concept"
+    }
+  ]
+}

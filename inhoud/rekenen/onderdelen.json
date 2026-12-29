@@ -1,0 +1,134 @@
+{
+  "onderdelen": [
+    {
+      "id": "basis",
+      "nummer": 1,
+      "naam": "Basis",
+      "kort": "Breuken, decimalen, procenten, verhoudingen en afronden",
+      "niveau": 0,
+      "status": "speelbaar",
+      "uitleg": [
+        "Bijna elke zorgsom is een paar kleine stapjes achter elkaar. Het handigste stapje: reken eerst terug naar één.",
+        "Een breuk is delen: 3/4 van 240 is 240 : 4 = 60, en dan 60 × 3 = 180.",
+        "Procent is per honderd. Dus eerst delen door 100, dan heb je 1%. Afronden doe je pas helemaal aan het eind."
+      ],
+      "onthoud": "Reken eerst terug naar één, daarna naar wat je nodig hebt."
+    },
+    {
+      "id": "eenheden",
+      "nummer": 2,
+      "naam": "Eenheden omrekenen",
+      "kort": "g, mg, microgram, l, ml en internationale eenheden (IE)",
+      "niveau": 0,
+      "status": "speelbaar",
+      "uitleg": [
+        "Van g naar mg en van mg naar microgram is steeds × 1000. Van l naar ml ook.",
+        "Ga je naar een kleinere eenheid, dan krijg je er meer van: vermenigvuldigen. Naar een grotere eenheid: delen.",
+        "Internationale eenheden (IE) zeggen iets over de werking, niet over het gewicht. Je kunt IE dus niet zomaar omrekenen naar mg. Kijk altijd hoeveel IE er in 1 ml zit."
+      ],
+      "onthoud": "Kleinere eenheid, groter getal."
+    },
+    {
+      "id": "tabletten",
+      "nummer": 3,
+      "naam": "Tabletten en drankjes",
+      "kort": "Hoeveel tabletten of ml geef je?",
+      "niveau": 1,
+      "status": "speelbaar",
+      "uitleg": [
+        "De vraag is steeds: hoe vaak past wat ik heb in wat ik nodig heb?",
+        "Zet eerst alles in dezelfde eenheid. Dan deel je: nodig : sterkte = aantal tabletten.",
+        "Bij een drankje reken je eerst uit hoeveel mg er in 1 ml zit. Daarna deel je de dosis door dat getal."
+      ],
+      "onthoud": "Eerst dezelfde eenheid, dan nodig gedeeld door wat je hebt."
+    },
+    {
+      "id": "injecties",
+      "nummer": 4,
+      "naam": "Injectievloeistoffen",
+      "kort": "mg per ml",
+      "niveau": 1,
+      "status": "komt-later"
+    },
+    {
+      "id": "gewicht",
+      "nummer": 5,
+      "naam": "Dosering op lichaamsgewicht",
+      "kort": "Per kg en verdeeld over de dag",
+      "niveau": 1,
+      "status": "komt-later"
+    },
+    {
+      "id": "procenten",
+      "nummer": 6,
+      "naam": "Procentoplossingen",
+      "kort": "Gram per 100 ml",
+      "niveau": 1,
+      "status": "komt-later"
+    },
+    {
+      "id": "verdunnen",
+      "nummer": 7,
+      "naam": "Verdunnen",
+      "kort": "Van sterk naar minder sterk",
+      "niveau": 2,
+      "status": "komt-later"
+    },
+    {
+      "id": "druppelsnelheid",
+      "nummer": 8,
+      "naam": "Infuus: druppelsnelheid",
+      "kort": "Druppels per minuut",
+      "niveau": 2,
+      "status": "komt-later"
+    },
+    {
+      "id": "pomp",
+      "nummer": 9,
+      "naam": "Infuus- en spuitenpomp",
+      "kort": "ml per uur",
+      "niveau": 2,
+      "status": "komt-later"
+    },
+    {
+      "id": "zuurstof",
+      "nummer": 10,
+      "naam": "Zuurstof",
+      "kort": "Inhoud en gebruiksduur van een cilinder",
+      "niveau": 2,
+      "status": "komt-later"
+    },
+    {
+      "id": "vochtbalans",
+      "nummer": 11,
+      "naam": "Vochtbalans",
+      "kort": "Wat gaat erin en wat gaat eruit",
+      "niveau": 1,
+      "status": "komt-later"
+    },
+    {
+      "id": "kinderen",
+      "nummer": 12,
+      "naam": "Doseringen bij kinderen",
+      "kort": "Met controle op de maximale dosis",
+      "niveau": 3,
+      "status": "komt-later"
+    },
+    {
+      "id": "pomp-microgram",
+      "nummer": 13,
+      "naam": "Pompstand per kg per minuut",
+      "kort": "microgram per kg per minuut",
+      "niveau": 3,
+      "status": "komt-later"
+    },
+    {
+      "id": "gemengd",
+      "nummer": 14,
+      "naam": "Gemengde praktijksommen",
+      "kort": "Meerdere stappen achter elkaar",
+      "niveau": 4,
+      "status": "komt-later"
+    }
+  ]
+}

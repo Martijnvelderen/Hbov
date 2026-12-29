@@ -1,0 +1,239 @@
+{
+  "opleiding": "hbo-v voltijd, Avans Breda",
+  "studiejaar": "2026-2027",
+  "bron": {
+    "naam": "Website van Avans",
+    "url": "https://www.avans.nl/studeren/opleidingen/bachelor/hbo-verpleegkunde-voltijd"
+  },
+  "controledatum": "2026-12-29",
+  "status": "concept",
+  "opmerking": "Jaren en modules komen van de website van Avans. Welke thema's bij een module horen, is een eigen voorstel. De opleiding kan elk studiejaar veranderen.",
+  "jaren": [
+    {
+      "jaar": 0,
+      "naam": "Voor de start",
+      "modules": [
+        {
+          "id": "voorbereiding",
+          "naam": "Snuffelstage",
+          "soort": "module",
+          "themas": [
+            "medische-taal",
+            "lichaam",
+            "vitale-functies",
+            "basiszorg",
+            "communicatie"
+          ],
+          "rekenen": [
+            "basis",
+            "eenheden"
+          ],
+          "toelichting": "Eigen voorbereiding, geen onderdeel van Avans."
+        }
+      ]
+    },
+    {
+      "jaar": 1,
+      "naam": "Jaar 1",
+      "modules": [
+        {
+          "id": "kr",
+          "naam": "Klinisch redeneren",
+          "soort": "module",
+          "themas": [
+            "klinisch-redeneren",
+            "lichaam",
+            "medische-taal",
+            "vitale-functies",
+            "ziektebeelden",
+            "vaardigheden",
+            "geneesmiddelen"
+          ],
+          "rekenen": [
+            "tabletten",
+            "injecties",
+            "gewicht",
+            "procenten",
+            "vochtbalans"
+          ]
+        },
+        {
+          "id": "pi",
+          "naam": "Persoonlijke identiteit",
+          "soort": "module",
+          "themas": [
+            "ethiek-recht",
+            "communicatie"
+          ],
+          "rekenen": []
+        },
+        {
+          "id": "ggb",
+          "naam": "Gezond gedrag bevorderen",
+          "soort": "module",
+          "themas": [
+            "preventie",
+            "communicatie"
+          ],
+          "rekenen": []
+        },
+        {
+          "id": "ebp",
+          "naam": "Evidence based practice",
+          "soort": "module",
+          "themas": [
+            "onderzoek"
+          ],
+          "rekenen": []
+        },
+        {
+          "id": "stage1",
+          "naam": "Stage: 15 dagen, verdeeld over 6 weken",
+          "soort": "stage",
+          "themas": [
+            "basiszorg",
+            "vitale-functies",
+            "medische-taal",
+            "samenwerken"
+          ],
+          "rekenen": [
+            "tabletten"
+          ],
+          "toelichting": "Korte herhaling van de stof die op stage van pas komt."
+        }
+      ]
+    },
+    {
+      "jaar": 2,
+      "naam": "Jaar 2",
+      "modules": [
+        {
+          "id": "kz",
+          "naam": "Kwaliteitszorg",
+          "soort": "module",
+          "themas": [
+            "kwaliteit",
+            "geneesmiddelen",
+            "samenwerken"
+          ],
+          "rekenen": [
+            "verdunnen",
+            "druppelsnelheid",
+            "pomp",
+            "zuurstof"
+          ]
+        },
+        {
+          "id": "zv",
+          "naam": "Zorgverlener",
+          "soort": "module",
+          "themas": [
+            "ziektebeelden",
+            "vaardigheden",
+            "ggz",
+            "doelgroepen"
+          ],
+          "rekenen": []
+        },
+        {
+          "id": "keuze2",
+          "naam": "Twee keuzemodules",
+          "soort": "module",
+          "themas": [],
+          "rekenen": [],
+          "toelichting": "Deze kies je zelf. Vul de thema's later aan."
+        },
+        {
+          "id": "stage2",
+          "naam": "Stage: 10 weken",
+          "soort": "stage",
+          "themas": [
+            "klinisch-redeneren",
+            "vaardigheden",
+            "geneesmiddelen"
+          ],
+          "rekenen": [
+            "injecties",
+            "druppelsnelheid"
+          ],
+          "toelichting": "Korte herhaling van de stof die op stage van pas komt."
+        }
+      ]
+    },
+    {
+      "jaar": 3,
+      "naam": "Jaar 3 en 4",
+      "modules": [
+        {
+          "id": "pml",
+          "naam": "Persoonlijk en moreel verpleegkundig leiderschap (met stage)",
+          "soort": "module",
+          "themas": [
+            "ethiek-recht",
+            "kwaliteit",
+            "communicatie"
+          ],
+          "rekenen": []
+        },
+        {
+          "id": "kvl",
+          "naam": "Klinisch verpleegkundig leiderschap (met stage)",
+          "soort": "module",
+          "themas": [
+            "klinisch-redeneren",
+            "acute-zorg",
+            "samenwerken",
+            "ziektebeelden"
+          ],
+          "rekenen": [
+            "kinderen",
+            "pomp-microgram",
+            "gemengd"
+          ]
+        },
+        {
+          "id": "po",
+          "naam": "Praktijkgericht onderzoek",
+          "soort": "module",
+          "themas": [
+            "onderzoek",
+            "kwaliteit"
+          ],
+          "rekenen": []
+        },
+        {
+          "id": "keuze34",
+          "naam": "Keuzemodule van 20 weken",
+          "soort": "module",
+          "themas": [],
+          "rekenen": [],
+          "toelichting": "Deze kies je zelf. Vul de thema's later aan."
+        },
+        {
+          "id": "engels",
+          "naam": "Verpleegkundig Engels, richting B2",
+          "soort": "module",
+          "themas": [
+            "communicatie"
+          ],
+          "rekenen": [],
+          "toelichting": "B2 is het doel aan het einde van de studie. In jaar 1 wordt je startniveau bepaald."
+        },
+        {
+          "id": "stage34",
+          "naam": "Voorbereiding op je leiderschapsstages",
+          "soort": "stage",
+          "themas": [
+            "klinisch-redeneren",
+            "samenwerken",
+            "acute-zorg"
+          ],
+          "rekenen": [
+            "gemengd"
+          ],
+          "toelichting": "Korte herhaling van de stof die op stage van pas komt."
+        }
+      ]
+    }
+  ]
+}

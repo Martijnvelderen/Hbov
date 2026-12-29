@@ -1,0 +1,335 @@
+{
+  "themas": [
+    {
+      "id": "lichaam",
+      "naam": "Het menselijk lichaam",
+      "kort": "Organen en hoe ze samenwerken",
+      "niveaus": [
+        {
+          "niveau": 0,
+          "status": "komt-later"
+        },
+        {
+          "niveau": 1,
+          "status": "komt-later"
+        }
+      ]
+    },
+    {
+      "id": "medische-taal",
+      "naam": "Medische taal",
+      "kort": "Woorddelen, afkortingen en vaktermen",
+      "niveaus": [
+        {
+          "niveau": 0,
+          "status": "speelbaar"
+        },
+        {
+          "niveau": 1,
+          "status": "komt-later"
+        },
+        {
+          "niveau": 2,
+          "status": "komt-later"
+        }
+      ]
+    },
+    {
+      "id": "vitale-functies",
+      "naam": "Observeren en vitale functies",
+      "kort": "Meten, kijken en afwijkingen herkennen",
+      "niveaus": [
+        {
+          "niveau": 0,
+          "status": "komt-later"
+        },
+        {
+          "niveau": 1,
+          "status": "komt-later"
+        },
+        {
+          "niveau": 2,
+          "status": "komt-later"
+        }
+      ]
+    },
+    {
+      "id": "klinisch-redeneren",
+      "naam": "Klinisch redeneren",
+      "kort": "Van gegevens naar een goed plan",
+      "niveaus": [
+        {
+          "niveau": 1,
+          "status": "komt-later"
+        },
+        {
+          "niveau": 2,
+          "status": "komt-later"
+        },
+        {
+          "niveau": 3,
+          "status": "komt-later"
+        },
+        {
+          "niveau": 4,
+          "status": "komt-later"
+        }
+      ]
+    },
+    {
+      "id": "basiszorg",
+      "naam": "Basiszorg en veiligheid",
+      "kort": "Verzorging, hygiëne en vallen voorkomen",
+      "niveaus": [
+        {
+          "niveau": 0,
+          "status": "komt-later"
+        },
+        {
+          "niveau": 1,
+          "status": "komt-later"
+        }
+      ]
+    },
+    {
+      "id": "vaardigheden",
+      "naam": "Verpleegtechnische vaardigheden",
+      "kort": "Volgorde, aandachtspunten en risico's",
+      "niveaus": [
+        {
+          "niveau": 1,
+          "status": "komt-later"
+        },
+        {
+          "niveau": 2,
+          "status": "komt-later"
+        }
+      ]
+    },
+    {
+      "id": "ziektebeelden",
+      "naam": "Ziektebeelden en pathologie",
+      "kort": "Oorzaak, verschijnselen en zorg",
+      "niveaus": [
+        {
+          "niveau": 1,
+          "status": "komt-later"
+        },
+        {
+          "niveau": 2,
+          "status": "komt-later"
+        },
+        {
+          "niveau": 3,
+          "status": "komt-later"
+        }
+      ]
+    },
+    {
+      "id": "geneesmiddelen",
+      "naam": "Geneesmiddelen",
+      "kort": "Werking, bijwerkingen en veilige controle",
+      "niveaus": [
+        {
+          "niveau": 1,
+          "status": "komt-later"
+        },
+        {
+          "niveau": 2,
+          "status": "komt-later"
+        },
+        {
+          "niveau": 3,
+          "status": "komt-later"
+        }
+      ]
+    },
+    {
+      "id": "acute-zorg",
+      "naam": "Acute en complexe zorg",
+      "kort": "ABCDE, shock, sepsis en reanimatie",
+      "niveaus": [
+        {
+          "niveau": 1,
+          "status": "komt-later"
+        },
+        {
+          "niveau": 2,
+          "status": "komt-later"
+        },
+        {
+          "niveau": 3,
+          "status": "komt-later"
+        },
+        {
+          "niveau": 4,
+          "status": "komt-later"
+        }
+      ]
+    },
+    {
+      "id": "ggz",
+      "naam": "Geestelijke gezondheidszorg",
+      "kort": "Psychiatrie, herstel en de-escalatie",
+      "niveaus": [
+        {
+          "niveau": 2,
+          "status": "komt-later"
+        },
+        {
+          "niveau": 3,
+          "status": "komt-later"
+        }
+      ]
+    },
+    {
+      "id": "doelgroepen",
+      "naam": "Doelgroepen en settings",
+      "kort": "Van kraamzorg tot palliatieve zorg",
+      "niveaus": [
+        {
+          "niveau": 1,
+          "status": "komt-later"
+        },
+        {
+          "niveau": 2,
+          "status": "komt-later"
+        },
+        {
+          "niveau": 3,
+          "status": "komt-later"
+        }
+      ]
+    },
+    {
+      "id": "communicatie",
+      "naam": "Communicatie",
+      "kort": "Gesprekken voeren die ertoe doen",
+      "niveaus": [
+        {
+          "niveau": 0,
+          "status": "komt-later"
+        },
+        {
+          "niveau": 1,
+          "status": "komt-later"
+        },
+        {
+          "niveau": 2,
+          "status": "komt-later"
+        },
+        {
+          "niveau": 3,
+          "status": "komt-later"
+        }
+      ]
+    },
+    {
+      "id": "samenwerken",
+      "naam": "Samenwerken en organiseren",
+      "kort": "SBAR, overleg, delegeren en indiceren",
+      "niveaus": [
+        {
+          "niveau": 1,
+          "status": "komt-later"
+        },
+        {
+          "niveau": 2,
+          "status": "komt-later"
+        },
+        {
+          "niveau": 3,
+          "status": "komt-later"
+        },
+        {
+          "niveau": 4,
+          "status": "komt-later"
+        }
+      ]
+    },
+    {
+      "id": "preventie",
+      "naam": "Preventie en leefstijl",
+      "kort": "Gezondheid bevorderen",
+      "niveaus": [
+        {
+          "niveau": 1,
+          "status": "komt-later"
+        },
+        {
+          "niveau": 2,
+          "status": "komt-later"
+        },
+        {
+          "niveau": 3,
+          "status": "komt-later"
+        }
+      ]
+    },
+    {
+      "id": "onderzoek",
+      "naam": "Onderzoek en evidence-based practice",
+      "kort": "Van PICO tot praktijkonderzoek",
+      "niveaus": [
+        {
+          "niveau": 1,
+          "status": "komt-later"
+        },
+        {
+          "niveau": 2,
+          "status": "komt-later"
+        },
+        {
+          "niveau": 3,
+          "status": "komt-later"
+        },
+        {
+          "niveau": 4,
+          "status": "komt-later"
+        }
+      ]
+    },
+    {
+      "id": "kwaliteit",
+      "naam": "Kwaliteit, leiderschap en innovatie",
+      "kort": "Zorg beter maken",
+      "niveaus": [
+        {
+          "niveau": 2,
+          "status": "komt-later"
+        },
+        {
+          "niveau": 3,
+          "status": "komt-later"
+        },
+        {
+          "niveau": 4,
+          "status": "komt-later"
+        }
+      ]
+    },
+    {
+      "id": "ethiek-recht",
+      "naam": "Beroep, ethiek en recht",
+      "kort": "Beroepscode, wetten en dilemma's",
+      "niveaus": [
+        {
+          "niveau": 1,
+          "status": "komt-later"
+        },
+        {
+          "niveau": 2,
+          "status": "komt-later"
+        },
+        {
+          "niveau": 3,
+          "status": "komt-later"
+        },
+        {
+          "niveau": 4,
+          "status": "komt-later"
+        }
+      ]
+    }
+  ]
+}

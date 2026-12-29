@@ -1,0 +1,353 @@
+{
+  "bron": {
+    "naam": "MedlinePlus: Word Parts and What They Mean",
+    "url": "https://medlineplus.gov/appendixa.html"
+  },
+  "controledatum": "2026-12-29",
+  "status": "concept",
+  "toelichting": "bronvorm is de (Engelse) vorm in de bronlijst. Is bronvorm leeg, dan is de betekenis afgeleid uit de term zelf; zie TE-CONTROLEREN.md.",
+  "woorddelen": [
+    {
+      "id": "brady",
+      "vorm": "brady",
+      "betekenis": "traag",
+      "bronvorm": "brady-"
+    },
+    {
+      "id": "tachy",
+      "vorm": "tachy",
+      "betekenis": "snel",
+      "bronvorm": "tachy-"
+    },
+    {
+      "id": "hyper",
+      "vorm": "hyper",
+      "betekenis": "te veel, te hoog",
+      "bronvorm": "hyper-"
+    },
+    {
+      "id": "hypo",
+      "vorm": "hypo",
+      "betekenis": "te weinig, te laag",
+      "bronvorm": "hypo-"
+    },
+    {
+      "id": "dys",
+      "vorm": "dys",
+      "betekenis": "moeilijk of gestoord",
+      "bronvorm": "dys-"
+    },
+    {
+      "id": "a",
+      "vorm": "a",
+      "betekenis": "zonder of niet goed",
+      "bronvorm": "a-"
+    },
+    {
+      "id": "an",
+      "vorm": "an",
+      "betekenis": "zonder of te weinig",
+      "bronvorm": "an-"
+    },
+    {
+      "id": "de",
+      "vorm": "de",
+      "betekenis": "weg van, eraf",
+      "bronvorm": "de-"
+    },
+    {
+      "id": "poly",
+      "vorm": "poly",
+      "betekenis": "veel",
+      "bronvorm": "poly-"
+    },
+    {
+      "id": "endo",
+      "vorm": "endo",
+      "betekenis": "binnen in",
+      "bronvorm": "endo-"
+    },
+    {
+      "id": "cardie",
+      "vorm": "cardie",
+      "betekenis": "hart",
+      "bronvorm": "cardi-"
+    },
+    {
+      "id": "card",
+      "vorm": "card",
+      "betekenis": "hart",
+      "bronvorm": "cardi-"
+    },
+    {
+      "id": "pneu",
+      "vorm": "pneu",
+      "betekenis": "ademhaling",
+      "bronvorm": "-pnea"
+    },
+    {
+      "id": "fagie",
+      "vorm": "fagie",
+      "betekenis": "slikken, eten",
+      "bronvorm": "-phagia"
+    },
+    {
+      "id": "fonie",
+      "vorm": "fonie",
+      "betekenis": "stem, geluid",
+      "bronvorm": "phon-"
+    },
+    {
+      "id": "fasie",
+      "vorm": "fasie",
+      "betekenis": "taal, spreken",
+      "bronvorm": "-phasia"
+    },
+    {
+      "id": "emie",
+      "vorm": "emie",
+      "betekenis": "in het bloed",
+      "bronvorm": "-emia"
+    },
+    {
+      "id": "therm",
+      "vorm": "therm",
+      "betekenis": "warmte",
+      "bronvorm": "therm-"
+    },
+    {
+      "id": "ie",
+      "vorm": "ie",
+      "betekenis": "toestand",
+      "bronvorm": "-ia"
+    },
+    {
+      "id": "glyk",
+      "vorm": "glyk",
+      "betekenis": "suiker",
+      "bronvorm": "gluco-, glycol-"
+    },
+    {
+      "id": "thyreo",
+      "vorm": "thyreoïdie",
+      "betekenis": "werking van de schildklier",
+      "bronvorm": "thyr-"
+    },
+    {
+      "id": "ventilatie",
+      "vorm": "ventilatie",
+      "betekenis": "ademhalen, lucht verversen",
+      "bronvorm": null
+    },
+    {
+      "id": "tensie",
+      "vorm": "tensie",
+      "betekenis": "druk",
+      "bronvorm": null
+    },
+    {
+      "id": "hydratie",
+      "vorm": "hydratie",
+      "betekenis": "water, vocht",
+      "bronvorm": "hydr-"
+    },
+    {
+      "id": "neuro",
+      "vorm": "neuro",
+      "betekenis": "zenuw",
+      "bronvorm": "neur-"
+    },
+    {
+      "id": "pathie",
+      "vorm": "pathie",
+      "betekenis": "ziekte",
+      "bronvorm": "-pathy"
+    },
+    {
+      "id": "pneumo",
+      "vorm": "pneumo",
+      "betekenis": "lucht of long",
+      "bronvorm": "pneum-"
+    },
+    {
+      "id": "thorax",
+      "vorm": "thorax",
+      "betekenis": "borstkas",
+      "bronvorm": "thorac-"
+    },
+    {
+      "id": "hemat",
+      "vorm": "hemat",
+      "betekenis": "bloed",
+      "bronvorm": "hemat-"
+    },
+    {
+      "id": "urie",
+      "vorm": "urie",
+      "betekenis": "in de urine",
+      "bronvorm": "-uria"
+    },
+    {
+      "id": "oom",
+      "vorm": "oom",
+      "betekenis": "zwelling of gezwel",
+      "bronvorm": "-oma"
+    },
+    {
+      "id": "lip",
+      "vorm": "lip",
+      "betekenis": "vet",
+      "bronvorm": "lip-"
+    },
+    {
+      "id": "itis",
+      "vorm": "itis",
+      "betekenis": "ontsteking",
+      "bronvorm": "-itis"
+    },
+    {
+      "id": "mening",
+      "vorm": "mening",
+      "betekenis": "hersenvliezen",
+      "bronvorm": "mening-"
+    },
+    {
+      "id": "cyst",
+      "vorm": "cyst",
+      "betekenis": "blaas",
+      "bronvorm": "cyst-"
+    },
+    {
+      "id": "cysto",
+      "vorm": "cysto",
+      "betekenis": "blaas",
+      "bronvorm": "cysto-"
+    },
+    {
+      "id": "prostat",
+      "vorm": "prostat",
+      "betekenis": "prostaat",
+      "bronvorm": "prostat-"
+    },
+    {
+      "id": "proct",
+      "vorm": "proct",
+      "betekenis": "endeldarm, anus",
+      "bronvorm": "proct-"
+    },
+    {
+      "id": "mast",
+      "vorm": "mast",
+      "betekenis": "borst",
+      "bronvorm": "mast-"
+    },
+    {
+      "id": "rhin",
+      "vorm": "rhin",
+      "betekenis": "neus",
+      "bronvorm": "rhin-"
+    },
+    {
+      "id": "pyelo",
+      "vorm": "pyelo",
+      "betekenis": "nierbekken",
+      "bronvorm": "pyelo-"
+    },
+    {
+      "id": "nefr",
+      "vorm": "nefr",
+      "betekenis": "nier",
+      "bronvorm": "nephr-"
+    },
+    {
+      "id": "trombo",
+      "vorm": "trombo",
+      "betekenis": "bloedstolsel",
+      "bronvorm": "thrombo-"
+    },
+    {
+      "id": "tromb",
+      "vorm": "tromb",
+      "betekenis": "bloedstolsel",
+      "bronvorm": "thromb-"
+    },
+    {
+      "id": "fleb",
+      "vorm": "fleb",
+      "betekenis": "ader",
+      "bronvorm": "phleb-"
+    },
+    {
+      "id": "dermat",
+      "vorm": "dermat",
+      "betekenis": "huid",
+      "bronvorm": "dermato-"
+    },
+    {
+      "id": "artr",
+      "vorm": "artr",
+      "betekenis": "gewricht",
+      "bronvorm": "arthr-"
+    },
+    {
+      "id": "artro",
+      "vorm": "artro",
+      "betekenis": "gewricht",
+      "bronvorm": "arthro-"
+    },
+    {
+      "id": "hepat",
+      "vorm": "hepat",
+      "betekenis": "lever",
+      "bronvorm": "hepat-"
+    },
+    {
+      "id": "ot",
+      "vorm": "ot",
+      "betekenis": "oor",
+      "bronvorm": "ot-"
+    },
+    {
+      "id": "gastro",
+      "vorm": "gastro",
+      "betekenis": "maag",
+      "bronvorm": "gastr-"
+    },
+    {
+      "id": "laparo",
+      "vorm": "laparo",
+      "betekenis": "buik",
+      "bronvorm": null
+    },
+    {
+      "id": "colo",
+      "vorm": "colo",
+      "betekenis": "dikke darm",
+      "bronvorm": null
+    },
+    {
+      "id": "scopie",
+      "vorm": "scopie",
+      "betekenis": "kijken met een instrument",
+      "bronvorm": "-scopy"
+    },
+    {
+      "id": "ectomie",
+      "vorm": "ectomie",
+      "betekenis": "wegsnijden, weghalen",
+      "bronvorm": "-ectomy"
+    },
+    {
+      "id": "mammo",
+      "vorm": "mammo",
+      "betekenis": "borst",
+      "bronvorm": "mamm"
+    },
+    {
+      "id": "grafie",
+      "vorm": "grafie",
+      "betekenis": "vastleggen, afbeelden",
+      "bronvorm": "-graphy"
+    }
+  ]
+}
