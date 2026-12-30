@@ -1,0 +1,950 @@
+{
+  "thema": "ziektebeelden",
+  "niveau": 1,
+  "lessen": [
+    {
+      "id": "ziektebeelden-hartvaat",
+      "titel": "Hart en bloedvaten",
+      "niveau": 1,
+      "uitleg": [
+        "Bij hartfalen pompt het hart minder goed. Bloed stroomt minder goed terug en vocht lekt uit de bloedvaten, bijvoorbeeld naar longen, buik en benen.",
+        "Bij een hartinfarct zit een kransslagader dicht. Een deel van de hartspier krijgt te weinig zuurstof en raakt beschadigd.",
+        "Bij boezemfibrilleren klopt het hart onregelmatig en vaak snel. Er kan dan een bloedprop ontstaan. Schiet zo'n prop los, dan kan hij een bloedvat in de hersenen afsluiten."
+      ],
+      "onthoud": "Hartfalen gaat over de pomp, een infarct over de aanvoer, fibrilleren over het ritme.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb hartfalen",
+        "url": "https://www.thuisarts.nl/hartfalen/ik-heb-hartfalen"
+      }
+    },
+    {
+      "id": "ziektebeelden-longen",
+      "titel": "Longen en infecties",
+      "niveau": 1,
+      "uitleg": [
+        "COPD en astma zijn allebei ziektes van de luchtwegen, maar ze werken anders. Bij COPD is de schade blijvend. Roken is bijna altijd de oorzaak.",
+        "Bij astma zijn de luchtwegen overgevoelig. Door een prikkel worden ze tijdelijk nauw.",
+        "Bij sepsis reageert het lichaam heel heftig op een infectie. Organen kunnen beschadigd raken. Snel herkennen en handelen is dan nodig."
+      ],
+      "onthoud": "COPD blijft, astma wisselt.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb net gehoord dat ik COPD heb",
+        "url": "https://www.thuisarts.nl/copd/ik-heb-net-gehoord-dat-ik-copd-heb"
+      }
+    },
+    {
+      "id": "ziektebeelden-overig",
+      "titel": "Diabetes, nieren, zenuwen en kanker",
+      "niveau": 1,
+      "uitleg": [
+        "Bij diabetes zit er te veel suiker in het bloed. Bij type 1 maakt de alvleesklier geen of te weinig insuline. Bij type 2 reageert het lichaam minder goed op insuline.",
+        "Een te lage bloedsuiker heet een hypo, een te hoge een hyper. Beide kunnen gevaarlijk worden.",
+        "Bij MS is de beschermlaag om zenuwen beschadigd. Baarmoederhalskanker ontstaat door een virus: HPV."
+      ],
+      "onthoud": "Type 1: te weinig insuline. Type 2: insuline werkt minder goed.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb diabetes type 1",
+        "url": "https://www.thuisarts.nl/diabetes-type-1/ik-heb-diabetes-type-1"
+      }
+    }
+  ],
+  "vragen": [
+    {
+      "id": "ziektebeelden-01",
+      "les": "ziektebeelden-hartvaat",
+      "vraag": "Wat gebeurt er bij hartfalen?",
+      "goed": "Het hart pompt minder goed",
+      "fout": [
+        {
+          "tekst": "Het hart staat stil",
+          "waarom": "Dan heet het een hartstilstand. Dat is iets anders."
+        },
+        {
+          "tekst": "Een kransslagader zit plots dicht",
+          "waarom": "Dat is een hartinfarct. Dat kan later wel hartfalen geven."
+        },
+        {
+          "tekst": "Het hart klopt altijd te snel",
+          "waarom": "De naam zegt iets over pompen, niet over het tempo."
+        }
+      ],
+      "uitleg": "Organen en spieren krijgen daardoor minder bloed, en dus minder zuurstof.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb hartfalen",
+        "url": "https://www.thuisarts.nl/hartfalen/ik-heb-hartfalen"
+      }
+    },
+    {
+      "id": "ziektebeelden-02",
+      "les": "ziektebeelden-hartvaat",
+      "vraag": "Iemand met hartfalen is vooral benauwd als hij plat ligt. Hoe komt dat?",
+      "goed": "Er zit vocht in de longen",
+      "fout": [
+        {
+          "tekst": "De luchtpijp klapt dicht",
+          "waarom": "De luchtpijp blijft open door ringen van kraakbeen."
+        },
+        {
+          "tekst": "De maag maakt te veel zuur",
+          "waarom": "Dat kan brandend maagzuur geven, maar verklaart dit niet."
+        },
+        {
+          "tekst": "Het hart maakt te veel rode bloedcellen",
+          "waarom": "Bloedcellen worden in het beenmerg gemaakt."
+        }
+      ],
+      "uitleg": "Bij hartfalen lekt vocht uit de bloedvaten, ook naar de longen. Liggend merk je dat vaak het meest.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb hartfalen",
+        "url": "https://www.thuisarts.nl/hartfalen/ik-heb-hartfalen"
+      }
+    },
+    {
+      "id": "ziektebeelden-03",
+      "les": "ziektebeelden-hartvaat",
+      "vraag": "Waarom moet iemand met hartfalen vaak 's nachts plassen?",
+      "goed": "Vocht uit de benen gaat terug naar het bloed",
+      "fout": [
+        {
+          "tekst": "De blaas krimpt in de nacht",
+          "waarom": "De blaas wordt 's nachts niet kleiner."
+        },
+        {
+          "tekst": "De nieren werken alleen in het donker",
+          "waarom": "Nieren werken dag en nacht."
+        },
+        {
+          "tekst": "Liggen maakt altijd extra dorst",
+          "waarom": "Het gaat om vocht dat al in het lichaam zat."
+        }
+      ],
+      "uitleg": "Als je ligt, komt het vocht uit de benen terug in de bloedvaten. De nieren maken er plas van.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb hartfalen",
+        "url": "https://www.thuisarts.nl/hartfalen/ik-heb-hartfalen"
+      }
+    },
+    {
+      "id": "ziektebeelden-04",
+      "les": "ziektebeelden-hartvaat",
+      "vraag": "Iemand met hartfalen wordt snel zwaarder en krijgt dikke enkels. Waar denk je aan?",
+      "goed": "Vocht vasthouden",
+      "fout": [
+        {
+          "tekst": "Meer spieren",
+          "waarom": "Spieren groeien niet in korte tijd zo snel."
+        },
+        {
+          "tekst": "Uitdroging",
+          "waarom": "Dan is er juist te weinig vocht."
+        },
+        {
+          "tekst": "Te veel vezels gegeten",
+          "waarom": "Dat verklaart de dikke enkels niet."
+        }
+      ],
+      "uitleg": "Snel zwaarder worden met dikkere enkels past bij vocht dat uit de bloedvaten lekt. Meld dit.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb hartfalen",
+        "url": "https://www.thuisarts.nl/hartfalen/ik-heb-hartfalen"
+      }
+    },
+    {
+      "id": "ziektebeelden-05",
+      "les": "ziektebeelden-hartvaat",
+      "vraag": "Wat is de oorzaak van de schade bij een hartinfarct?",
+      "goed": "Een deel van de hartspier krijgt te weinig zuurstof",
+      "fout": [
+        {
+          "tekst": "Een bacterie tast de hartklep aan",
+          "waarom": "Dat is een infectie, geen infarct."
+        },
+        {
+          "tekst": "Het hart krijgt te veel zuurstof",
+          "waarom": "Het gaat juist om een tekort."
+        },
+        {
+          "tekst": "De hartzenuw is doorgesneden",
+          "waarom": "Bij een infarct gaat het om een bloedvat."
+        }
+      ],
+      "uitleg": "Meestal zit er een bloedprop in een kransslagader. Cellen achter de prop gaan kapot.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Wat gebeurt er als ik een hartaanval heb?",
+        "url": "https://www.thuisarts.nl/hartaanval/wat-gebeurt-er-als-ik-hartaanval-heb"
+      }
+    },
+    {
+      "id": "ziektebeelden-06",
+      "les": "ziektebeelden-hartvaat",
+      "vraag": "Hoe heten de bloedvaten die de hartspier zelf van bloed voorzien?",
+      "goed": "Kransslagaders",
+      "fout": [
+        {
+          "tekst": "Halsslagaders",
+          "waarom": "Die brengen bloed naar het hoofd."
+        },
+        {
+          "tekst": "Longaders",
+          "waarom": "Die brengen bloed van de longen naar het hart."
+        },
+        {
+          "tekst": "Lymfevaten",
+          "waarom": "Die vervoeren lymfe."
+        }
+      ],
+      "uitleg": "De kransslagaders lopen aan de buitenkant van het hart.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Wat gebeurt er als ik een hartaanval heb?",
+        "url": "https://www.thuisarts.nl/hartaanval/wat-gebeurt-er-als-ik-hartaanval-heb"
+      }
+    },
+    {
+      "id": "ziektebeelden-07",
+      "les": "ziektebeelden-hartvaat",
+      "vraag": "Wat past het best bij een hartinfarct?",
+      "goed": "Drukkende pijn op de borst die in rust niet weggaat",
+      "fout": [
+        {
+          "tekst": "Pijn in de grote teen die in rust weggaat",
+          "waarom": "Dit hoort niet bij de bekende klachten van een infarct."
+        },
+        {
+          "tekst": "Jeuk in de huidplooien",
+          "waarom": "Dat past bij smetplekken."
+        },
+        {
+          "tekst": "Alleen een verstopte neus",
+          "waarom": "Dat past bij een verkoudheid."
+        }
+      ],
+      "uitleg": "Vaak horen er ook zweten, misselijkheid of benauwdheid bij. Let op: ouderen hebben vaker géén pijn op de borst.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Wat gebeurt er als ik een hartaanval heb?",
+        "url": "https://www.thuisarts.nl/hartaanval/wat-gebeurt-er-als-ik-hartaanval-heb"
+      }
+    },
+    {
+      "id": "ziektebeelden-08",
+      "les": "ziektebeelden-hartvaat",
+      "vraag": "Wat voel je aan de pols bij boezemfibrilleren?",
+      "goed": "Een onregelmatige hartslag",
+      "fout": [
+        {
+          "tekst": "Een heel regelmatige, trage hartslag",
+          "waarom": "Kenmerkend is juist dat het ritme niet klopt."
+        },
+        {
+          "tekst": "Helemaal geen hartslag",
+          "waarom": "Dan is er een heel andere, acute situatie."
+        },
+        {
+          "tekst": "Een normale hartslag, maar warmer",
+          "waarom": "Warmte zegt niets over het ritme."
+        }
+      ],
+      "uitleg": "Er zijn te veel elektrische seintjes in de boezems. Het ritme raakt in de war en is vaak te snel.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb boezem-fibrilleren",
+        "url": "https://www.thuisarts.nl/boezem-fibrilleren/ik-heb-boezem-fibrilleren"
+      }
+    },
+    {
+      "id": "ziektebeelden-09",
+      "les": "ziektebeelden-hartvaat",
+      "vraag": "Welke complicatie van boezemfibrilleren probeer je met bloedverdunners te voorkomen?",
+      "goed": "Een herseninfarct",
+      "fout": [
+        {
+          "tekst": "Een blaasontsteking",
+          "waarom": "Die komt meestal door bacteriën."
+        },
+        {
+          "tekst": "Bloedarmoede",
+          "waarom": "Bloedverdunners voorkomen dat niet."
+        },
+        {
+          "tekst": "Astma",
+          "waarom": "Dat is een ziekte van de luchtwegen."
+        }
+      ],
+      "uitleg": "In het hart kan een bloedprop ontstaan. Die kan een bloedvat in de hersenen afsluiten.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb boezem-fibrilleren",
+        "url": "https://www.thuisarts.nl/boezem-fibrilleren/ik-heb-boezem-fibrilleren"
+      }
+    },
+    {
+      "id": "ziektebeelden-10",
+      "les": "ziektebeelden-hartvaat",
+      "vraag": "Wat is een longembolie?",
+      "goed": "Een bloedprop in een bloedvat van de long",
+      "fout": [
+        {
+          "tekst": "Een ontsteking van de longblaasjes",
+          "waarom": "Dat is een longontsteking."
+        },
+        {
+          "tekst": "Een klaplong",
+          "waarom": "Dan zit er lucht tussen long en borstwand."
+        },
+        {
+          "tekst": "Een kramp van de luchtwegen",
+          "waarom": "Dat past bij astma."
+        }
+      ],
+      "uitleg": "De prop komt meestal uit een been en stroomt met het bloed mee naar de long.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Heb ik een longembolie?",
+        "url": "https://www.thuisarts.nl/longembolie/heb-ik-longembolie"
+      }
+    },
+    {
+      "id": "ziektebeelden-11",
+      "les": "ziektebeelden-hartvaat",
+      "vraag": "Wie heeft een grotere kans op een bloedprop in het been?",
+      "goed": "Iemand die lang in bed moet liggen",
+      "fout": [
+        {
+          "tekst": "Iemand die elke dag fietst",
+          "waarom": "Bewegen houdt de bloedstroom in de benen juist op gang."
+        },
+        {
+          "tekst": "Iemand die veel groente eet",
+          "waarom": "Dat staat niet bij de risicofactoren."
+        },
+        {
+          "tekst": "Iemand die elke dag wandelt",
+          "waarom": "Ook wandelen helpt de bloedstroom."
+        }
+      ],
+      "uitleg": "Zonder beweging van de kuiten stroomt het bloed langzamer. Dan ontstaat makkelijker een prop.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Heb ik een longembolie?",
+        "url": "https://www.thuisarts.nl/longembolie/heb-ik-longembolie"
+      }
+    },
+    {
+      "id": "ziektebeelden-12",
+      "les": "ziektebeelden-hartvaat",
+      "vraag": "Wat is er bij aortaklepstenose aan de hand?",
+      "goed": "De aortaklep gaat niet goed open",
+      "fout": [
+        {
+          "tekst": "De aortaklep ontbreekt altijd",
+          "waarom": "De klep is er wel, maar is vernauwd."
+        },
+        {
+          "tekst": "De aorta is gescheurd",
+          "waarom": "Dat is een ander ziektebeeld."
+        },
+        {
+          "tekst": "De longslagader zit dicht",
+          "waarom": "Dat past bij een longembolie."
+        }
+      ],
+      "uitleg": "Er kan minder bloed door de klep. De linkerkamer moet harder werken en de wand wordt dikker.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Aortic stenosis",
+        "url": "https://medlineplus.gov/ency/article/000178.htm"
+      }
+    },
+    {
+      "id": "ziektebeelden-13",
+      "les": "ziektebeelden-longen",
+      "vraag": "Wat is de meest voorkomende oorzaak van COPD?",
+      "goed": "Roken",
+      "fout": [
+        {
+          "tekst": "Een pollenallergie",
+          "waarom": "Dat past eerder bij astma of hooikoorts."
+        },
+        {
+          "tekst": "Te weinig drinken",
+          "waarom": "Dat geeft uitdroging."
+        },
+        {
+          "tekst": "Een bacterie in de blaas",
+          "waarom": "Dat geeft een blaasontsteking."
+        }
+      ],
+      "uitleg": "COPD komt bijna altijd door roken, ook door roken van vroeger. Fijnstof of een zeldzaam erfelijk eiwittekort kan ook meespelen.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb net gehoord dat ik COPD heb",
+        "url": "https://www.thuisarts.nl/copd/ik-heb-net-gehoord-dat-ik-copd-heb"
+      }
+    },
+    {
+      "id": "ziektebeelden-14",
+      "les": "ziektebeelden-longen",
+      "vraag": "Met welk onderzoek stelt de huisartsenpraktijk vast of iemand COPD heeft?",
+      "goed": "Een longfunctietest (blaastest)",
+      "fout": [
+        {
+          "tekst": "Een longfoto",
+          "waarom": "Op een longfoto is COPD niet te zien."
+        },
+        {
+          "tekst": "Een hartfilmpje",
+          "waarom": "Dat laat de elektrische activiteit van het hart zien."
+        },
+        {
+          "tekst": "Een urinetest",
+          "waarom": "Die zegt niets over de luchtstroom."
+        }
+      ],
+      "uitleg": "Bij spirometrie meet je hoeveel lucht iemand uitblaast en hoe snel.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik word onderzocht op COPD",
+        "url": "https://www.thuisarts.nl/copd/ik-word-onderzocht-op-copd"
+      }
+    },
+    {
+      "id": "ziektebeelden-15",
+      "les": "ziektebeelden-longen",
+      "vraag": "Wat is een belangrijk verschil tussen COPD en astma?",
+      "goed": "Bij COPD is de schade blijvend",
+      "fout": [
+        {
+          "tekst": "Alleen bij astma heb je klachten",
+          "waarom": "Beide ziektes kunnen klachten geven."
+        },
+        {
+          "tekst": "COPD komt vooral bij baby's voor",
+          "waarom": "De meeste mensen met COPD zijn ouder dan 40 jaar."
+        },
+        {
+          "tekst": "Astma komt altijd door roken",
+          "waarom": "Astma is overgevoeligheid. Rook is wel een prikkel."
+        }
+      ],
+      "uitleg": "Bij astma worden de luchtwegen tijdelijk nauwer. Bij COPD gaat de schade niet meer weg.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb net gehoord dat ik COPD heb",
+        "url": "https://www.thuisarts.nl/copd/ik-heb-net-gehoord-dat-ik-copd-heb"
+      }
+    },
+    {
+      "id": "ziektebeelden-16",
+      "les": "ziektebeelden-longen",
+      "vraag": "Wat gebeurt er in de luchtwegen bij een astma-aanval?",
+      "goed": "De spiertjes trekken samen en het slijmvlies zwelt op",
+      "fout": [
+        {
+          "tekst": "De luchtwegen worden veel wijder",
+          "waarom": "Ze worden juist nauwer."
+        },
+        {
+          "tekst": "De longblaasjes vullen zich met bloed",
+          "waarom": "Dat hoort niet bij astma."
+        },
+        {
+          "tekst": "De luchtpijp scheurt",
+          "waarom": "Dat hoort niet bij astma."
+        }
+      ],
+      "uitleg": "Er komt ook meer slijm. Er blijft minder ruimte over om te ademen.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Mijn kind heeft (misschien) astma",
+        "url": "https://www.thuisarts.nl/astma-bij-kinderen/mijn-kind-heeft-misschien-astma"
+      }
+    },
+    {
+      "id": "ziektebeelden-17",
+      "les": "ziektebeelden-longen",
+      "vraag": "Vanaf welke leeftijd wordt meestal pas duidelijk of een kind echt astma heeft?",
+      "goed": "Vanaf ongeveer 6 jaar",
+      "fout": [
+        {
+          "tekst": "Direct na de geboorte",
+          "waarom": "Bij jonge kinderen verdwijnen de klachten vaak weer."
+        },
+        {
+          "tekst": "Vanaf ongeveer 1 jaar",
+          "waarom": "Dan is het nog niet goed te zeggen."
+        },
+        {
+          "tekst": "Pas vanaf 18 jaar",
+          "waarom": "Het is al eerder duidelijk."
+        }
+      ],
+      "uitleg": "Jonge kinderen piepen soms alleen als ze verkouden zijn. Meer dan de helft blijkt later geen astma te hebben.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Mijn kind heeft (misschien) astma",
+        "url": "https://www.thuisarts.nl/astma-bij-kinderen/mijn-kind-heeft-misschien-astma"
+      }
+    },
+    {
+      "id": "ziektebeelden-18",
+      "les": "ziektebeelden-longen",
+      "vraag": "Wat is sepsis?",
+      "goed": "Een heel heftige reactie van het lichaam op een infectie",
+      "fout": [
+        {
+          "tekst": "Een andere naam voor koorts",
+          "waarom": "Koorts kan erbij horen, maar is niet hetzelfde."
+        },
+        {
+          "tekst": "Een allergie voor antibiotica",
+          "waarom": "Sepsis komt door een infectie."
+        },
+        {
+          "tekst": "Een ontsteking van alleen de huid",
+          "waarom": "Bij sepsis kan het hele lichaam meedoen."
+        }
+      ],
+      "uitleg": "De reactie is zo heftig dat organen beschadigd raken. Sepsis is levensbedreigend.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb een sepsis",
+        "url": "https://www.thuisarts.nl/sepsis/ik-heb-sepsis"
+      }
+    },
+    {
+      "id": "ziektebeelden-19",
+      "les": "ziektebeelden-longen",
+      "vraag": "Welke lichaamstemperatuur kan bij sepsis passen?",
+      "goed": "Zowel koorts als een te lage temperatuur",
+      "fout": [
+        {
+          "tekst": "Alleen hoge koorts",
+          "waarom": "Een te lage temperatuur kan ook."
+        },
+        {
+          "tekst": "Alleen een te lage temperatuur",
+          "waarom": "Koorts komt ook voor."
+        },
+        {
+          "tekst": "Altijd een normale temperatuur",
+          "waarom": "Een afwijking is juist een signaal."
+        }
+      ],
+      "uitleg": "Laat je dus niet geruststellen door het ontbreken van koorts. Kijk ook naar ademhaling, hartslag en helderheid.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb een sepsis",
+        "url": "https://www.thuisarts.nl/sepsis/ik-heb-sepsis"
+      }
+    },
+    {
+      "id": "ziektebeelden-20",
+      "les": "ziektebeelden-longen",
+      "vraag": "Welke groep heeft een grotere kans op sepsis?",
+      "goed": "Mensen met een slechte afweer",
+      "fout": [
+        {
+          "tekst": "Mensen die elke dag wandelen",
+          "waarom": "Wandelen maakt de kans niet groter."
+        },
+        {
+          "tekst": "Mensen die weinig zout eten",
+          "waarom": "Dat is geen risicofactor voor sepsis."
+        },
+        {
+          "tekst": "Mensen die een bril dragen",
+          "waarom": "Dat heeft er niets mee te maken."
+        }
+      ],
+      "uitleg": "Denk aan chemotherapie, een chronische ziekte of geen milt. Ook een blaaskatheter of een recente operatie vergroot de kans.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb een sepsis",
+        "url": "https://www.thuisarts.nl/sepsis/ik-heb-sepsis"
+      }
+    },
+    {
+      "id": "ziektebeelden-21",
+      "les": "ziektebeelden-longen",
+      "vraag": "Wat is meningitis?",
+      "goed": "Een ontsteking van het vlies om de hersenen",
+      "fout": [
+        {
+          "tekst": "Een ontsteking van de hartspier",
+          "waarom": "Dat heet myocarditis."
+        },
+        {
+          "tekst": "Een bloedprop in de hersenen",
+          "waarom": "Dat geeft een herseninfarct."
+        },
+        {
+          "tekst": "Een breuk van de schedel",
+          "waarom": "Dat is letsel, geen ontsteking."
+        }
+      ],
+      "uitleg": "Het komt meestal door een virus of een bacterie. Snel naar het ziekenhuis is nodig.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Mijn kind heeft misschien hersenvlies-ontsteking",
+        "url": "https://www.thuisarts.nl/hersenvlies-ontsteking/mijn-kind-heeft-misschien-hersenvlies-ontsteking"
+      }
+    },
+    {
+      "id": "ziektebeelden-22",
+      "les": "ziektebeelden-longen",
+      "vraag": "Waar zit de pijn bij een blindedarmontsteking vaak eerst, en later?",
+      "goed": "Eerst rond de navel, later rechtsonder",
+      "fout": [
+        {
+          "tekst": "Eerst rechtsonder, later rond de navel",
+          "waarom": "De volgorde is meestal andersom."
+        },
+        {
+          "tekst": "Eerst linksboven, later in de rug",
+          "waarom": "Dit past niet bij het bekende beloop."
+        },
+        {
+          "tekst": "Alleen in de borst",
+          "waarom": "De pijn zit in de buik."
+        }
+      ],
+      "uitleg": "De pijn verplaatst zich vaak en wordt steeds erger. Hoesten en bewegen doen pijn.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik denk dat mijn kind een blindedarm-ontsteking heeft",
+        "url": "https://www.thuisarts.nl/blindedarm-ontsteking/ik-denk-dat-mijn-kind-blindedarm-ontsteking-heeft"
+      }
+    },
+    {
+      "id": "ziektebeelden-23",
+      "les": "ziektebeelden-longen",
+      "vraag": "Hoe komen bacteriën meestal in de blaas bij een blaasontsteking?",
+      "goed": "Via de plasbuis",
+      "fout": [
+        {
+          "tekst": "Via de slokdarm",
+          "waarom": "Die loopt naar de maag."
+        },
+        {
+          "tekst": "Via de longen",
+          "waarom": "Die hebben geen verbinding met de blaas."
+        },
+        {
+          "tekst": "Via het oor",
+          "waarom": "Dat heeft er niets mee te maken."
+        }
+      ],
+      "uitleg": "Vaak zijn het bacteriën uit de darm, die ook rond anus en plasbuis zitten.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb blaasontsteking (vrouw)",
+        "url": "https://www.thuisarts.nl/blaasontsteking-bij-vrouwen/ik-heb-blaasontsteking-vrouw"
+      }
+    },
+    {
+      "id": "ziektebeelden-24",
+      "les": "ziektebeelden-overig",
+      "vraag": "Wat is er aan de hand bij diabetes type 1?",
+      "goed": "De alvleesklier maakt geen of te weinig insuline",
+      "fout": [
+        {
+          "tekst": "De lever maakt te veel gal",
+          "waarom": "Dat heeft niets met diabetes te maken."
+        },
+        {
+          "tekst": "Het lichaam maakt veel te veel insuline",
+          "waarom": "Het gaat juist om een tekort."
+        },
+        {
+          "tekst": "De nieren maken suiker",
+          "waarom": "Bij diabetes blijft er te veel suiker in het bloed."
+        }
+      ],
+      "uitleg": "Zonder insuline komt suiker niet goed in de cellen. Daarom moet iemand met type 1 insuline gebruiken.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb diabetes type 1",
+        "url": "https://www.thuisarts.nl/diabetes-type-1/ik-heb-diabetes-type-1"
+      }
+    },
+    {
+      "id": "ziektebeelden-25",
+      "les": "ziektebeelden-overig",
+      "vraag": "Wat klopt over het ontstaan van diabetes type 1?",
+      "goed": "Het komt niet door ongezond eten",
+      "fout": [
+        {
+          "tekst": "Het komt door te weinig bewegen",
+          "waarom": "Dat speelt wel mee bij type 2."
+        },
+        {
+          "tekst": "Het komt door te veel suiker eten",
+          "waarom": "Dat is een bekend misverstand."
+        },
+        {
+          "tekst": "Je krijgt het door besmetting",
+          "waarom": "Diabetes is niet besmettelijk."
+        }
+      ],
+      "uitleg": "Bij type 1 heeft de eigen afweer de cellen aangevallen die insuline maken.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb diabetes type 1",
+        "url": "https://www.thuisarts.nl/diabetes-type-1/ik-heb-diabetes-type-1"
+      }
+    },
+    {
+      "id": "ziektebeelden-26",
+      "les": "ziektebeelden-overig",
+      "vraag": "Wat gaat er mis bij diabetes type 2?",
+      "goed": "Het lichaam reageert minder goed op insuline",
+      "fout": [
+        {
+          "tekst": "De bloedsuiker is altijd te laag",
+          "waarom": "Die is juist te hoog."
+        },
+        {
+          "tekst": "De alvleesklier is weggehaald",
+          "waarom": "Dat is niet de gewone oorzaak."
+        },
+        {
+          "tekst": "De longen nemen te weinig suiker op",
+          "waarom": "Longen nemen zuurstof op, geen suiker."
+        }
+      ],
+      "uitleg": "Er blijft te veel suiker in het bloed. Overgewicht en weinig bewegen vergroten de kans.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb diabetes type 2",
+        "url": "https://www.thuisarts.nl/diabetes-type-2/ik-heb-diabetes-type-2"
+      }
+    },
+    {
+      "id": "ziektebeelden-27",
+      "les": "ziektebeelden-overig",
+      "vraag": "Welke klachten passen bij een hypo?",
+      "goed": "Honger, duizelig en verward",
+      "fout": [
+        {
+          "tekst": "Veel dorst en een droge mond",
+          "waarom": "Dat past bij een te hoge bloedsuiker."
+        },
+        {
+          "tekst": "Een stijve nek en koorts",
+          "waarom": "Dat kan passen bij meningitis."
+        },
+        {
+          "tekst": "Dikke enkels en gewichtstoename",
+          "waarom": "Dat past bij vocht vasthouden."
+        }
+      ],
+      "uitleg": "Ook zweten, trillen en hartkloppingen horen bij een hypo. De hersenen krijgen te weinig brandstof.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb diabetes type 1",
+        "url": "https://www.thuisarts.nl/diabetes-type-1/ik-heb-diabetes-type-1"
+      }
+    },
+    {
+      "id": "ziektebeelden-28",
+      "les": "ziektebeelden-overig",
+      "vraag": "Wat kan te veel insuline veroorzaken?",
+      "goed": "Een te lage bloedsuiker",
+      "fout": [
+        {
+          "tekst": "Een te hoge bloedsuiker",
+          "waarom": "Dat komt juist door te weinig insuline."
+        },
+        {
+          "tekst": "Een blaasontsteking",
+          "waarom": "Die komt door bacteriën."
+        },
+        {
+          "tekst": "Een hogere bloeddruk door zout",
+          "waarom": "Dat is een ander mechanisme."
+        }
+      ],
+      "uitleg": "Insuline haalt suiker uit het bloed. Te veel insuline geeft dus een hypo.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb diabetes type 1",
+        "url": "https://www.thuisarts.nl/diabetes-type-1/ik-heb-diabetes-type-1"
+      }
+    },
+    {
+      "id": "ziektebeelden-29",
+      "les": "ziektebeelden-overig",
+      "vraag": "Welke schade kan jarenlang te hoge bloedsuiker geven?",
+      "goed": "Schade aan ogen, nieren, zenuwen en bloedvaten",
+      "fout": [
+        {
+          "tekst": "Alleen schade aan het haar",
+          "waarom": "Haar staat niet bij de bekende gevolgen."
+        },
+        {
+          "tekst": "Alleen schade aan de tanden",
+          "waarom": "De schade gaat veel verder."
+        },
+        {
+          "tekst": "Geen schade, het went",
+          "waarom": "Ook zonder klachten kan er schade ontstaan."
+        }
+      ],
+      "uitleg": "Daarom zijn controles belangrijk, ook van de voeten. Wondjes kunnen slecht genezen.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb diabetes type 2",
+        "url": "https://www.thuisarts.nl/diabetes-type-2/ik-heb-diabetes-type-2"
+      }
+    },
+    {
+      "id": "ziektebeelden-30",
+      "les": "ziektebeelden-overig",
+      "vraag": "Wat is er beschadigd bij multiple sclerose (MS)?",
+      "goed": "De beschermlaag om de zenuwen",
+      "fout": [
+        {
+          "tekst": "De wand van de slagaders",
+          "waarom": "Dat past bij slagaderverkalking."
+        },
+        {
+          "tekst": "Het kraakbeen in de knie",
+          "waarom": "Dat past bij artrose."
+        },
+        {
+          "tekst": "De filters in de nier",
+          "waarom": "Dat past bij nierschade."
+        }
+      ],
+      "uitleg": "Door ontstekingen en littekens in die laag komen seintjes niet goed over.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb MS",
+        "url": "https://www.thuisarts.nl/ms/ik-heb-ms"
+      }
+    },
+    {
+      "id": "ziektebeelden-31",
+      "les": "ziektebeelden-overig",
+      "vraag": "Waarmee begint MS vaak?",
+      "goed": "Moeheid en minder goed zien met één oog",
+      "fout": [
+        {
+          "tekst": "Hoesten met veel slijm",
+          "waarom": "Dat past bij een longziekte."
+        },
+        {
+          "tekst": "Pijn rechtsonder in de buik",
+          "waarom": "Dat past bij een blindedarmontsteking."
+        },
+        {
+          "tekst": "Gele huid en geel oogwit",
+          "waarom": "Dat past bij geelzucht."
+        }
+      ],
+      "uitleg": "Daarna kunnen andere klachten komen, zoals tintelingen of minder kracht. Welke, hangt af van de zenuwen die geraakt zijn.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb MS",
+        "url": "https://www.thuisarts.nl/ms/ik-heb-ms"
+      }
+    },
+    {
+      "id": "ziektebeelden-32",
+      "les": "ziektebeelden-overig",
+      "vraag": "Wat kan er gebeuren als de nieren slecht werken?",
+      "goed": "Er blijven afvalstoffen in het bloed",
+      "fout": [
+        {
+          "tekst": "Er wordt te veel insuline gemaakt",
+          "waarom": "Insuline komt uit de alvleesklier."
+        },
+        {
+          "tekst": "De longen nemen de plas over",
+          "waarom": "Longen maken geen plas."
+        },
+        {
+          "tekst": "De gal raakt op",
+          "waarom": "Gal komt uit de lever."
+        }
+      ],
+      "uitleg": "Ook kan iemand vocht vasthouden, een hoge bloeddruk krijgen of bloedarmoede krijgen.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb nierschade",
+        "url": "https://www.thuisarts.nl/nierschade/ik-heb-nierschade"
+      }
+    },
+    {
+      "id": "ziektebeelden-33",
+      "les": "ziektebeelden-overig",
+      "vraag": "Waardoor ontstaat baarmoederhalskanker?",
+      "goed": "Door langdurige infectie met HPV",
+      "fout": [
+        {
+          "tekst": "Door een bacterie uit de darm",
+          "waarom": "Die kan een blaasontsteking geven."
+        },
+        {
+          "tekst": "Door te veel suiker",
+          "waarom": "Dat is niet de oorzaak."
+        },
+        {
+          "tekst": "Door slechte hygiëne",
+          "waarom": "HPV krijg je via seks. Bijna iedereen krijgt het een keer."
+        }
+      ],
+      "uitleg": "Meestal ruimt je afweer het virus op. Soms blijft het jaren en veranderen cellen.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb baarmoederhalskanker",
+        "url": "https://www.thuisarts.nl/baarmoederhals-kanker/ik-heb-baarmoederhals-kanker"
+      }
+    }
+  ]
+}

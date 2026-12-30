@@ -1,0 +1,894 @@
+{
+  "thema": "preventie",
+  "niveau": 1,
+  "lessen": [
+    {
+      "id": "preventie-fase",
+      "titel": "Wanneer in het ziekteproces?",
+      "niveau": 1,
+      "uitleg": [
+        "Preventie is voorkomen dat iemand ziek wordt, of voorkomen dat het erger wordt. Je kunt kijken naar het moment.",
+        "Primair: iemand is nog gezond en je wilt dat zo houden. Secundair: je spoort een ziekte vroeg op. Tertiair: iemand is al ziek en je voorkomt complicaties."
+      ],
+      "onthoud": "Eerst voorkomen, dan vroeg vinden, dan erger voorkomen.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "V&VN: Preventie & leefstijl",
+        "url": "https://www.venvn.nl/thema-s/preventie-leefstijl"
+      }
+    },
+    {
+      "id": "preventie-doelgroep",
+      "titel": "Voor wie is het?",
+      "niveau": 1,
+      "uitleg": [
+        "Je kunt preventie ook indelen naar de mensen voor wie het is.",
+        "Universeel is voor iedereen. Selectief is voor groepen met meer risico. Geïndiceerd is voor iemand met beginnende klachten. Zorggerelateerd is voor mensen die al een ziekte hebben."
+      ],
+      "onthoud": "Van iedereen, naar een groep, naar één persoon met klachten, naar iemand die ziek is.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "V&VN: Preventie & leefstijl",
+        "url": "https://www.venvn.nl/thema-s/preventie-leefstijl"
+      }
+    },
+    {
+      "id": "preventie-leefstijl",
+      "titel": "Leefstijl en wijk",
+      "niveau": 1,
+      "uitleg": [
+        "Leefstijl gaat over gewoonten: eten, bewegen, slapen, roken, alcohol, stress en contact met anderen. Het is een deel van preventie.",
+        "In de wijk kom je achter de voordeur. Daardoor zie je problemen vaak vroeg.",
+        "De wens van de zorgvrager staat voorop. Je helpt iemand kiezen, je legt niets op."
+      ],
+      "onthoud": "Preventie is het geheel, leefstijl is er een deel van.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "V&VN: Preventie & leefstijl",
+        "url": "https://www.venvn.nl/thema-s/preventie-leefstijl"
+      }
+    }
+  ],
+  "vragen": [
+    {
+      "id": "preventie-01",
+      "les": "preventie-fase",
+      "vraag": "Wat is het doel van primaire preventie?",
+      "goed": "Voorkomen dat iemand ziek wordt",
+      "fout": [
+        {
+          "tekst": "Een ziekte vroeg opsporen",
+          "waarom": "Dat is secundaire preventie."
+        },
+        {
+          "tekst": "Complicaties voorkomen bij zieke mensen",
+          "waarom": "Dat is tertiaire preventie."
+        },
+        {
+          "tekst": "Een ziekte genezen met een operatie",
+          "waarom": "Dat is behandelen, geen preventie."
+        }
+      ],
+      "uitleg": "Je neemt oorzaken weg of maakt risico's kleiner bij gezonde mensen.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "V&VN: Preventie & leefstijl",
+        "url": "https://www.venvn.nl/thema-s/preventie-leefstijl"
+      }
+    },
+    {
+      "id": "preventie-02",
+      "les": "preventie-fase",
+      "vraag": "Kinderen krijgen een vaccinatie. Welke preventie is dit?",
+      "goed": "Primaire preventie",
+      "fout": [
+        {
+          "tekst": "Secundaire preventie",
+          "waarom": "Dan zoek je naar een ziekte die al begonnen is."
+        },
+        {
+          "tekst": "Tertiaire preventie",
+          "waarom": "Dan is iemand al ziek."
+        },
+        {
+          "tekst": "Geen preventie",
+          "waarom": "Een vaccinatie voorkomt juist ziekte."
+        }
+      ],
+      "uitleg": "De kinderen zijn gezond en je wilt voorkomen dat ze de ziekte krijgen.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "V&VN: Preventie & leefstijl",
+        "url": "https://www.venvn.nl/thema-s/preventie-leefstijl"
+      }
+    },
+    {
+      "id": "preventie-03",
+      "les": "preventie-fase",
+      "vraag": "Welke preventie past bij een bevolkingsonderzoek?",
+      "goed": "Secundaire preventie",
+      "fout": [
+        {
+          "tekst": "Primaire preventie",
+          "waarom": "Dan voorkom je dat de ziekte ontstaat."
+        },
+        {
+          "tekst": "Tertiaire preventie",
+          "waarom": "Dan is de ziekte al bekend."
+        },
+        {
+          "tekst": "Zorggerelateerde preventie",
+          "waarom": "Die is voor mensen met een ziekte."
+        }
+      ],
+      "uitleg": "Je zoekt een ziekte op in een vroeg stadium. Dan is behandelen vaak makkelijker.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "V&VN: Preventie & leefstijl",
+        "url": "https://www.venvn.nl/thema-s/preventie-leefstijl"
+      }
+    },
+    {
+      "id": "preventie-04",
+      "les": "preventie-fase",
+      "vraag": "Na een hartinfarct volgt iemand een beweegprogramma. Welke preventie is dit?",
+      "goed": "Tertiaire preventie",
+      "fout": [
+        {
+          "tekst": "Primaire preventie",
+          "waarom": "Het infarct is al gebeurd."
+        },
+        {
+          "tekst": "Secundaire preventie",
+          "waarom": "Het gaat hier niet om vroeg opsporen."
+        },
+        {
+          "tekst": "Universele preventie",
+          "waarom": "Die is voor de hele bevolking."
+        }
+      ],
+      "uitleg": "Iemand is al ziek geweest. Je wilt complicaties voorkomen en herstel steunen.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "V&VN: Preventie & leefstijl",
+        "url": "https://www.venvn.nl/thema-s/preventie-leefstijl"
+      }
+    },
+    {
+      "id": "preventie-05",
+      "les": "preventie-fase",
+      "vraag": "Een campagne moedigt iedereen aan om niet te gaan roken. Welke fase is dit?",
+      "goed": "Primair",
+      "fout": [
+        {
+          "tekst": "Secundair",
+          "waarom": "Er wordt geen beginnende ziekte opgespoord."
+        },
+        {
+          "tekst": "Tertiair",
+          "waarom": "De campagne is niet voor mensen die al ziek zijn."
+        },
+        {
+          "tekst": "Curatief",
+          "waarom": "Dat betekent genezen."
+        }
+      ],
+      "uitleg": "De campagne neemt een oorzaak van ziekte weg voordat mensen ziek zijn.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "V&VN: Preventie & leefstijl",
+        "url": "https://www.venvn.nl/thema-s/preventie-leefstijl"
+      }
+    },
+    {
+      "id": "preventie-06",
+      "les": "preventie-fase",
+      "vraag": "Iemand heeft verhoogde bloeddruk en krijgt leefstijlbegeleiding om erger te voorkomen. Welke fase is dit?",
+      "goed": "Secundair",
+      "fout": [
+        {
+          "tekst": "Primair",
+          "waarom": "Er is al een beginnend probleem gevonden."
+        },
+        {
+          "tekst": "Tertiair",
+          "waarom": "Er zijn nog geen complicaties van een ziekte."
+        },
+        {
+          "tekst": "Palliatief",
+          "waarom": "Dat gaat over zorg als genezen niet meer kan."
+        }
+      ],
+      "uitleg": "Je bent er vroeg bij en wilt voorkomen dat het erger wordt.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "V&VN: Preventie & leefstijl",
+        "url": "https://www.venvn.nl/thema-s/preventie-leefstijl"
+      }
+    },
+    {
+      "id": "preventie-07",
+      "les": "preventie-fase",
+      "vraag": "Wat is een doel van tertiaire preventie?",
+      "goed": "De zelfredzaamheid vergroten",
+      "fout": [
+        {
+          "tekst": "Gezonde kinderen vaccineren",
+          "waarom": "Dat is primaire preventie."
+        },
+        {
+          "tekst": "Een ziekte voor het eerst ontdekken",
+          "waarom": "Dat is secundaire preventie."
+        },
+        {
+          "tekst": "De hele bevolking voorlichten",
+          "waarom": "Dat is universele, primaire preventie."
+        }
+      ],
+      "uitleg": "Bij mensen die al ziek zijn, wil je ook beperkingen en complicaties voorkomen.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "V&VN: Preventie & leefstijl",
+        "url": "https://www.venvn.nl/thema-s/preventie-leefstijl"
+      }
+    },
+    {
+      "id": "preventie-08",
+      "les": "preventie-fase",
+      "vraag": "Wat is de juiste volgorde van vroeg naar laat?",
+      "goed": "Primair, secundair, tertiair",
+      "fout": [
+        {
+          "tekst": "Secundair, primair, tertiair",
+          "waarom": "Primair betekent eerst."
+        },
+        {
+          "tekst": "Tertiair, secundair, primair",
+          "waarom": "Dit is omgekeerd."
+        },
+        {
+          "tekst": "Primair, tertiair, secundair",
+          "waarom": "Vroeg opsporen komt voor complicaties voorkomen."
+        }
+      ],
+      "uitleg": "De namen betekenen gewoon eerste, tweede en derde.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "V&VN: Preventie & leefstijl",
+        "url": "https://www.venvn.nl/thema-s/preventie-leefstijl"
+      }
+    },
+    {
+      "id": "preventie-09",
+      "les": "preventie-doelgroep",
+      "vraag": "Voor wie is universele preventie?",
+      "goed": "Voor de hele bevolking",
+      "fout": [
+        {
+          "tekst": "Alleen voor mensen met een ziekte",
+          "waarom": "Dat is zorggerelateerde preventie."
+        },
+        {
+          "tekst": "Voor mensen met beginnende klachten",
+          "waarom": "Dat is geïndiceerde preventie."
+        },
+        {
+          "tekst": "Voor groepen met meer risico",
+          "waarom": "Dat is selectieve preventie."
+        }
+      ],
+      "uitleg": "Je maakt geen verschil tussen mensen met veel of weinig risico.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "V&VN: Preventie & leefstijl",
+        "url": "https://www.venvn.nl/thema-s/preventie-leefstijl"
+      }
+    },
+    {
+      "id": "preventie-10",
+      "les": "preventie-doelgroep",
+      "vraag": "Een ziekenhuisterrein wordt rookvrij. Welke preventie is dit?",
+      "goed": "Universele preventie",
+      "fout": [
+        {
+          "tekst": "Selectieve preventie",
+          "waarom": "Het geldt voor iedereen, niet voor één risicogroep."
+        },
+        {
+          "tekst": "Geïndiceerde preventie",
+          "waarom": "Er zijn geen klachten nodig."
+        },
+        {
+          "tekst": "Zorggerelateerde preventie",
+          "waarom": "Het is niet gericht op één ziekte."
+        }
+      ],
+      "uitleg": "Iedereen die er komt, heeft er voordeel van.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "V&VN: Preventie & leefstijl",
+        "url": "https://www.venvn.nl/thema-s/preventie-leefstijl"
+      }
+    },
+    {
+      "id": "preventie-11",
+      "les": "preventie-doelgroep",
+      "vraag": "Een beweegprogramma is speciaal voor ouderen, omdat zij meer risico lopen. Welke preventie is dit?",
+      "goed": "Selectieve preventie",
+      "fout": [
+        {
+          "tekst": "Universele preventie",
+          "waarom": "Dan zou het voor iedereen zijn."
+        },
+        {
+          "tekst": "Geïndiceerde preventie",
+          "waarom": "De ouderen hoeven nog geen klachten te hebben."
+        },
+        {
+          "tekst": "Zorggerelateerde preventie",
+          "waarom": "De ouderen hoeven geen ziekte te hebben."
+        }
+      ],
+      "uitleg": "Je kiest een groep met een verhoogd risico.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "V&VN: Preventie & leefstijl",
+        "url": "https://www.venvn.nl/thema-s/preventie-leefstijl"
+      }
+    },
+    {
+      "id": "preventie-12",
+      "les": "preventie-doelgroep",
+      "vraag": "Iemand is benauwd en krijgt hulp om te stoppen met roken. Welke preventie is dit?",
+      "goed": "Geïndiceerde preventie",
+      "fout": [
+        {
+          "tekst": "Universele preventie",
+          "waarom": "De hulp is voor één persoon met klachten."
+        },
+        {
+          "tekst": "Selectieve preventie",
+          "waarom": "Het gaat om klachten, niet alleen om een risicogroep."
+        },
+        {
+          "tekst": "Geen preventie",
+          "waarom": "Je voorkomt dat het erger wordt."
+        }
+      ],
+      "uitleg": "Er zijn beginnende klachten. Je helpt voordat het uitgroeit tot een ziekte.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "V&VN: Preventie & leefstijl",
+        "url": "https://www.venvn.nl/thema-s/preventie-leefstijl"
+      }
+    },
+    {
+      "id": "preventie-13",
+      "les": "preventie-doelgroep",
+      "vraag": "Je controleert de huid van een bedlegerige patiënt om drukplekken te voorkomen. Welke preventie is dit?",
+      "goed": "Zorggerelateerde preventie",
+      "fout": [
+        {
+          "tekst": "Universele preventie",
+          "waarom": "Het is niet voor de hele bevolking."
+        },
+        {
+          "tekst": "Selectieve preventie",
+          "waarom": "Het gaat om iemand die al zorg krijgt."
+        },
+        {
+          "tekst": "Primaire preventie voor gezonde mensen",
+          "waarom": "Deze patiënt is al ziek of beperkt."
+        }
+      ],
+      "uitleg": "Je voorkomt een complicatie bij iemand die al een aandoening heeft.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "V&VN: Preventie & leefstijl",
+        "url": "https://www.venvn.nl/thema-s/preventie-leefstijl"
+      }
+    },
+    {
+      "id": "preventie-14",
+      "les": "preventie-doelgroep",
+      "vraag": "Wat is het verschil tussen selectieve en geïndiceerde preventie?",
+      "goed": "Selectief is voor een risicogroep, geïndiceerd voor iemand met klachten",
+      "fout": [
+        {
+          "tekst": "Selectief is voor iedereen, geïndiceerd voor niemand",
+          "waarom": "Voor iedereen heet universeel."
+        },
+        {
+          "tekst": "Er is geen verschil",
+          "waarom": "Het gaat om een andere doelgroep."
+        },
+        {
+          "tekst": "Selectief is voor zieken, geïndiceerd voor gezonde mensen",
+          "waarom": "Dit draait het door elkaar."
+        }
+      ],
+      "uitleg": "Bij selectief hoeft niemand klachten te hebben. Bij geïndiceerd zijn er beginnende klachten.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "V&VN: Preventie & leefstijl",
+        "url": "https://www.venvn.nl/thema-s/preventie-leefstijl"
+      }
+    },
+    {
+      "id": "preventie-15",
+      "les": "preventie-doelgroep",
+      "vraag": "Iemand met kanker krijgt voedingsondersteuning tijdens de behandeling. Welke preventie is dit?",
+      "goed": "Zorggerelateerde preventie",
+      "fout": [
+        {
+          "tekst": "Universele preventie",
+          "waarom": "Het is niet voor iedereen bedoeld."
+        },
+        {
+          "tekst": "Selectieve preventie",
+          "waarom": "De persoon is al ziek."
+        },
+        {
+          "tekst": "Geïndiceerde preventie",
+          "waarom": "Er zijn meer dan beginnende klachten: er is een ziekte."
+        }
+      ],
+      "uitleg": "Je vermindert de last van de ziekte en voorkomt complicaties.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "V&VN: Preventie & leefstijl",
+        "url": "https://www.venvn.nl/thema-s/preventie-leefstijl"
+      }
+    },
+    {
+      "id": "preventie-16",
+      "les": "preventie-doelgroep",
+      "vraag": "Voorlichting over gezond eten voor alle inwoners van Nederland is...",
+      "goed": "universele preventie",
+      "fout": [
+        {
+          "tekst": "selectieve preventie",
+          "waarom": "Dan kies je een groep met meer risico."
+        },
+        {
+          "tekst": "geïndiceerde preventie",
+          "waarom": "Dan zijn er klachten."
+        },
+        {
+          "tekst": "zorggerelateerde preventie",
+          "waarom": "Dan is er een ziekte."
+        }
+      ],
+      "uitleg": "'Alle inwoners' is het sleutelwoord.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "V&VN: Preventie & leefstijl",
+        "url": "https://www.venvn.nl/thema-s/preventie-leefstijl"
+      }
+    },
+    {
+      "id": "preventie-17",
+      "les": "preventie-leefstijl",
+      "vraag": "Hoe verhouden preventie en leefstijl zich tot elkaar?",
+      "goed": "Leefstijl is een onderdeel van preventie",
+      "fout": [
+        {
+          "tekst": "Het is precies hetzelfde",
+          "waarom": "Preventie is breder."
+        },
+        {
+          "tekst": "Preventie is een onderdeel van leefstijl",
+          "waarom": "Het is andersom."
+        },
+        {
+          "tekst": "Ze hebben niets met elkaar te maken",
+          "waarom": "Gewoonten hebben veel invloed op gezondheid."
+        }
+      ],
+      "uitleg": "Ook vaccineren en vroeg opsporen zijn preventie, maar geen leefstijl.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "V&VN: Preventie & leefstijl",
+        "url": "https://www.venvn.nl/thema-s/preventie-leefstijl"
+      }
+    },
+    {
+      "id": "preventie-18",
+      "les": "preventie-leefstijl",
+      "vraag": "Welke hoort bij leefstijl?",
+      "goed": "Hoe je slaapt",
+      "fout": [
+        {
+          "tekst": "Je bloedgroep",
+          "waarom": "Die ligt vast bij je geboorte."
+        },
+        {
+          "tekst": "Je leeftijd",
+          "waarom": "Die kun je niet kiezen."
+        },
+        {
+          "tekst": "Je oogkleur",
+          "waarom": "Die is erfelijk."
+        }
+      ],
+      "uitleg": "Leefstijl is gedrag dat je kunt veranderen, zoals slapen, eten en bewegen.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "V&VN: Preventie & leefstijl",
+        "url": "https://www.venvn.nl/thema-s/preventie-leefstijl"
+      }
+    },
+    {
+      "id": "preventie-19",
+      "les": "preventie-leefstijl",
+      "vraag": "Wat staat voorop als je iemand helpt met zijn leefstijl?",
+      "goed": "Wat de zorgvrager zelf wil",
+      "fout": [
+        {
+          "tekst": "Wat jij zelf gezond vindt",
+          "waarom": "Jouw voorkeur is niet het uitgangspunt."
+        },
+        {
+          "tekst": "Wat het snelst klaar is",
+          "waarom": "Verandering kost tijd."
+        },
+        {
+          "tekst": "Wat de buren doen",
+          "waarom": "Het gaat om deze persoon."
+        }
+      ],
+      "uitleg": "Iemand houdt een verandering beter vol als die bij hem past.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "V&VN: Preventie & leefstijl",
+        "url": "https://www.venvn.nl/thema-s/preventie-leefstijl"
+      }
+    },
+    {
+      "id": "preventie-20",
+      "les": "preventie-leefstijl",
+      "vraag": "Wat is wijkgerichte preventie?",
+      "goed": "Samen met anderen problemen in een wijk voorkomen",
+      "fout": [
+        {
+          "tekst": "Alleen folders in de bus doen",
+          "waarom": "Het gaat juist om samenwerken en contact."
+        },
+        {
+          "tekst": "Alleen zieke mensen thuis verplegen",
+          "waarom": "Dat is wijkverpleging, maar nog geen wijkgerichte preventie."
+        },
+        {
+          "tekst": "Huizen in de wijk keuren",
+          "waarom": "Dat is geen taak van de verpleging."
+        }
+      ],
+      "uitleg": "Je werkt samen met bewoners, huisartsen, welzijnswerk en gemeente.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "V&VN: Wijkgerichte preventie",
+        "url": "https://www.venvn.nl/thema-s/wijkverpleging/wijkgerichte-preventie"
+      }
+    },
+    {
+      "id": "preventie-21",
+      "les": "preventie-leefstijl",
+      "vraag": "Waarom ziet een wijkverpleegkundige eenzaamheid vaak vroeg?",
+      "goed": "Zij komt bij mensen thuis",
+      "fout": [
+        {
+          "tekst": "Zij heeft er een meetapparaat voor",
+          "waarom": "Je merkt het door te kijken en te praten."
+        },
+        {
+          "tekst": "Zij leest de post van mensen",
+          "waarom": "Dat mag niet."
+        },
+        {
+          "tekst": "Eenzaamheid staat altijd in het dossier",
+          "waarom": "Vaak weet nog niemand het."
+        }
+      ],
+      "uitleg": "Achter de voordeur zie je hoe iemand leeft en wie er langskomt.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "V&VN: Wijkgerichte preventie",
+        "url": "https://www.venvn.nl/thema-s/wijkverpleging/wijkgerichte-preventie"
+      }
+    },
+    {
+      "id": "preventie-22",
+      "les": "preventie-leefstijl",
+      "vraag": "Wat doe je als eerste als je preventief wilt werken in een wijk?",
+      "goed": "De wijk leren kennen",
+      "fout": [
+        {
+          "tekst": "Meteen een cursus geven",
+          "waarom": "Je weet nog niet wat er nodig is."
+        },
+        {
+          "tekst": "Alle bewoners een dieet geven",
+          "waarom": "Dat past niet bij ieders vraag."
+        },
+        {
+          "tekst": "Wachten tot iemand ziek is",
+          "waarom": "Dan is het geen vroege preventie meer."
+        }
+      ],
+      "uitleg": "Bekijk cijfers over de wijk én praat met bewoners en collega's. Vergelijk die twee.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "V&VN: Wijkgerichte preventie",
+        "url": "https://www.venvn.nl/thema-s/wijkverpleging/wijkgerichte-preventie"
+      }
+    },
+    {
+      "id": "preventie-23",
+      "les": "preventie-leefstijl",
+      "vraag": "Welke informatie kun je opzoeken om een wijk te leren kennen?",
+      "goed": "De leeftijd en gezondheid van bewoners als groep",
+      "fout": [
+        {
+          "tekst": "De dossiers van alle bewoners",
+          "waarom": "Die zijn vertrouwelijk."
+        },
+        {
+          "tekst": "De bankgegevens van bewoners",
+          "waarom": "Die zijn privé en niet nodig."
+        },
+        {
+          "tekst": "De sleutels van huizen",
+          "waarom": "Dat heeft er niets mee te maken."
+        }
+      ],
+      "uitleg": "Cijfers over groepen vind je bijvoorbeeld bij het CBS, de gemeente en de GGD.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "V&VN: Wijkgerichte preventie",
+        "url": "https://www.venvn.nl/thema-s/wijkverpleging/wijkgerichte-preventie"
+      }
+    },
+    {
+      "id": "preventie-24",
+      "les": "preventie-leefstijl",
+      "vraag": "Iemand wil stoppen met roken en heeft COPD. Waarom is stoppen ook dan nog zinvol?",
+      "goed": "De klachten worden meestal erger als je blijft roken",
+      "fout": [
+        {
+          "tekst": "De longschade verdwijnt dan helemaal",
+          "waarom": "De schade bij COPD blijft."
+        },
+        {
+          "tekst": "Dan zijn medicijnen nooit meer nodig",
+          "waarom": "Dat kun je niet beloven."
+        },
+        {
+          "tekst": "Het is niet zinvol, de schade is er al",
+          "waarom": "Stoppen helpt juist wel."
+        }
+      ],
+      "uitleg": "Stoppen met roken, bewegen en gezond eten zijn heel belangrijk bij COPD.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb net gehoord dat ik COPD heb",
+        "url": "https://www.thuisarts.nl/copd/ik-heb-net-gehoord-dat-ik-copd-heb"
+      }
+    },
+    {
+      "id": "preventie-25",
+      "les": "preventie-leefstijl",
+      "vraag": "Welke gewoonte verkleint de kans op diabetes type 2?",
+      "goed": "Genoeg bewegen",
+      "fout": [
+        {
+          "tekst": "Lang stilzitten",
+          "waarom": "Te weinig bewegen vergroot de kans juist."
+        },
+        {
+          "tekst": "Elke dag frisdrank met suiker",
+          "waarom": "Dat helpt niet bij een gezond gewicht."
+        },
+        {
+          "tekst": "Het ontbijt vervangen door koek",
+          "waarom": "Dat maakt gezond eten juist lastiger."
+        }
+      ],
+      "uitleg": "Een gezond gewicht en bewegen helpen het lichaam om goed op insuline te reageren.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb diabetes type 2",
+        "url": "https://www.thuisarts.nl/diabetes-type-2/ik-heb-diabetes-type-2"
+      }
+    },
+    {
+      "id": "preventie-26",
+      "les": "preventie-leefstijl",
+      "vraag": "Een patiënt met nierschade vraagt wat hij zelf kan doen. Wat past?",
+      "goed": "Minder zout eten en niet roken",
+      "fout": [
+        {
+          "tekst": "Extra zout gebruiken",
+          "waarom": "Zout is slecht voor bloeddruk en nieren."
+        },
+        {
+          "tekst": "Zelf ibuprofen kopen bij pijn",
+          "waarom": "Zulke pijnstillers kunnen de nierschade erger maken."
+        },
+        {
+          "tekst": "Zo veel mogelijk stilzitten",
+          "waarom": "Bewegen is juist goed."
+        }
+      ],
+      "uitleg": "Ook gezond eten en een gezond gewicht helpen. De arts geeft persoonlijk advies.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb nierschade",
+        "url": "https://www.thuisarts.nl/nierschade/ik-heb-nierschade"
+      }
+    },
+    {
+      "id": "preventie-27",
+      "les": "preventie-leefstijl",
+      "vraag": "Een mantelzorger helpt elke dag. Waar let jij als verpleegkundige op?",
+      "goed": "Of de mantelzorger het volhoudt",
+      "fout": [
+        {
+          "tekst": "Of de mantelzorger alle zorg kan overnemen",
+          "waarom": "Het gaat om samen volhouden, niet om overnemen."
+        },
+        {
+          "tekst": "Of de mantelzorger een diploma heeft",
+          "waarom": "Dat is voor mantelzorg niet nodig."
+        },
+        {
+          "tekst": "Nergens op, dat is privé",
+          "waarom": "Je betrekt juist ook de naasten."
+        }
+      ],
+      "uitleg": "Preventie gaat ook over de naasten. Vraag wat nodig is om het samen vol te houden.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "V&VN: Samenwerken met mantelzorgers",
+        "url": "https://www.venvn.nl/afdelingen/opleiders/thema-s/samenwerken-met-mantelzorger"
+      }
+    },
+    {
+      "id": "preventie-28",
+      "les": "preventie-leefstijl",
+      "vraag": "Wat betekent samenredzaamheid?",
+      "goed": "Het met hulp van naasten kunnen redden",
+      "fout": [
+        {
+          "tekst": "Alles helemaal alleen doen",
+          "waarom": "Dat lijkt meer op zelfredzaamheid."
+        },
+        {
+          "tekst": "Alle zorg aan professionals overlaten",
+          "waarom": "Het gaat juist om het eigen netwerk."
+        },
+        {
+          "tekst": "Samen in één kamer wonen",
+          "waarom": "Dat heeft er niets mee te maken."
+        }
+      ],
+      "uitleg": "Familie, vrienden en buren spelen een rol. Als verpleegkundige kun je hen daarbij helpen.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "V&VN: Samenwerken met mantelzorgers",
+        "url": "https://www.venvn.nl/afdelingen/opleiders/thema-s/samenwerken-met-mantelzorger"
+      }
+    },
+    {
+      "id": "preventie-29",
+      "les": "preventie-leefstijl",
+      "vraag": "Waarom is goed voor jezelf zorgen als verpleegkundige ook belangrijk?",
+      "goed": "Onregelmatig werken vraagt extra van je gezondheid",
+      "fout": [
+        {
+          "tekst": "Omdat patiënten anders niet beter worden",
+          "waarom": "Dat is te sterk gezegd."
+        },
+        {
+          "tekst": "Omdat je dan geen pauze nodig hebt",
+          "waarom": "Pauze en rust blijven nodig."
+        },
+        {
+          "tekst": "Het is niet belangrijk",
+          "waarom": "Je gezondheid telt net zo goed."
+        }
+      ],
+      "uitleg": "Denk aan genoeg slaap en gezond eten, ook bij wisselende diensten.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "V&VN: Preventie & leefstijl",
+        "url": "https://www.venvn.nl/thema-s/preventie-leefstijl"
+      }
+    },
+    {
+      "id": "preventie-30",
+      "les": "preventie-leefstijl",
+      "vraag": "Wat is mantelzorg?",
+      "goed": "Zorgen voor iemand die je kent",
+      "fout": [
+        {
+          "tekst": "Betaald werken in de thuiszorg",
+          "waarom": "Dat is professionele zorg."
+        },
+        {
+          "tekst": "Vrijwilligerswerk voor onbekenden",
+          "waarom": "Dan is er vooraf geen persoonlijke band."
+        },
+        {
+          "tekst": "Een verzekering voor hulp thuis",
+          "waarom": "Het is hulp van een mens, geen verzekering."
+        }
+      ],
+      "uitleg": "Denk aan een partner, kind, ouder, vriend of buur. Het is waardevol, en kan ook zwaar zijn.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik zorg voor iemand en dat wordt te zwaar",
+        "url": "https://www.thuisarts.nl/zorgen-voor-iemand-mantelzorg/ik-zorg-voor-iemand-en-dat-wordt-te-zwaar"
+      }
+    },
+    {
+      "id": "preventie-31",
+      "les": "preventie-leefstijl",
+      "vraag": "Wat kan iemand helpen om mantelzorg vol te houden?",
+      "goed": "Hulp van anderen vragen",
+      "fout": [
+        {
+          "tekst": "Alles alleen blijven doen",
+          "waarom": "Dan is de kans op overbelasting groter."
+        },
+        {
+          "tekst": "Stoppen met alle eigen hobby's",
+          "waarom": "Eigen dingen blijven doen geeft juist energie."
+        },
+        {
+          "tekst": "Minder slapen om meer te kunnen doen",
+          "waarom": "Genoeg slaap is nodig om het vol te houden."
+        }
+      ],
+      "uitleg": "Taken verdelen, goed eten, slapen en eigen dingen blijven doen helpen allemaal.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik zorg voor iemand en dat wordt te zwaar",
+        "url": "https://www.thuisarts.nl/zorgen-voor-iemand-mantelzorg/ik-zorg-voor-iemand-en-dat-wordt-te-zwaar"
+      }
+    }
+  ]
+}

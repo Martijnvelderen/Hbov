@@ -39,14 +39,15 @@ export function hulpVan(a: AntwoordT[], onderdeel: string): 1 | 2 | 3 {
   for (const x of a) if (x.item.startsWith(`som:${onderdeel}:`)) p = x.goed ? Math.min(9, p + 1) : Math.max(0, p - 2)
   return p < 3 ? 1 : p < 6 ? 2 : 3
 }
-/** Kiest eerst fouten, dan nieuwe woorden, dan wat je het langst niet zag. */
+/** Kiest eerst fouten, dan nieuwe woorden of vragen, dan wat je het langst niet zag. */
 export function kiesTermen(ids: string[], a: AntwoordT[], n: number, r = Math.random) {
   const l = laatstePerItem(a)
   const w = (id: string) => { const x = l.get(id); return !x ? 1 : x.goed ? 2 + x.tijd / 1e13 : 0 }
   return ids.map(id => [w(id), r(), id] as const).sort((x, y) => x[0] - y[0] || x[1] - y[1]).slice(0, n).map(x => x[2]).sort(() => r() - 0.5)
 }
 export function badgesVan(a: AntwoordT[], p: ProfielT) {
-  const goedeWoorden = new Set(a.filter(x => x.goed && !isSom(x)).map(x => x.item)).size
+  const goedeWoorden = new Set(a.filter(x => x.goed && x.thema === 'medische-taal').map(x => x.item)).size
+  const goedeVragen = new Set(a.filter(x => x.goed && x.spel === 'weet').map(x => x.item)).size
   const goedeSommen = a.filter(x => x.goed && isSom(x)).length
   const fout = new Set<string>(); let hersteld = 0
   for (const x of a) { if (!x.goed) fout.add(x.item); else if (fout.delete(x.item)) hersteld++ }
@@ -56,6 +57,7 @@ export function badgesVan(a: AntwoordT[], p: ProfielT) {
     b('missie', 'Missie geslaagd', 'Maak een dagelijkse missie af', p.missieDagen.length, 1),
     b('woorden20', 'Woordenspeurder', 'Heb 20 verschillende termen goed', goedeWoorden, 20),
     b('woorden40', 'Woordenkenner', 'Heb alle 40 termen goed', goedeWoorden, 40),
+    b('vragen50', 'Weetal in de dop', 'Heb 50 verschillende kennisvragen goed', goedeVragen, 50),
     b('sommen15', 'Rekenmaatje', 'Maak 15 sommen goed', goedeSommen, 15),
     b('herstel', 'Leren van fouten', 'Maak 5 eerdere fouten alsnog goed', hersteld, 5),
     b('dagen5', 'Vaste gast', 'Oefen op 5 dagen', reeksVan(a), 5),

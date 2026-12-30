@@ -1,0 +1,896 @@
+{
+  "thema": "doelgroepen",
+  "niveau": 1,
+  "lessen": [
+    {
+      "id": "doelgroepen-baby",
+      "titel": "Baby's",
+      "niveau": 1,
+      "uitleg": [
+        "Een baby kan niet zeggen wat er is. Jij kijkt dus naar gedrag, kleur, drinken, plassen en temperatuur.",
+        "Veel baby's worden na een paar dagen een beetje geel. Meestal gaat dat vanzelf over. Te veel gele kleurstof is wel gevaarlijk.",
+        "Heeft een baby jonger dan 3 maanden koorts, dan bel je altijd direct een arts. Dat geldt ook zonder andere klachten."
+      ],
+      "onthoud": "Suf, slecht drinken of een grauwe kleur bij een baby: direct melden.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Mijn baby krijgt een gele huid of geel oogwit",
+        "url": "https://www.thuisarts.nl/geelzucht-baby/mijn-baby-krijgt-gele-huid-of-geel-oogwit"
+      }
+    },
+    {
+      "id": "doelgroepen-kind",
+      "titel": "Kinderen",
+      "niveau": 1,
+      "uitleg": [
+        "Kinderen ontwikkelen in een vaste richting: van hoofd naar voeten. Eerst het hoofd optillen, dan zitten, dan staan en lopen.",
+        "Elk kind heeft een eigen tempo. Leeftijden zijn gemiddelden, geen grenzen.",
+        "Jonge kinderen drogen snel uit. Let bij een ziek kind op drinken, natte luiers en hoe het reageert."
+      ],
+      "onthoud": "Hoe een ziek kind reageert, zegt meer dan de hoogte van de koorts.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Toddler development",
+        "url": "https://medlineplus.gov/ency/article/002010.htm"
+      }
+    },
+    {
+      "id": "doelgroepen-ouderen",
+      "titel": "Ouderen en naasten",
+      "niveau": 1,
+      "uitleg": [
+        "Verwardheid bij ouderen heeft verschillende oorzaken. Een delier ontstaat plots, in uren tot dagen, en komt door een lichamelijk probleem. Dementie ontstaat langzaam.",
+        "Bij een depressie is iemand langer dan 2 weken somber of heeft nergens zin in.",
+        "Eenzaamheid is niet hetzelfde als alleen zijn. Mantelzorgers doen veel. Let ook op hoe het met hen gaat."
+      ],
+      "onthoud": "Plots verward? Denk aan een delier en meld het meteen.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik wil een delier herkennen bij een oudere",
+        "url": "https://www.thuisarts.nl/delier/ik-wil-delier-herkennen-bij-oudere"
+      }
+    }
+  ],
+  "vragen": [
+    {
+      "id": "doelgroepen-01",
+      "les": "doelgroepen-baby",
+      "vraag": "Waardoor wordt de huid van een pasgeboren baby soms geel?",
+      "goed": "Door bilirubine",
+      "fout": [
+        {
+          "tekst": "Door hemoglobine",
+          "waarom": "Dat geeft bloed juist zijn rode kleur."
+        },
+        {
+          "tekst": "Door insuline",
+          "waarom": "Dat regelt de bloedsuiker."
+        },
+        {
+          "tekst": "Door moedermelk op de huid",
+          "waarom": "De kleur komt van binnen, uit het bloed."
+        }
+      ],
+      "uitleg": "Bilirubine komt vrij als rode bloedcellen worden afgebroken. De lever kan het in het begin niet snel genoeg opruimen.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Mijn baby krijgt een gele huid of geel oogwit",
+        "url": "https://www.thuisarts.nl/geelzucht-baby/mijn-baby-krijgt-gele-huid-of-geel-oogwit"
+      }
+    },
+    {
+      "id": "doelgroepen-02",
+      "les": "doelgroepen-baby",
+      "vraag": "Wanneer worden veel baby's een beetje geel?",
+      "goed": "Op dag 3 of 4 na de geboorte",
+      "fout": [
+        {
+          "tekst": "Pas na 6 maanden",
+          "waarom": "Het hoort bij de eerste dagen."
+        },
+        {
+          "tekst": "Alleen op de dag van de geboorte",
+          "waarom": "Meestal begint het een paar dagen later."
+        },
+        {
+          "tekst": "Op hun eerste verjaardag",
+          "waarom": "Dan is er een andere oorzaak nodig."
+        }
+      ],
+      "uitleg": "Na ongeveer een week is de kleur meestal weer weg.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Mijn baby krijgt een gele huid of geel oogwit",
+        "url": "https://www.thuisarts.nl/geelzucht-baby/mijn-baby-krijgt-gele-huid-of-geel-oogwit"
+      }
+    },
+    {
+      "id": "doelgroepen-03",
+      "les": "doelgroepen-baby",
+      "vraag": "Waarom is heel veel bilirubine in het bloed gevaarlijk voor een baby?",
+      "goed": "Het kan de hersenen beschadigen",
+      "fout": [
+        {
+          "tekst": "Het maakt het haar geel",
+          "waarom": "Dat is geen gevaar en klopt ook niet."
+        },
+        {
+          "tekst": "Het laat de baby te snel groeien",
+          "waarom": "Dat doet bilirubine niet."
+        },
+        {
+          "tekst": "Het geeft altijd koorts",
+          "waarom": "Koorts past bij een infectie."
+        }
+      ],
+      "uitleg": "Daarom letten kraamverzorgende en verloskundige op de kleur, op drinken, plassen en alert zijn.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Mijn baby krijgt een gele huid of geel oogwit",
+        "url": "https://www.thuisarts.nl/geelzucht-baby/mijn-baby-krijgt-gele-huid-of-geel-oogwit"
+      }
+    },
+    {
+      "id": "doelgroepen-04",
+      "les": "doelgroepen-baby",
+      "vraag": "Wat helpt een baby om bilirubine kwijt te raken?",
+      "goed": "Vaak drinken",
+      "fout": [
+        {
+          "tekst": "Zo min mogelijk drinken",
+          "waarom": "Dan duurt het juist langer."
+        },
+        {
+          "tekst": "De baby in fel zonlicht leggen",
+          "waarom": "Dat is geen veilig advies. Behandeling met een lamp gebeurt onder controle."
+        },
+        {
+          "tekst": "De huid stevig wassen",
+          "waarom": "De kleurstof zit in het bloed, niet op de huid."
+        }
+      ],
+      "uitleg": "Ongeveer 10 keer per 24 uur drinken helpt. De gele kleurstof verdwijnt dan sneller.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Mijn baby krijgt een gele huid of geel oogwit",
+        "url": "https://www.thuisarts.nl/geelzucht-baby/mijn-baby-krijgt-gele-huid-of-geel-oogwit"
+      }
+    },
+    {
+      "id": "doelgroepen-05",
+      "les": "doelgroepen-baby",
+      "vraag": "Waar kijk je het best naar geelzucht bij een baby met een donkere huid?",
+      "goed": "Naar het oogwit",
+      "fout": [
+        {
+          "tekst": "Naar de haren",
+          "waarom": "Die kleuren niet."
+        },
+        {
+          "tekst": "Naar de nagels van de tenen",
+          "waarom": "Dat is geen bruikbare plek."
+        },
+        {
+          "tekst": "Naar de kleur van de lippen alleen",
+          "waarom": "Oogwit is duidelijker."
+        }
+      ],
+      "uitleg": "Op een donkere huid is geel moeilijker te zien. In het oogwit valt het beter op.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Mijn baby krijgt een gele huid of geel oogwit",
+        "url": "https://www.thuisarts.nl/geelzucht-baby/mijn-baby-krijgt-gele-huid-of-geel-oogwit"
+      }
+    },
+    {
+      "id": "doelgroepen-06",
+      "les": "doelgroepen-baby",
+      "vraag": "Een baby van 2 maanden heeft koorts, maar geen andere klachten. Wat doe je?",
+      "goed": "Direct een arts laten bellen",
+      "fout": [
+        {
+          "tekst": "Een week afwachten",
+          "waarom": "Op deze leeftijd is wachten niet veilig."
+        },
+        {
+          "tekst": "Alleen een extra deken geven",
+          "waarom": "Dat helpt niet en kan te warm zijn."
+        },
+        {
+          "tekst": "Pas bellen als er vlekjes komen",
+          "waarom": "Koorts alleen is al reden genoeg."
+        }
+      ],
+      "uitleg": "Bij baby's jonger dan 3 maanden is koorts altijd een reden om direct te bellen.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Mijn kind heeft misschien hersenvlies-ontsteking",
+        "url": "https://www.thuisarts.nl/hersenvlies-ontsteking/mijn-kind-heeft-misschien-hersenvlies-ontsteking"
+      }
+    },
+    {
+      "id": "doelgroepen-07",
+      "les": "doelgroepen-baby",
+      "vraag": "Welk signaal bij een baby kan passen bij meningitis?",
+      "goed": "Huilen als je de beentjes optilt bij verschonen",
+      "fout": [
+        {
+          "tekst": "Een natte luier na het drinken",
+          "waarom": "Dat is normaal."
+        },
+        {
+          "tekst": "Een boertje na de voeding",
+          "waarom": "Ook dat is normaal."
+        },
+        {
+          "tekst": "Lachen naar een bekend gezicht",
+          "waarom": "Dat is een goed teken."
+        }
+      ],
+      "uitleg": "Dit heet luierpijn. Ook suf zijn, slecht drinken, kreunen en een grauwe kleur zijn alarmsignalen.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Mijn kind heeft misschien hersenvlies-ontsteking",
+        "url": "https://www.thuisarts.nl/hersenvlies-ontsteking/mijn-kind-heeft-misschien-hersenvlies-ontsteking"
+      }
+    },
+    {
+      "id": "doelgroepen-08",
+      "les": "doelgroepen-baby",
+      "vraag": "Hoe spuugt een baby met een vernauwde maaguitgang (pylorushypertrofie) meestal?",
+      "goed": "Met kracht, in een boog",
+      "fout": [
+        {
+          "tekst": "Een klein mondje, zonder kracht",
+          "waarom": "Dat past bij gewoon teruggeven van melk."
+        },
+        {
+          "tekst": "Alleen bij het baden",
+          "waarom": "Het hangt samen met voeden."
+        },
+        {
+          "tekst": "Nooit, de baby heeft alleen diarree",
+          "waarom": "Spugen is juist het eerste teken."
+        }
+      ],
+      "uitleg": "De spier bij de maaguitgang is te dik. Melk kan niet door naar de darm. De baby heeft daarna vaak meteen weer honger.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Pyloric stenosis in infants",
+        "url": "https://medlineplus.gov/ency/article/000970.htm"
+      }
+    },
+    {
+      "id": "doelgroepen-09",
+      "les": "doelgroepen-baby",
+      "vraag": "Een baby spuugt vaak een beetje melk, maar groeit goed en is vrolijk. Wat past hierbij?",
+      "goed": "Gewone reflux",
+      "fout": [
+        {
+          "tekst": "Een ernstige infectie",
+          "waarom": "Dan is een baby meestal ziek, suf of drinkt slecht."
+        },
+        {
+          "tekst": "Pylorushypertrofie",
+          "waarom": "Dan spuugt de baby krachtig en groeit hij slecht."
+        },
+        {
+          "tekst": "Uitdroging",
+          "waarom": "Een baby die goed groeit en plast, is niet uitgedroogd."
+        }
+      ],
+      "uitleg": "Rechtop houden en laten boeren helpt. Het stopt bijna altijd voor de eerste verjaardag.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Mijn baby spuugt veel (reflux)",
+        "url": "https://www.thuisarts.nl/spugen-bij-babys/mijn-baby-spuugt-veel-reflux"
+      }
+    },
+    {
+      "id": "doelgroepen-10",
+      "les": "doelgroepen-baby",
+      "vraag": "Wat is de belangrijkste betekenis van huilen bij een baby?",
+      "goed": "Zo vertelt de baby dat hij iets nodig heeft",
+      "fout": [
+        {
+          "tekst": "Zo probeert de baby je te pesten",
+          "waarom": "Een baby heeft geen kwade bedoeling."
+        },
+        {
+          "tekst": "Zo oefent de baby alleen zijn longen",
+          "waarom": "Huilen heeft echt een boodschap."
+        },
+        {
+          "tekst": "Het betekent altijd pijn",
+          "waarom": "Honger, moe of nabijheid kan ook."
+        }
+      ],
+      "uitleg": "Reageer op het huilen: voeden, verschonen, troosten of dichtbij houden.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Mijn baby huilt. Wat kan ik doen?",
+        "url": "https://www.thuisarts.nl/babys-en-huilen/mijn-baby-huilt-wat-kan-ik-doen"
+      }
+    },
+    {
+      "id": "doelgroepen-11",
+      "les": "doelgroepen-baby",
+      "vraag": "Hoeveel uur huilen baby's in de eerste 6 weken gemiddeld per dag?",
+      "goed": "Ongeveer 2 uur",
+      "fout": [
+        {
+          "tekst": "Bijna nooit",
+          "waarom": "Huilen is normaal en gezond gedrag."
+        },
+        {
+          "tekst": "Ongeveer 8 uur",
+          "waarom": "Dat is veel meer dan gemiddeld."
+        },
+        {
+          "tekst": "Ongeveer 12 uur",
+          "waarom": "Dat is veel meer dan gemiddeld."
+        }
+      ],
+      "uitleg": "Er zijn grote verschillen. Huilt een baby meer dan 3 uur per dag, 3 dagen per week, 3 weken lang, dan heet het een huilbaby.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Mijn baby huilt. Wat kan ik doen?",
+        "url": "https://www.thuisarts.nl/babys-en-huilen/mijn-baby-huilt-wat-kan-ik-doen"
+      }
+    },
+    {
+      "id": "doelgroepen-12",
+      "les": "doelgroepen-kind",
+      "vraag": "In welke volgorde ontwikkelt een baby meestal zijn bewegen?",
+      "goed": "Hoofd optillen, zitten, lopen",
+      "fout": [
+        {
+          "tekst": "Lopen, zitten, hoofd optillen",
+          "waarom": "Dit is precies omgekeerd."
+        },
+        {
+          "tekst": "Zitten, hoofd optillen, lopen",
+          "waarom": "Zonder controle over het hoofd lukt zitten niet."
+        },
+        {
+          "tekst": "Lopen, hoofd optillen, zitten",
+          "waarom": "Lopen komt juist het laatst."
+        }
+      ],
+      "uitleg": "De ontwikkeling begint bij het hoofd en gaat naar beneden.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Infant - newborn development",
+        "url": "https://medlineplus.gov/ency/article/002004.htm"
+      }
+    },
+    {
+      "id": "doelgroepen-13",
+      "les": "doelgroepen-kind",
+      "vraag": "Wat hoort bij fijne motoriek?",
+      "goed": "Een lepel vasthouden",
+      "fout": [
+        {
+          "tekst": "Rennen",
+          "waarom": "Dat is grove motoriek, met grote spieren."
+        },
+        {
+          "tekst": "Springen",
+          "waarom": "Ook dat is grove motoriek."
+        },
+        {
+          "tekst": "Traplopen",
+          "waarom": "Ook dat is grove motoriek."
+        }
+      ],
+      "uitleg": "Fijne motoriek gaat over kleine bewegingen van handen en vingers.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Infant - newborn development",
+        "url": "https://medlineplus.gov/ency/article/002004.htm"
+      }
+    },
+    {
+      "id": "doelgroepen-14",
+      "les": "doelgroepen-kind",
+      "vraag": "Rond welke leeftijd lopen de meeste kinderen goed los?",
+      "goed": "Tussen 12 en 15 maanden",
+      "fout": [
+        {
+          "tekst": "Tussen 3 en 5 maanden",
+          "waarom": "Dan oefent een baby met hoofd en handen."
+        },
+        {
+          "tekst": "Tussen 6 en 7 maanden",
+          "waarom": "Dan leert een baby zitten en rollen."
+        },
+        {
+          "tekst": "Tussen 30 en 36 maanden",
+          "waarom": "Dan kunnen de meeste kinderen al springen."
+        }
+      ],
+      "uitleg": "Loopt een kind met 18 maanden nog niet, dan is overleg nodig. Het zijn gemiddelden.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Toddler development",
+        "url": "https://medlineplus.gov/ency/article/002010.htm"
+      }
+    },
+    {
+      "id": "doelgroepen-15",
+      "les": "doelgroepen-kind",
+      "vraag": "Een kind van 9 maanden huilt als zijn ouder de kamer uit loopt. Wat past hierbij?",
+      "goed": "Normale verlatingsangst",
+      "fout": [
+        {
+          "tekst": "Een teken van verwennen",
+          "waarom": "Dit hoort bij de ontwikkeling."
+        },
+        {
+          "tekst": "Een teken van uitdroging",
+          "waarom": "Dan let je op drinken en plassen."
+        },
+        {
+          "tekst": "Een gehoorprobleem",
+          "waarom": "Dit gedrag zegt daar niets over."
+        }
+      ],
+      "uitleg": "Rond deze leeftijd snapt een kind dat iemand blijft bestaan, ook als het die niet ziet.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Developmental milestones record - 9 months",
+        "url": "https://medlineplus.gov/ency/article/002009.htm"
+      }
+    },
+    {
+      "id": "doelgroepen-16",
+      "les": "doelgroepen-kind",
+      "vraag": "Vanaf welke leeftijd is een woedebui heel gewoon gedrag?",
+      "goed": "Rond 3 jaar",
+      "fout": [
+        {
+          "tekst": "Rond 3 maanden",
+          "waarom": "Een baby huilt, maar heeft nog geen driftbui uit koppigheid."
+        },
+        {
+          "tekst": "Pas rond 12 jaar",
+          "waarom": "Driftbuien horen vooral bij jonge kinderen."
+        },
+        {
+          "tekst": "Nooit, het is altijd een stoornis",
+          "waarom": "Af en toe een woedebui is normaal."
+        }
+      ],
+      "uitleg": "Duren de buien vaak langer dan 15 minuten of komen ze meer dan 3 keer per dag? Dan is overleg verstandig.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Developmental milestones record - 3 years",
+        "url": "https://medlineplus.gov/ency/article/002014.htm"
+      }
+    },
+    {
+      "id": "doelgroepen-17",
+      "les": "doelgroepen-kind",
+      "vraag": "Wat is bij een ziek kind belangrijker dan de hoogte van de koorts?",
+      "goed": "Hoe het kind reageert en drinkt",
+      "fout": [
+        {
+          "tekst": "De kleur van de pyjama",
+          "waarom": "Dat zegt niets."
+        },
+        {
+          "tekst": "Of het 's ochtends of 's avonds is",
+          "waarom": "De temperatuur is 's avonds iets hoger, maar dat zegt niet hoe ziek een kind is."
+        },
+        {
+          "tekst": "Hoe oud de thermometer is",
+          "waarom": "Een goede meting is nuttig, maar dit is niet het belangrijkste."
+        }
+      ],
+      "uitleg": "Hoge koorts betekent niet vanzelf ernstig ziek. Een suf kind is wel een alarmsignaal.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Mijn kind heeft koorts",
+        "url": "https://www.thuisarts.nl/kind-met-koorts/mijn-kind-heeft-koorts"
+      }
+    },
+    {
+      "id": "doelgroepen-18",
+      "les": "doelgroepen-kind",
+      "vraag": "Een kind heeft 12 uur niet geplast en is ziek. Waar denk je aan?",
+      "goed": "Uitdroging",
+      "fout": [
+        {
+          "tekst": "Groei",
+          "waarom": "Groeien maakt niet dat plassen stopt."
+        },
+        {
+          "tekst": "Te veel gedronken",
+          "waarom": "Dan zou een kind juist veel plassen."
+        },
+        {
+          "tekst": "Normale zindelijkheid",
+          "waarom": "Ook een zindelijk kind plast vaker."
+        }
+      ],
+      "uitleg": "Vooral kinderen jonger dan 2 jaar drogen snel uit. Geef vaak kleine slokjes en schakel hulp in.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Hoe zorg ik dat mijn kind niet uitdroogt?",
+        "url": "https://www.thuisarts.nl/uitdrogen/uitdroging-kind-voorkomen"
+      }
+    },
+    {
+      "id": "doelgroepen-19",
+      "les": "doelgroepen-kind",
+      "vraag": "Hoe geef je een kind dat moet overgeven het best te drinken?",
+      "goed": "Vaak een klein beetje",
+      "fout": [
+        {
+          "tekst": "In één keer een grote beker",
+          "waarom": "Dan komt het vaker weer omhoog."
+        },
+        {
+          "tekst": "Een dag lang niets",
+          "waarom": "Dan loopt een kind juist kans op uitdroging."
+        },
+        {
+          "tekst": "Alleen als het erom vraagt",
+          "waarom": "Zieke kinderen vragen er vaak niet om."
+        }
+      ],
+      "uitleg": "Ook als een kind spuugt, blijft er wat vocht binnen. Blijf dus aanbieden.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Hoe zorg ik dat mijn kind niet uitdroogt?",
+        "url": "https://www.thuisarts.nl/uitdrogen/uitdroging-kind-voorkomen"
+      }
+    },
+    {
+      "id": "doelgroepen-20",
+      "les": "doelgroepen-ouderen",
+      "vraag": "Een oudere is sinds gisteren ineens verward. Waar denk je het eerst aan?",
+      "goed": "Een delier",
+      "fout": [
+        {
+          "tekst": "Dementie",
+          "waarom": "Dementie ontstaat langzaam, niet in één dag."
+        },
+        {
+          "tekst": "Gewone vergeetachtigheid",
+          "waarom": "Die ontstaat niet van de ene op de andere dag."
+        },
+        {
+          "tekst": "Eenzaamheid",
+          "waarom": "Eenzaamheid maakt iemand niet plots verward."
+        }
+      ],
+      "uitleg": "Een delier begint in uren tot dagen. Er zit een lichamelijke oorzaak achter. Meld het direct.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik wil een delier herkennen bij een oudere",
+        "url": "https://www.thuisarts.nl/delier/ik-wil-delier-herkennen-bij-oudere"
+      }
+    },
+    {
+      "id": "doelgroepen-21",
+      "les": "doelgroepen-ouderen",
+      "vraag": "Wat kan een delier veroorzaken?",
+      "goed": "Een blaasontsteking",
+      "fout": [
+        {
+          "tekst": "Te veel bezoek van kleinkinderen",
+          "waarom": "Drukte kan onrust geven, maar een delier heeft een lichamelijke oorzaak."
+        },
+        {
+          "tekst": "Ouder worden op zich",
+          "waarom": "Leeftijd vergroot de kans, maar is niet de oorzaak."
+        },
+        {
+          "tekst": "Een nieuwe bril",
+          "waarom": "Goed zien helpt juist tegen verwardheid."
+        }
+      ],
+      "uitleg": "Andere oorzaken zijn een operatie, uitdroging, medicijnen, moeite met poepen of plotseling stoppen met alcohol.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik wil een delier herkennen bij een oudere",
+        "url": "https://www.thuisarts.nl/delier/ik-wil-delier-herkennen-bij-oudere"
+      }
+    },
+    {
+      "id": "doelgroepen-22",
+      "les": "doelgroepen-ouderen",
+      "vraag": "Hoe herken je een stil delier?",
+      "goed": "Iemand beweegt en praat weinig en is afwezig",
+      "fout": [
+        {
+          "tekst": "Iemand plukt en klimt uit bed",
+          "waarom": "Dat past bij een onrustig delier."
+        },
+        {
+          "tekst": "Iemand roept en scheldt",
+          "waarom": "Ook dat past bij een onrustig delier."
+        },
+        {
+          "tekst": "Iemand slaapt 's nachts goed en is overdag helder",
+          "waarom": "Dat past niet bij een delier."
+        }
+      ],
+      "uitleg": "Een stil delier wordt vaak gemist. Het lijkt op depressie of dementie.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik wil een delier herkennen bij een oudere",
+        "url": "https://www.thuisarts.nl/delier/ik-wil-delier-herkennen-bij-oudere"
+      }
+    },
+    {
+      "id": "doelgroepen-23",
+      "les": "doelgroepen-ouderen",
+      "vraag": "Wanneer zijn de klachten van een delier meestal het ergst?",
+      "goed": "In de avond en nacht",
+      "fout": [
+        {
+          "tekst": "Altijd vlak na het ontbijt",
+          "waarom": "Er is geen vast moment na het eten."
+        },
+        {
+          "tekst": "Alleen in het weekend",
+          "waarom": "De dag van de week maakt niet uit."
+        },
+        {
+          "tekst": "Ze zijn altijd precies even erg",
+          "waarom": "Klachten wisselen juist sterk."
+        }
+      ],
+      "uitleg": "Overdag kan iemand helder lijken. Vertel dus ook wat je 's nachts zag.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik wil een delier herkennen bij een oudere",
+        "url": "https://www.thuisarts.nl/delier/ik-wil-delier-herkennen-bij-oudere"
+      }
+    },
+    {
+      "id": "doelgroepen-24",
+      "les": "doelgroepen-ouderen",
+      "vraag": "Wat past het best bij dementie?",
+      "goed": "Het geheugen wordt langzaam steeds slechter",
+      "fout": [
+        {
+          "tekst": "Het begint binnen een paar uur",
+          "waarom": "Dat past bij een delier."
+        },
+        {
+          "tekst": "Het gaat weg na een antibioticakuur",
+          "waarom": "Dementie gaat niet over. Een delier door een infectie kan wel verdwijnen."
+        },
+        {
+          "tekst": "Het hoort bij iedere oudere",
+          "waarom": "Iets trager onthouden is normaal, dementie niet."
+        }
+      ],
+      "uitleg": "Ook taal, de weg vinden en dagelijkse dingen worden steeds moeilijker.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb dementie",
+        "url": "https://www.thuisarts.nl/dementie/ik-heb-dementie"
+      }
+    },
+    {
+      "id": "doelgroepen-25",
+      "les": "doelgroepen-ouderen",
+      "vraag": "Hoe lang moeten somberheid of nergens zin in hebben duren om aan een depressie te denken?",
+      "goed": "Langer dan 2 weken, bijna elke dag",
+      "fout": [
+        {
+          "tekst": "Eén avond",
+          "waarom": "Een slechte dag heeft iedereen."
+        },
+        {
+          "tekst": "Precies één uur",
+          "waarom": "Dat is veel te kort."
+        },
+        {
+          "tekst": "Minstens 5 jaar",
+          "waarom": "Zo lang hoeft het niet te duren."
+        }
+      ],
+      "uitleg": "Vaak horen er meer klachten bij, zoals slecht slapen, moe zijn en je schuldig voelen.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb een depressie",
+        "url": "https://www.thuisarts.nl/depressie/ik-heb-depressie"
+      }
+    },
+    {
+      "id": "doelgroepen-26",
+      "les": "doelgroepen-ouderen",
+      "vraag": "Iemand heeft veel vrienden, maar mist iemand die hem echt begrijpt. Welke eenzaamheid is dit?",
+      "goed": "Emotionele eenzaamheid",
+      "fout": [
+        {
+          "tekst": "Sociale eenzaamheid",
+          "waarom": "Dan mis je een bredere groep mensen om je heen."
+        },
+        {
+          "tekst": "Existentiële eenzaamheid",
+          "waarom": "Dan voel je je verloren of zonder doel in het leven."
+        },
+        {
+          "tekst": "Geen eenzaamheid, want hij heeft vrienden",
+          "waarom": "Je kunt eenzaam zijn met veel mensen om je heen."
+        }
+      ],
+      "uitleg": "Bij emotionele eenzaamheid mis je een hechte band, zoals met een partner of goede vriend.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik voel me eenzaam. Wat kan ik doen?",
+        "url": "https://www.thuisarts.nl/eenzaamheid/ik-voel-me-eenzaam"
+      }
+    },
+    {
+      "id": "doelgroepen-27",
+      "les": "doelgroepen-ouderen",
+      "vraag": "Wat klopt over eenzaamheid?",
+      "goed": "Alleen zijn is niet hetzelfde als eenzaam zijn",
+      "fout": [
+        {
+          "tekst": "Alleen ouderen zijn eenzaam",
+          "waarom": "Het kan op elke leeftijd."
+        },
+        {
+          "tekst": "Wie veel contact heeft, is nooit eenzaam",
+          "waarom": "Het gaat om wat iemand mist, niet om het aantal contacten."
+        },
+        {
+          "tekst": "Het gaat meestal snel vanzelf over",
+          "waarom": "Meestal gaat het niet vanzelf over."
+        }
+      ],
+      "uitleg": "Vraag dus wat iemand mist, in plaats van zelf te bedenken wat goed is.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik voel me eenzaam. Wat kan ik doen?",
+        "url": "https://www.thuisarts.nl/eenzaamheid/ik-voel-me-eenzaam"
+      }
+    },
+    {
+      "id": "doelgroepen-28",
+      "les": "doelgroepen-ouderen",
+      "vraag": "Een mantelzorger slaapt slecht, wordt snel boos en vergeet dingen. Waar denk je aan?",
+      "goed": "De zorg wordt te zwaar",
+      "fout": [
+        {
+          "tekst": "De mantelzorger doet niet genoeg",
+          "waarom": "Deze signalen passen juist bij te veel doen."
+        },
+        {
+          "tekst": "Het hoort er gewoon bij",
+          "waarom": "Het zijn signalen om serieus te nemen."
+        },
+        {
+          "tekst": "De mantelzorger heeft zeker dementie",
+          "waarom": "Daar kun je dit niet uit afleiden."
+        }
+      ],
+      "uitleg": "Vraag hoe het gaat en denk mee over hulp. De gemeente steunt mantelzorgers.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik zorg voor iemand en dat wordt te zwaar",
+        "url": "https://www.thuisarts.nl/zorgen-voor-iemand-mantelzorg/ik-zorg-voor-iemand-en-dat-wordt-te-zwaar"
+      }
+    },
+    {
+      "id": "doelgroepen-29",
+      "les": "doelgroepen-ouderen",
+      "vraag": "Bij wie kan een mantelzorger terecht voor ondersteuning?",
+      "goed": "Bij de gemeente",
+      "fout": [
+        {
+          "tekst": "Alleen bij de politie",
+          "waarom": "De politie is er niet voor zorgondersteuning."
+        },
+        {
+          "tekst": "Nergens, het is een eigen keuze",
+          "waarom": "Er is wel degelijk hulp."
+        },
+        {
+          "tekst": "Alleen bij het ziekenhuis",
+          "waarom": "Ondersteuning thuis loopt vooral via de gemeente."
+        }
+      ],
+      "uitleg": "De gemeente steunt mantelzorgers. Ook de huisarts kan meedenken.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik zorg voor iemand en dat wordt te zwaar",
+        "url": "https://www.thuisarts.nl/zorgen-voor-iemand-mantelzorg/ik-zorg-voor-iemand-en-dat-wordt-te-zwaar"
+      }
+    },
+    {
+      "id": "doelgroepen-30",
+      "les": "doelgroepen-ouderen",
+      "vraag": "Wat helpt iemand met een delier?",
+      "goed": "Rust en een bekende die erbij blijft",
+      "fout": [
+        {
+          "tekst": "Veel wisselende gezichten",
+          "waarom": "Dat maakt het vaak onrustiger."
+        },
+        {
+          "tekst": "Discussiëren over wat niet waar is",
+          "waarom": "Dat geeft meestal meer angst of boosheid."
+        },
+        {
+          "tekst": "Alleen laten tot het over is",
+          "waarom": "Iemand met een delier laat je niet alleen."
+        }
+      ],
+      "uitleg": "Zorg voor rust. De oorzaak moet behandeld worden, dus meld het altijd.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Een oudere die ik goed ken heeft een delier",
+        "url": "https://www.thuisarts.nl/delier/oudere-die-ik-goed-ken-heeft-delier"
+      }
+    },
+    {
+      "id": "doelgroepen-31",
+      "les": "doelgroepen-ouderen",
+      "vraag": "Een oudere vergeet een naam, maar weet die later weer. Wat past hierbij?",
+      "goed": "Gewone vergeetachtigheid bij ouder worden",
+      "fout": [
+        {
+          "tekst": "Zeker beginnende dementie",
+          "waarom": "Eén voorbeeld is daar geen bewijs voor."
+        },
+        {
+          "tekst": "Een delier",
+          "waarom": "Dat is een plotselinge verwardheid."
+        },
+        {
+          "tekst": "Een depressie",
+          "waarom": "Daar horen somberheid of geen plezier bij."
+        }
+      ],
+      "uitleg": "Het geheugen wordt bij veel mensen trager. Wordt het snel slechter, dan is een afspraak bij de huisarts verstandig.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik vergeet snel dingen",
+        "url": "https://www.thuisarts.nl/snel-dingen-vergeten/ik-vergeet-snel-dingen"
+      }
+    }
+  ]
+}

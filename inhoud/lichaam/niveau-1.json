@@ -1,0 +1,1021 @@
+{
+  "thema": "lichaam",
+  "niveau": 1,
+  "lessen": [
+    {
+      "id": "lichaam-bloed",
+      "titel": "Hart en bloed",
+      "niveau": 1,
+      "uitleg": [
+        "Je hart is een spier die bloed rondpompt. Het heeft vier ruimtes: twee boezems waar bloed binnenkomt en twee kamers die het wegpompen.",
+        "De rechterkant krijgt zuurstofarm bloed uit je lichaam en stuurt dat naar de longen. De linkerkant krijgt zuurstofrijk bloed uit de longen en stuurt dat je lichaam in.",
+        "Vier kleppen zorgen dat het bloed maar één kant op gaat. Elektrische seintjes in de hartwand zorgen dat het hart op het juiste moment samenknijpt."
+      ],
+      "onthoud": "Rechts gaat naar de longen, links gaat naar het lichaam.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Heart chambers",
+        "url": "https://medlineplus.gov/ency/imagepages/19612.htm"
+      }
+    },
+    {
+      "id": "lichaam-adem",
+      "titel": "Longen en ademhaling",
+      "niveau": 1,
+      "uitleg": [
+        "Lucht gaat via je neus of mond, keel en luchtpijp naar de longen. Daar splitst de luchtpijp in steeds kleinere takken: bronchiën en bronchiolen.",
+        "Aan het eind zitten de longblaasjes. Daaromheen lopen heel dunne bloedvaatjes. Zuurstof gaat van de lucht naar het bloed. Koolstofdioxide gaat de andere kant op en adem je uit.",
+        "Je middenrif is de grote ademspier. Knijpt het samen, dan gaat het omlaag en stroomt er lucht naar binnen."
+      ],
+      "onthoud": "Zuurstof erin en koolstofdioxide eruit: dat gebeurt in de longblaasjes.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Breathing",
+        "url": "https://medlineplus.gov/ency/anatomyvideos/000018.htm"
+      }
+    },
+    {
+      "id": "lichaam-buik",
+      "titel": "Buik, nieren en hormonen",
+      "niveau": 1,
+      "uitleg": [
+        "In je buik wordt eten klein gemaakt en opgenomen. Maag, darmen, lever, galblaas en alvleesklier werken daarbij samen.",
+        "Je alvleesklier maakt ook hormonen. Insuline verlaagt je bloedsuiker. Glucagon verhoogt die juist.",
+        "Je nieren filteren je bloed. Afvalstoffen en te veel water worden plas. Die gaat via de urineleiders naar de blaas."
+      ],
+      "onthoud": "Insuline omlaag, glucagon omhoog.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Kidney Diseases",
+        "url": "https://medlineplus.gov/kidneydiseases.html"
+      }
+    },
+    {
+      "id": "lichaam-afweer",
+      "titel": "Cellen, afweer en zenuwen",
+      "niveau": 1,
+      "uitleg": [
+        "Je lichaam bestaat uit heel veel cellen. Cellen die samenwerken vormen weefsel, en weefsels vormen organen.",
+        "Je afweer beschermt je. Huid, slijm en maagzuur houden veel tegen. Komt er toch iets binnen, dan gaan witte bloedcellen aan het werk.",
+        "Je lymfe voert vocht af uit je weefsels. In de lymfeklieren wordt die lymfe gefilterd. Hersenen, ruggenmerg en zenuwen regelen samen je lichaam."
+      ],
+      "onthoud": "Huid en slijm zijn de muur, witte bloedcellen zijn de bewakers.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Immune response",
+        "url": "https://medlineplus.gov/ency/article/000821.htm"
+      }
+    }
+  ],
+  "vragen": [
+    {
+      "id": "lichaam-01",
+      "les": "lichaam-bloed",
+      "vraag": "Waar pompt de rechterkamer van het hart het bloed naartoe?",
+      "goed": "Naar de longen",
+      "fout": [
+        {
+          "tekst": "Naar de hersenen",
+          "waarom": "Dat bloed komt uit de linkerkamer, via de aorta."
+        },
+        {
+          "tekst": "Naar de linkerboezem",
+          "waarom": "Daar komt het bloed pas aan nadat het in de longen is geweest."
+        },
+        {
+          "tekst": "Naar de nieren",
+          "waarom": "Ook de nieren krijgen hun bloed van de linkerkant."
+        }
+      ],
+      "uitleg": "De rechterkamer stuurt zuurstofarm bloed naar de longen. Daar neemt het zuurstof op.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Heart chambers",
+        "url": "https://medlineplus.gov/ency/imagepages/19612.htm"
+      }
+    },
+    {
+      "id": "lichaam-02",
+      "les": "lichaam-bloed",
+      "vraag": "Welke ruimte van het hart pompt bloed de aorta in?",
+      "goed": "De linkerkamer",
+      "fout": [
+        {
+          "tekst": "De rechterkamer",
+          "waarom": "Die pompt naar de longen."
+        },
+        {
+          "tekst": "De linkerboezem",
+          "waarom": "Die ontvangt bloed uit de longen en geeft het door aan de linkerkamer."
+        },
+        {
+          "tekst": "De rechterboezem",
+          "waarom": "Die ontvangt zuurstofarm bloed uit het lichaam."
+        }
+      ],
+      "uitleg": "De linkerkamer pompt zuurstofrijk bloed de aorta in. Vandaar gaat het naar het hele lichaam.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Heart chambers",
+        "url": "https://medlineplus.gov/ency/imagepages/19612.htm"
+      }
+    },
+    {
+      "id": "lichaam-03",
+      "les": "lichaam-bloed",
+      "vraag": "In welke ruimte van het hart komt het bloed uit het lichaam als eerste binnen?",
+      "goed": "De rechterboezem",
+      "fout": [
+        {
+          "tekst": "De linkerboezem",
+          "waarom": "Hier komt bloed uit de longen binnen."
+        },
+        {
+          "tekst": "De linkerkamer",
+          "waarom": "Dit is juist het laatste station voordat het bloed het lichaam in gaat."
+        },
+        {
+          "tekst": "De rechterkamer",
+          "waarom": "Hier komt het bloed direct na de rechterboezem."
+        }
+      ],
+      "uitleg": "Zuurstofarm bloed uit het lichaam komt binnen in de rechterboezem en gaat dan naar de rechterkamer.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Circulation of blood through the heart",
+        "url": "https://medlineplus.gov/ency/imagepages/19387.htm"
+      }
+    },
+    {
+      "id": "lichaam-04",
+      "les": "lichaam-bloed",
+      "vraag": "Wat doen de kleppen in het hart?",
+      "goed": "Zorgen dat het bloed één kant op stroomt",
+      "fout": [
+        {
+          "tekst": "Het hartritme aangeven",
+          "waarom": "Dat doen speciale cellen in de hartwand met elektrische seintjes."
+        },
+        {
+          "tekst": "Zuurstof aan het bloed geven",
+          "waarom": "Dat gebeurt in de longen."
+        },
+        {
+          "tekst": "Het bloed zuiveren van afval",
+          "waarom": "Dat doen vooral de nieren."
+        }
+      ],
+      "uitleg": "Een klep gaat open om bloed door te laten en sluit om te voorkomen dat het terugstroomt.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Heart Valve Diseases",
+        "url": "https://medlineplus.gov/heartvalvediseases.html"
+      }
+    },
+    {
+      "id": "lichaam-05",
+      "les": "lichaam-bloed",
+      "vraag": "Hoeveel hartkleppen heeft een mens normaal?",
+      "goed": "Vier",
+      "fout": [
+        {
+          "tekst": "Twee",
+          "waarom": "Er zijn er meer: twee tussen boezems en kamers, en twee aan de uitgang van de kamers."
+        },
+        {
+          "tekst": "Drie",
+          "waarom": "Je hebt er vier: tricuspidalis, pulmonalis, mitralis en aorta."
+        },
+        {
+          "tekst": "Zes",
+          "waarom": "Het zijn er vier, één bij elke overgang."
+        }
+      ],
+      "uitleg": "De vier kleppen heten tricuspidalisklep, pulmonalisklep, mitralisklep en aortaklep.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Heart Valve Diseases",
+        "url": "https://medlineplus.gov/heartvalvediseases.html"
+      }
+    },
+    {
+      "id": "lichaam-06",
+      "les": "lichaam-bloed",
+      "vraag": "Waar begint normaal het elektrische seintje voor een hartslag?",
+      "goed": "In de sinusknoop",
+      "fout": [
+        {
+          "tekst": "In de AV-knoop",
+          "waarom": "Die krijgt het seintje als tweede en geeft het door."
+        },
+        {
+          "tekst": "In de bundel van His",
+          "waarom": "Die geleidt het seintje verder, na de AV-knoop."
+        },
+        {
+          "tekst": "In de aorta",
+          "waarom": "Dat is een bloedvat en maakt geen seintjes voor de hartslag."
+        }
+      ],
+      "uitleg": "De sinusknoop geeft het startsein. Daarom heet hij ook wel de natuurlijke pacemaker. Daarna volgen AV-knoop, bundel van His, bundeltakken en Purkinjevezels.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Cardiac conduction system",
+        "url": "https://medlineplus.gov/ency/anatomyvideos/000021.htm"
+      }
+    },
+    {
+      "id": "lichaam-07",
+      "les": "lichaam-bloed",
+      "vraag": "Wat laat een hartfilmpje (ecg) zien?",
+      "goed": "De elektrische seintjes in het hart",
+      "fout": [
+        {
+          "tekst": "De hoeveelheid zuurstof in het bloed",
+          "waarom": "Dat meet je op een andere manier, niet met een ecg."
+        },
+        {
+          "tekst": "De bloeddruk in de slagaders",
+          "waarom": "Die meet je met een bloeddrukmeter."
+        },
+        {
+          "tekst": "De vorm van de hartkleppen",
+          "waarom": "Die bekijk je met een echo van het hart."
+        }
+      ],
+      "uitleg": "De seintjes in het hart maken een klein stroompje. Het ecg tekent dat als een lijn.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Cardiac conduction system",
+        "url": "https://medlineplus.gov/ency/anatomyvideos/000021.htm"
+      }
+    },
+    {
+      "id": "lichaam-08",
+      "les": "lichaam-bloed",
+      "vraag": "Wat meet de bovendruk (systolische druk)?",
+      "goed": "De druk als het hart samenknijpt",
+      "fout": [
+        {
+          "tekst": "De druk als het hart ontspant",
+          "waarom": "Dat is de onderdruk, ook wel diastolische druk."
+        },
+        {
+          "tekst": "De druk in de aders van het been",
+          "waarom": "Bij bloeddruk gaat het om de druk op de wand van slagaders."
+        },
+        {
+          "tekst": "De snelheid van de hartslag",
+          "waarom": "Dat is de hartfrequentie, een andere meting."
+        }
+      ],
+      "uitleg": "Bloeddruk is de kracht van het bloed op de wand van de slagaders. De bovendruk hoort bij samenknijpen, de onderdruk bij ontspannen.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Blood pressure",
+        "url": "https://medlineplus.gov/ency/anatomyvideos/000013.htm"
+      }
+    },
+    {
+      "id": "lichaam-09",
+      "les": "lichaam-bloed",
+      "vraag": "Welk bloedvat brengt bloed terug naar het hart?",
+      "goed": "Een ader",
+      "fout": [
+        {
+          "tekst": "Een slagader",
+          "waarom": "Die voert bloed juist van het hart af."
+        },
+        {
+          "tekst": "Een lymfevat",
+          "waarom": "Dat vervoert lymfe, geen bloed."
+        },
+        {
+          "tekst": "Een bronchus",
+          "waarom": "Dat is een luchtweg in de long."
+        }
+      ],
+      "uitleg": "Slagaders lopen van het hart af, aders lopen naar het hart toe.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Blood flow",
+        "url": "https://medlineplus.gov/ency/anatomyvideos/000012.htm"
+      }
+    },
+    {
+      "id": "lichaam-10",
+      "les": "lichaam-bloed",
+      "vraag": "Wat doen bloedplaatjes?",
+      "goed": "Ze helpen een wondje dicht te maken",
+      "fout": [
+        {
+          "tekst": "Ze vervoeren zuurstof",
+          "waarom": "Dat doen de rode bloedcellen."
+        },
+        {
+          "tekst": "Ze maken antistoffen",
+          "waarom": "Dat doen plasmacellen, een soort witte bloedcellen."
+        },
+        {
+          "tekst": "Ze regelen de bloedsuiker",
+          "waarom": "Dat doen vooral insuline en glucagon."
+        }
+      ],
+      "uitleg": "Bloedplaatjes plakken aan de rand van het wondje en vormen samen een prop. Daarna maken draden van fibrine het steviger dicht.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Blood clotting",
+        "url": "https://medlineplus.gov/ency/anatomyvideos/000011.htm"
+      }
+    },
+    {
+      "id": "lichaam-11",
+      "les": "lichaam-bloed",
+      "vraag": "Waar maakt het lichaam rode bloedcellen?",
+      "goed": "In het rode beenmerg",
+      "fout": [
+        {
+          "tekst": "In de longen",
+          "waarom": "Daar nemen rode bloedcellen zuurstof op, maar ze worden er niet gemaakt."
+        },
+        {
+          "tekst": "In de nieren",
+          "waarom": "De nieren maken wel een hormoon dat de aanmaak stimuleert."
+        },
+        {
+          "tekst": "In de alvleesklier",
+          "waarom": "Die maakt spijsverteringssappen en hormonen zoals insuline."
+        }
+      ],
+      "uitleg": "In het rode beenmerg in je botten maken stamcellen nieuwe bloedcellen.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Red blood cell production",
+        "url": "https://medlineplus.gov/ency/anatomyvideos/000104.htm"
+      }
+    },
+    {
+      "id": "lichaam-12",
+      "les": "lichaam-bloed",
+      "vraag": "Hoe heet het eiwit in rode bloedcellen dat zuurstof vervoert?",
+      "goed": "Hemoglobine",
+      "fout": [
+        {
+          "tekst": "Fibrine",
+          "waarom": "Dat vormt draden bij de bloedstolling."
+        },
+        {
+          "tekst": "Insuline",
+          "waarom": "Dat is een hormoon voor de bloedsuiker."
+        },
+        {
+          "tekst": "Bilirubine",
+          "waarom": "Dat is een gele stof die overblijft als rode bloedcellen worden afgebroken."
+        }
+      ],
+      "uitleg": "Hemoglobine is een eiwit met ijzer. Het brengt zuurstof van de longen naar de rest van het lichaam.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Hemoglobin Test",
+        "url": "https://medlineplus.gov/lab-tests/hemoglobin-test/"
+      }
+    },
+    {
+      "id": "lichaam-13",
+      "les": "lichaam-adem",
+      "vraag": "Wat doet het middenrif als je inademt?",
+      "goed": "Het trekt samen en gaat omlaag",
+      "fout": [
+        {
+          "tekst": "Het ontspant en gaat omhoog",
+          "waarom": "Dat gebeurt juist bij uitademen."
+        },
+        {
+          "tekst": "Het blijft stil, alleen de ribben bewegen",
+          "waarom": "Het middenrif en de spieren tussen de ribben werken samen."
+        },
+        {
+          "tekst": "Het duwt lucht de maag in",
+          "waarom": "Lucht gaat via de luchtpijp naar de longen."
+        }
+      ],
+      "uitleg": "Door het samentrekken wordt de borstholte groter. De druk daalt en lucht stroomt naar binnen.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Breathing",
+        "url": "https://medlineplus.gov/ency/anatomyvideos/000018.htm"
+      }
+    },
+    {
+      "id": "lichaam-14",
+      "les": "lichaam-adem",
+      "vraag": "Waar gaat zuurstof vanuit de longen het bloed in?",
+      "goed": "In de longblaasjes",
+      "fout": [
+        {
+          "tekst": "In de luchtpijp",
+          "waarom": "Die vervoert alleen lucht."
+        },
+        {
+          "tekst": "In het strottenhoofd",
+          "waarom": "Dat is een doorgang voor lucht en is nodig voor je stem."
+        },
+        {
+          "tekst": "In het middenrif",
+          "waarom": "Dat is een spier."
+        }
+      ],
+      "uitleg": "De wand van longblaasjes en bloedvaatjes is zo dun dat zuurstof en koolstofdioxide er vanzelf doorheen gaan.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Gas exchange",
+        "url": "https://medlineplus.gov/ency/anatomyvideos/000059.htm"
+      }
+    },
+    {
+      "id": "lichaam-15",
+      "les": "lichaam-adem",
+      "vraag": "In welke volgorde stroomt ingeademde lucht?",
+      "goed": "Luchtpijp, bronchiën, bronchiolen, longblaasjes",
+      "fout": [
+        {
+          "tekst": "Bronchiën, luchtpijp, longblaasjes, bronchiolen",
+          "waarom": "De luchtpijp komt eerst en splitst dan pas."
+        },
+        {
+          "tekst": "Luchtpijp, bronchiolen, bronchiën, longblaasjes",
+          "waarom": "Bronchiolen zijn kleiner dan bronchiën en komen dus later."
+        },
+        {
+          "tekst": "Longblaasjes, bronchiolen, bronchiën, luchtpijp",
+          "waarom": "Dit is de weg terug, bij uitademen."
+        }
+      ],
+      "uitleg": "De weg gaat van groot naar klein: één luchtpijp, twee hoofdtakken, steeds kleinere takjes en dan de longblaasjes.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Gas exchange",
+        "url": "https://medlineplus.gov/ency/anatomyvideos/000059.htm"
+      }
+    },
+    {
+      "id": "lichaam-16",
+      "les": "lichaam-adem",
+      "vraag": "Welk gas gaat van het bloed naar de longen om uitgeademd te worden?",
+      "goed": "Koolstofdioxide",
+      "fout": [
+        {
+          "tekst": "Zuurstof",
+          "waarom": "Zuurstof gaat juist van de longen naar het bloed."
+        },
+        {
+          "tekst": "Waterstof",
+          "waarom": "Dat speelt geen rol bij deze gaswisseling."
+        },
+        {
+          "tekst": "Helium",
+          "waarom": "Dat zit niet als afvalstof in je bloed."
+        }
+      ],
+      "uitleg": "Koolstofdioxide is een afvalstof van je cellen. Je bloed brengt het naar de longen.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Gas exchange",
+        "url": "https://medlineplus.gov/ency/anatomyvideos/000059.htm"
+      }
+    },
+    {
+      "id": "lichaam-17",
+      "les": "lichaam-adem",
+      "vraag": "Waarom zitten er ringen van kraakbeen in de luchtpijp?",
+      "goed": "Zodat de luchtpijp open blijft",
+      "fout": [
+        {
+          "tekst": "Zodat de lucht opwarmt",
+          "waarom": "Opwarmen gebeurt vooral in de neus."
+        },
+        {
+          "tekst": "Zodat er slijm gemaakt wordt",
+          "waarom": "Slijm komt van het slijmvlies."
+        },
+        {
+          "tekst": "Zodat zuurstof het bloed in kan",
+          "waarom": "Dat gebeurt in de longblaasjes."
+        }
+      ],
+      "uitleg": "Het stevige kraakbeen voorkomt dat de buis dichtklapt.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Gas exchange",
+        "url": "https://medlineplus.gov/ency/anatomyvideos/000059.htm"
+      }
+    },
+    {
+      "id": "lichaam-18",
+      "les": "lichaam-adem",
+      "vraag": "Wat doen de trilhaartjes in de luchtwegen?",
+      "goed": "Slijm met stofjes naar buiten bewegen",
+      "fout": [
+        {
+          "tekst": "Zuurstof opnemen",
+          "waarom": "Dat gebeurt in de longblaasjes."
+        },
+        {
+          "tekst": "De luchtpijp openhouden",
+          "waarom": "Dat doen de ringen van kraakbeen."
+        },
+        {
+          "tekst": "De ademhaling sneller maken",
+          "waarom": "Het tempo wordt geregeld door het zenuwstelsel, niet door trilhaartjes."
+        }
+      ],
+      "uitleg": "Slijm vangt kleine deeltjes zoals stuifmeel en rook. De trilhaartjes voeren dat af.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Upper respiratory tract",
+        "url": "https://medlineplus.gov/ency/imagepages/19378.htm"
+      }
+    },
+    {
+      "id": "lichaam-19",
+      "les": "lichaam-buik",
+      "vraag": "Wat doet insuline?",
+      "goed": "Helpt suiker vanuit het bloed de cellen in",
+      "fout": [
+        {
+          "tekst": "Maakt de bloedsuiker hoger",
+          "waarom": "Dat doet glucagon."
+        },
+        {
+          "tekst": "Breekt vet af in de darm",
+          "waarom": "Daar helpt gal bij."
+        },
+        {
+          "tekst": "Filtert suiker uit de plas",
+          "waarom": "Filteren doen de nieren, niet insuline."
+        }
+      ],
+      "uitleg": "Door insuline komt suiker in je cellen, waar het brandstof is. De bloedsuiker daalt.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb diabetes type 1",
+        "url": "https://www.thuisarts.nl/diabetes-type-1/ik-heb-diabetes-type-1"
+      }
+    },
+    {
+      "id": "lichaam-20",
+      "les": "lichaam-buik",
+      "vraag": "Welk hormoon geeft de alvleesklier af als de bloedsuiker daalt?",
+      "goed": "Glucagon",
+      "fout": [
+        {
+          "tekst": "Insuline",
+          "waarom": "Dat laat de bloedsuiker nog verder dalen."
+        },
+        {
+          "tekst": "Bilirubine",
+          "waarom": "Dat is geen hormoon, maar een afbraakstof van rode bloedcellen."
+        },
+        {
+          "tekst": "Histamine",
+          "waarom": "Die stof hoort bij ontsteking en allergie."
+        }
+      ],
+      "uitleg": "Glucagon zorgt dat de bloedsuiker weer stijgt. Samen met insuline houdt het de bloedsuiker in evenwicht.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Glucagon Blood Test",
+        "url": "https://medlineplus.gov/lab-tests/glucagon-blood-test/"
+      }
+    },
+    {
+      "id": "lichaam-21",
+      "les": "lichaam-buik",
+      "vraag": "Welk orgaan maakt gal?",
+      "goed": "De lever",
+      "fout": [
+        {
+          "tekst": "De galblaas",
+          "waarom": "Die bewaart gal, maar maakt het niet."
+        },
+        {
+          "tekst": "De maag",
+          "waarom": "Die maakt maagzuur."
+        },
+        {
+          "tekst": "De alvleesklier",
+          "waarom": "Die maakt andere spijsverteringssappen, en hormonen."
+        }
+      ],
+      "uitleg": "De lever maakt gal en de galblaas slaat het op.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Bile",
+        "url": "https://medlineplus.gov/ency/article/002237.htm"
+      }
+    },
+    {
+      "id": "lichaam-22",
+      "les": "lichaam-buik",
+      "vraag": "Waar helpt gal bij?",
+      "goed": "Bij het verteren van vet",
+      "fout": [
+        {
+          "tekst": "Bij het verlagen van de bloedsuiker",
+          "waarom": "Dat doet insuline."
+        },
+        {
+          "tekst": "Bij het maken van plas",
+          "waarom": "Dat doen de nieren."
+        },
+        {
+          "tekst": "Bij het stollen van bloed",
+          "waarom": "Dat doen bloedplaatjes en stollingsstoffen."
+        }
+      ],
+      "uitleg": "Gal helpt om vetten klein te maken, zodat het lichaam ze kan opnemen.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Bile",
+        "url": "https://medlineplus.gov/ency/article/002237.htm"
+      }
+    },
+    {
+      "id": "lichaam-23",
+      "les": "lichaam-buik",
+      "vraag": "Hoe heten de kleine filters in de nier?",
+      "goed": "Nefronen",
+      "fout": [
+        {
+          "tekst": "Neuronen",
+          "waarom": "Dat zijn zenuwcellen. De woorden lijken op elkaar."
+        },
+        {
+          "tekst": "Alveolen",
+          "waarom": "Dat zijn longblaasjes."
+        },
+        {
+          "tekst": "Bronchiolen",
+          "waarom": "Dat zijn kleine luchtwegen."
+        }
+      ],
+      "uitleg": "In elke nier zitten ongeveer een miljoen nefronen. Ze halen afvalstoffen en te veel water uit het bloed.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Kidney Diseases",
+        "url": "https://medlineplus.gov/kidneydiseases.html"
+      }
+    },
+    {
+      "id": "lichaam-24",
+      "les": "lichaam-buik",
+      "vraag": "Hoe gaat plas van de nier naar buiten?",
+      "goed": "Nier, urineleider, blaas, plasbuis",
+      "fout": [
+        {
+          "tekst": "Nier, plasbuis, blaas, urineleider",
+          "waarom": "De plasbuis is juist het laatste stuk."
+        },
+        {
+          "tekst": "Blaas, nier, urineleider, plasbuis",
+          "waarom": "De plas ontstaat in de nier, niet in de blaas."
+        },
+        {
+          "tekst": "Nier, blaas, urineleider, plasbuis",
+          "waarom": "De urineleider zit tussen nier en blaas."
+        }
+      ],
+      "uitleg": "De urineleiders lopen van de nieren naar de blaas. De plasbuis loopt van de blaas naar buiten.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Kidney Diseases",
+        "url": "https://medlineplus.gov/kidneydiseases.html"
+      }
+    },
+    {
+      "id": "lichaam-25",
+      "les": "lichaam-buik",
+      "vraag": "Wat doen gezonde nieren naast het bloed schoonmaken?",
+      "goed": "Hormonen maken, onder andere voor rode bloedcellen",
+      "fout": [
+        {
+          "tekst": "Gal opslaan voor de vertering",
+          "waarom": "Dat doet de galblaas."
+        },
+        {
+          "tekst": "Insuline maken",
+          "waarom": "Dat doet de alvleesklier."
+        },
+        {
+          "tekst": "Zuurstof aan het bloed geven",
+          "waarom": "Dat gebeurt in de longen."
+        }
+      ],
+      "uitleg": "De nieren maken hormonen voor een goede bloeddruk en voor de aanmaak van rode bloedcellen. Ook maken ze vitamine D actief.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb nierschade",
+        "url": "https://www.thuisarts.nl/nierschade/ik-heb-nierschade"
+      }
+    },
+    {
+      "id": "lichaam-26",
+      "les": "lichaam-buik",
+      "vraag": "Hoe gaat voedsel door slokdarm en darmen vooruit?",
+      "goed": "Door golvende samentrekkingen van spieren",
+      "fout": [
+        {
+          "tekst": "Alleen door de zwaartekracht",
+          "waarom": "Ook als je ligt, gaat eten vooruit."
+        },
+        {
+          "tekst": "Doordat de longen erop duwen",
+          "waarom": "De longen horen bij de ademhaling."
+        },
+        {
+          "tekst": "Door trilhaartjes die het eten schuiven",
+          "waarom": "Trilhaartjes zitten onder andere in de luchtwegen en vervoeren slijm."
+        }
+      ],
+      "uitleg": "Die golfbeweging heet peristaltiek. Ze begint in de slokdarm en gaat door in de darmen.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Peristalsis",
+        "url": "https://medlineplus.gov/ency/anatomyvideos/000097.htm"
+      }
+    },
+    {
+      "id": "lichaam-27",
+      "les": "lichaam-buik",
+      "vraag": "Uit welke bouwstenen bestaan eiwitten?",
+      "goed": "Aminozuren",
+      "fout": [
+        {
+          "tekst": "Vetzuren",
+          "waarom": "Die horen bij vetten."
+        },
+        {
+          "tekst": "Suikers",
+          "waarom": "Die horen bij koolhydraten."
+        },
+        {
+          "tekst": "Vitamines",
+          "waarom": "Dat zijn losse voedingsstoffen, geen bouwstenen van eiwit."
+        }
+      ],
+      "uitleg": "Eiwit is een ketting van aminozuren. Je lichaam gebruikt ze om cellen te maken en te herstellen.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Protein in diet",
+        "url": "https://medlineplus.gov/ency/article/002467.htm"
+      }
+    },
+    {
+      "id": "lichaam-28",
+      "les": "lichaam-afweer",
+      "vraag": "Wat zit er in de celkern?",
+      "goed": "Het erfelijk materiaal (DNA)",
+      "fout": [
+        {
+          "tekst": "Het slijm van de cel",
+          "waarom": "De kern bewaart geen slijm."
+        },
+        {
+          "tekst": "De brandstofvoorraad van het lichaam",
+          "waarom": "Energie wordt buiten de kern vrijgemaakt, in de mitochondriën."
+        },
+        {
+          "tekst": "Hemoglobine voor zuurstof",
+          "waarom": "Hemoglobine zit in rode bloedcellen, niet in de kern."
+        }
+      ],
+      "uitleg": "De kern is het regelcentrum van de cel. Hij bevat het DNA.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: What is a cell?",
+        "url": "https://medlineplus.gov/genetics/understanding/basics/cell/"
+      }
+    },
+    {
+      "id": "lichaam-29",
+      "les": "lichaam-afweer",
+      "vraag": "Welk deel van de cel zet voeding om in bruikbare energie?",
+      "goed": "De mitochondriën",
+      "fout": [
+        {
+          "tekst": "De celkern",
+          "waarom": "Die geeft opdrachten en bevat het DNA."
+        },
+        {
+          "tekst": "De lysosomen",
+          "waarom": "Die ruimen op en hergebruiken oude onderdelen."
+        },
+        {
+          "tekst": "Het golgi-apparaat",
+          "waarom": "Dat verpakt stoffen voor vervoer."
+        }
+      ],
+      "uitleg": "Mitochondriën maken uit voeding energie die de cel kan gebruiken.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: What is a cell?",
+        "url": "https://medlineplus.gov/genetics/understanding/basics/cell/"
+      }
+    },
+    {
+      "id": "lichaam-30",
+      "les": "lichaam-afweer",
+      "vraag": "Wat hoort bij de afweer waarmee je geboren wordt?",
+      "goed": "Huid, slijm en maagzuur",
+      "fout": [
+        {
+          "tekst": "Antistoffen na een vaccinatie",
+          "waarom": "Die afweer bouw je pas later op."
+        },
+        {
+          "tekst": "Afweer na het doormaken van waterpokken",
+          "waarom": "Ook dat is afweer die je hebt opgebouwd."
+        },
+        {
+          "tekst": "Rode bloedcellen",
+          "waarom": "Die vervoeren zuurstof."
+        }
+      ],
+      "uitleg": "Aangeboren afweer houdt van alles tegen, zonder onderscheid. Ook je hoestreflex hoort erbij.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Immune response",
+        "url": "https://medlineplus.gov/ency/article/000821.htm"
+      }
+    },
+    {
+      "id": "lichaam-31",
+      "les": "lichaam-afweer",
+      "vraag": "Welke cellen maken antistoffen?",
+      "goed": "B-lymfocyten die plasmacel zijn geworden",
+      "fout": [
+        {
+          "tekst": "Rode bloedcellen",
+          "waarom": "Die vervoeren zuurstof."
+        },
+        {
+          "tekst": "Bloedplaatjes",
+          "waarom": "Die helpen bij de stolling."
+        },
+        {
+          "tekst": "T-lymfocyten",
+          "waarom": "Die vallen direct aan en sturen de afweer, maar maken geen antistoffen."
+        }
+      ],
+      "uitleg": "Antistoffen hechten aan een indringer. Zo kunnen andere cellen die beter opruimen.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Immune response",
+        "url": "https://medlineplus.gov/ency/article/000821.htm"
+      }
+    },
+    {
+      "id": "lichaam-32",
+      "les": "lichaam-afweer",
+      "vraag": "Waarom word je na een vaccinatie vaak minder ziek van een infectie?",
+      "goed": "Je afweer herkent de indringer sneller",
+      "fout": [
+        {
+          "tekst": "Het vaccin maakt je bloed dikker",
+          "waarom": "Een vaccin werkt op je afweer, niet op de dikte van je bloed."
+        },
+        {
+          "tekst": "Het vaccin doodt voorgoed alle bacteriën",
+          "waarom": "Een vaccin leert je afweer één of enkele ziekteverwekkers kennen."
+        },
+        {
+          "tekst": "Je huid laat niets meer door",
+          "waarom": "De huid verandert niet door een vaccin."
+        }
+      ],
+      "uitleg": "Na een vaccinatie blijven geheugencellen over. Die reageren snel als dezelfde indringer weer komt.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Immune response",
+        "url": "https://medlineplus.gov/ency/article/000821.htm"
+      }
+    },
+    {
+      "id": "lichaam-33",
+      "les": "lichaam-afweer",
+      "vraag": "Wat gebeurt er in een lymfeklier?",
+      "goed": "Lymfe wordt gefilterd en witte bloedcellen vallen indringers aan",
+      "fout": [
+        {
+          "tekst": "Bloed krijgt zuurstof",
+          "waarom": "Dat gebeurt in de longen."
+        },
+        {
+          "tekst": "Voedsel wordt verteerd",
+          "waarom": "Dat gebeurt in maag en darmen."
+        },
+        {
+          "tekst": "Rode bloedcellen worden gemaakt",
+          "waarom": "Dat gebeurt in het rode beenmerg."
+        }
+      ],
+      "uitleg": "Bij een infectie maakt de klier meer witte bloedcellen. Daardoor kan hij opzwellen.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Lymph system",
+        "url": "https://medlineplus.gov/ency/article/002247.htm"
+      }
+    },
+    {
+      "id": "lichaam-34",
+      "les": "lichaam-afweer",
+      "vraag": "Hoe heet zwelling doordat vocht in de weefsels blijft staan?",
+      "goed": "Oedeem",
+      "fout": [
+        {
+          "tekst": "Anemie",
+          "waarom": "Dat is bloedarmoede."
+        },
+        {
+          "tekst": "Trombose",
+          "waarom": "Dat is een bloedprop in een bloedvat."
+        },
+        {
+          "tekst": "Geelzucht",
+          "waarom": "Dat is een gele kleur van huid en oogwit."
+        }
+      ],
+      "uitleg": "Oedeem ontstaat als er te veel vocht uit de bloedvaten lekt, of als het niet goed terug kan.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Lymphatics and the breast",
+        "url": "https://medlineplus.gov/ency/anatomyvideos/000084.htm"
+      }
+    },
+    {
+      "id": "lichaam-35",
+      "les": "lichaam-afweer",
+      "vraag": "Welke drie onderdelen vormen samen het zenuwstelsel?",
+      "goed": "Hersenen, ruggenmerg en zenuwen",
+      "fout": [
+        {
+          "tekst": "Hersenen, hart en longen",
+          "waarom": "Hart en longen worden aangestuurd, maar horen er niet bij."
+        },
+        {
+          "tekst": "Ruggenmerg, spieren en botten",
+          "waarom": "Spieren en botten horen bij het bewegingsstelsel."
+        },
+        {
+          "tekst": "Zenuwen, lymfe en milt",
+          "waarom": "Lymfe en milt horen bij het lymfestelsel."
+        }
+      ],
+      "uitleg": "Samen regelen ze hoe je lichaam werkt: bewegen, voelen, ademen, denken en onthouden.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Neurologic Diseases",
+        "url": "https://medlineplus.gov/neurologicdiseases.html"
+      }
+    }
+  ]
+}

@@ -1,0 +1,896 @@
+{
+  "thema": "klinisch-redeneren",
+  "niveau": 1,
+  "lessen": [
+    {
+      "id": "klinisch-redeneren-redeneren",
+      "titel": "Van gegevens naar plan",
+      "niveau": 1,
+      "uitleg": [
+        "Klinisch redeneren is stap voor stap nadenken over wat er met iemand aan de hand is. Je verzamelt gegevens, legt verbanden en kiest wat er nodig is. Daarna kijk je of het werkt.",
+        "Dat stopt nooit. Verandert er iets, dan begin je opnieuw met kijken.",
+        "Schrijf op wat je zag of hoorde, los van wat je denkt. Zo kan een collega met jou meedenken."
+      ],
+      "onthoud": "Eerst kijken, dan denken, dan doen, dan opnieuw kijken.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Opleidingsprofiel Bachelor Nursing 2030",
+        "url": "https://www.vereniginghogescholen.nl/system/profiles/documents/000/000/308/original/2023-10-30-BN2030.pdf"
+      }
+    },
+    {
+      "id": "klinisch-redeneren-sbar",
+      "titel": "SBAR en snel handelen",
+      "niveau": 1,
+      "uitleg": [
+        "Met SBAR vertel je kort en in vaste volgorde wat er aan de hand is. Dat helpt als het snel moet.",
+        "S is de situatie nu. B is de achtergrond. A is jouw inschatting. R is wat je voorstelt of vraagt.",
+        "Bij een acuut zieke patiënt kijk je met ABCDE: luchtweg, ademhaling, circulatie, bewustzijn, en de rest van het lichaam."
+      ],
+      "onthoud": "SBAR: wat is er, wat ging eraan vooraf, wat denk ik, wat wil ik.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "AHRQ TeamSTEPPS: SBAR (Engels)",
+        "url": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html"
+      }
+    },
+    {
+      "id": "klinisch-redeneren-signalen",
+      "titel": "Signalen herkennen",
+      "niveau": 1,
+      "uitleg": [
+        "Eén los teken zegt vaak weinig. Een combinatie van tekens zegt veel meer. Let ook op hoe snel iets verandert.",
+        "Vraag je steeds af: past dit bij iets dat haast heeft? Twijfel je, dan meld je het.",
+        "Deze situaties zijn verzonnen. Ze helpen je oefenen met verbanden leggen. Een diagnose stelt de arts."
+      ],
+      "onthoud": "Snel slechter worden is op zichzelf al een alarmsignaal.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb een sepsis",
+        "url": "https://www.thuisarts.nl/sepsis/ik-heb-sepsis"
+      }
+    }
+  ],
+  "vragen": [
+    {
+      "id": "klinisch-redeneren-01",
+      "les": "klinisch-redeneren-redeneren",
+      "vraag": "Wat is klinisch redeneren?",
+      "goed": "Doorlopend gegevens verzamelen, duiden en keuzes maken",
+      "fout": [
+        {
+          "tekst": "Een lijst met normaalwaarden uit je hoofd leren",
+          "waarom": "Kennis helpt, maar redeneren is verbanden leggen."
+        },
+        {
+          "tekst": "Alleen doen wat de arts opschrijft",
+          "waarom": "Als verpleegkundige denk je zelf mee en signaleer je."
+        },
+        {
+          "tekst": "Eén keer bij opname een formulier invullen",
+          "waarom": "Het gaat de hele zorg door."
+        }
+      ],
+      "uitleg": "Je stelt vast welke vragen en problemen iemand heeft en kiest daar passende zorg bij.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Opleidingsprofiel Bachelor Nursing 2030",
+        "url": "https://www.vereniginghogescholen.nl/system/profiles/documents/000/000/308/original/2023-10-30-BN2030.pdf"
+      }
+    },
+    {
+      "id": "klinisch-redeneren-02",
+      "les": "klinisch-redeneren-redeneren",
+      "vraag": "Wat doe je als eerste bij klinisch redeneren?",
+      "goed": "Gegevens verzamelen",
+      "fout": [
+        {
+          "tekst": "Een actie kiezen",
+          "waarom": "Zonder gegevens weet je niet welke actie past."
+        },
+        {
+          "tekst": "Kijken of de actie werkte",
+          "waarom": "Dat kan pas na de actie."
+        },
+        {
+          "tekst": "Het probleem als opgelost noteren",
+          "waarom": "Je weet nog niet wat het probleem is."
+        }
+      ],
+      "uitleg": "Kijk, luister, meet en vraag. Daarna kun je pas verbanden leggen.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Opleidingsprofiel Bachelor Nursing 2030",
+        "url": "https://www.vereniginghogescholen.nl/system/profiles/documents/000/000/308/original/2023-10-30-BN2030.pdf"
+      }
+    },
+    {
+      "id": "klinisch-redeneren-03",
+      "les": "klinisch-redeneren-redeneren",
+      "vraag": "Wat doe je nadat een gekozen actie is uitgevoerd?",
+      "goed": "Nagaan of die geholpen heeft",
+      "fout": [
+        {
+          "tekst": "Stoppen met observeren",
+          "waarom": "Dan mis je of iemand beter of slechter wordt."
+        },
+        {
+          "tekst": "Meteen een andere actie doen",
+          "waarom": "Eerst wil je weten wat deze deed."
+        },
+        {
+          "tekst": "De gegevens weggooien",
+          "waarom": "Je hebt ze nodig om te vergelijken."
+        }
+      ],
+      "uitleg": "Klinisch redeneren is een rondje. Je kijkt terug en stelt het plan zo nodig bij.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Opleidingsprofiel Bachelor Nursing 2030",
+        "url": "https://www.vereniginghogescholen.nl/system/profiles/documents/000/000/308/original/2023-10-30-BN2030.pdf"
+      }
+    },
+    {
+      "id": "klinisch-redeneren-04",
+      "les": "klinisch-redeneren-redeneren",
+      "vraag": "Welke zin is een objectief gegeven?",
+      "goed": "De temperatuur is 38,6 graden",
+      "fout": [
+        {
+          "tekst": "Mevrouw doet vandaag lastig",
+          "waarom": "Dat is een oordeel. Beschrijf wat je ziet."
+        },
+        {
+          "tekst": "Meneer zal wel moe zijn",
+          "waarom": "Dat is een vermoeden."
+        },
+        {
+          "tekst": "Ik denk dat het meevalt",
+          "waarom": "Dat is jouw mening."
+        }
+      ],
+      "uitleg": "Een objectief gegeven kun je meten of waarnemen. Een ander komt op hetzelfde uit.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "V&VN: Verslaglegging",
+        "url": "https://www.venvn.nl/thema-s/vastleggen-en-overdragen/verpleegkundige-en-verzorgende-verslaglegging"
+      }
+    },
+    {
+      "id": "klinisch-redeneren-05",
+      "les": "klinisch-redeneren-redeneren",
+      "vraag": "Welke zin past het best in een zorgdossier?",
+      "goed": "Dronk vanochtend 200 ml en plaste niet sinds 07.00 uur",
+      "fout": [
+        {
+          "tekst": "Dronk weer eens veel te weinig",
+          "waarom": "'Weer eens' is een oordeel en 'te weinig' is vaag."
+        },
+        {
+          "tekst": "Deed raar",
+          "waarom": "Niemand weet wat je bedoelt."
+        },
+        {
+          "tekst": "Alles prima, zoals altijd",
+          "waarom": "Dit zegt niet wat je hebt gezien."
+        }
+      ],
+      "uitleg": "Schrijf feitelijk en duidelijk. Zo begrijpt iedereen hetzelfde. (Dit is een verzonnen voorbeeld.)",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "V&VN: Verslaglegging",
+        "url": "https://www.venvn.nl/thema-s/vastleggen-en-overdragen/verpleegkundige-en-verzorgende-verslaglegging"
+      }
+    },
+    {
+      "id": "klinisch-redeneren-06",
+      "les": "klinisch-redeneren-redeneren",
+      "vraag": "Waarom gebruik je in een team dezelfde woorden in het dossier?",
+      "goed": "Dan begrijpt iedereen hetzelfde",
+      "fout": [
+        {
+          "tekst": "Dan hoef je niet meer over te dragen",
+          "waarom": "Overdragen blijft nodig."
+        },
+        {
+          "tekst": "Dan hoeft de zorgvrager het niet te weten",
+          "waarom": "De zorgvrager betrek je juist."
+        },
+        {
+          "tekst": "Dan wordt het verslag langer",
+          "waarom": "Lengte is geen doel."
+        }
+      ],
+      "uitleg": "Eenduidig verslag voorkomt misverstanden en fouten.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "V&VN: Verslaglegging",
+        "url": "https://www.venvn.nl/thema-s/vastleggen-en-overdragen/verpleegkundige-en-verzorgende-verslaglegging"
+      }
+    },
+    {
+      "id": "klinisch-redeneren-07",
+      "les": "klinisch-redeneren-redeneren",
+      "vraag": "Wie is verantwoordelijk voor verslaglegging in alle fasen van de zorg?",
+      "goed": "Jij samen met je collega's",
+      "fout": [
+        {
+          "tekst": "Alleen de arts",
+          "waarom": "Verpleegkundigen leggen hun eigen zorg vast."
+        },
+        {
+          "tekst": "Alleen de teamleider",
+          "waarom": "Iedereen die zorg geeft, legt vast."
+        },
+        {
+          "tekst": "Alleen de familie",
+          "waarom": "Familie kan informatie geven, maar het dossier is jullie taak."
+        }
+      ],
+      "uitleg": "Verslaglegging is een vast onderdeel van het vak.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "V&VN: Verslaglegging",
+        "url": "https://www.venvn.nl/thema-s/vastleggen-en-overdragen/verpleegkundige-en-verzorgende-verslaglegging"
+      }
+    },
+    {
+      "id": "klinisch-redeneren-08",
+      "les": "klinisch-redeneren-redeneren",
+      "vraag": "Mag je afwijken van een protocol?",
+      "goed": "Soms, met een goede reden en in overleg",
+      "fout": [
+        {
+          "tekst": "Nooit, wat er ook gebeurt",
+          "waarom": "Een protocol past niet op elke situatie."
+        },
+        {
+          "tekst": "Altijd, als je geen tijd hebt",
+          "waarom": "Tijdgebrek is geen goede inhoudelijke reden."
+        },
+        {
+          "tekst": "Ja, en je hoeft het niet te melden",
+          "waarom": "Je legt juist uit wat je deed en waarom."
+        }
+      ],
+      "uitleg": "Een hbo-verpleegkundige herkent situaties waarin afwijken nodig kan zijn. Als student overleg je altijd eerst met je begeleider.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Opleidingsprofiel Bachelor Nursing 2030",
+        "url": "https://www.vereniginghogescholen.nl/system/profiles/documents/000/000/308/original/2023-10-30-BN2030.pdf"
+      }
+    },
+    {
+      "id": "klinisch-redeneren-09",
+      "les": "klinisch-redeneren-sbar",
+      "vraag": "Waar staat de S van SBAR voor?",
+      "goed": "Situatie: wat is er nu aan de hand",
+      "fout": [
+        {
+          "tekst": "Samenvatting van het hele leven",
+          "waarom": "Dat is veel te lang voor een snelle overdracht."
+        },
+        {
+          "tekst": "Symptomen van vroeger",
+          "waarom": "Wat eerder speelde, hoort bij de B."
+        },
+        {
+          "tekst": "Suggestie voor behandeling",
+          "waarom": "Dat hoort bij de R."
+        }
+      ],
+      "uitleg": "Begin met wie je bent, over wie het gaat en wat er nu speelt.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "AHRQ TeamSTEPPS: SBAR (Engels)",
+        "url": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html"
+      }
+    },
+    {
+      "id": "klinisch-redeneren-10",
+      "les": "klinisch-redeneren-sbar",
+      "vraag": "Je zegt: \"Meneer is twee dagen geleden geopereerd aan zijn heup.\" Welke letter is dit?",
+      "goed": "B (achtergrond)",
+      "fout": [
+        {
+          "tekst": "S (situatie)",
+          "waarom": "Dat is wat er nu aan de hand is."
+        },
+        {
+          "tekst": "A (inschatting)",
+          "waarom": "Dat is wat jij denkt dat er speelt."
+        },
+        {
+          "tekst": "R (aanbeveling)",
+          "waarom": "Dat is wat je voorstelt of vraagt."
+        }
+      ],
+      "uitleg": "Achtergrond is de informatie van eerder die nodig is om de situatie te begrijpen.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "AHRQ TeamSTEPPS: SBAR (Engels)",
+        "url": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html"
+      }
+    },
+    {
+      "id": "klinisch-redeneren-11",
+      "les": "klinisch-redeneren-sbar",
+      "vraag": "Je zegt: \"Ik denk aan een delier door een infectie.\" Welke letter is dit?",
+      "goed": "A (inschatting)",
+      "fout": [
+        {
+          "tekst": "S (situatie)",
+          "waarom": "Dan vertel je wat je ziet, zoals 'meneer is sinds vannacht verward'."
+        },
+        {
+          "tekst": "B (achtergrond)",
+          "waarom": "Dan vertel je wat eraan voorafging."
+        },
+        {
+          "tekst": "R (aanbeveling)",
+          "waarom": "Dan vraag je bijvoorbeeld om te komen kijken."
+        }
+      ],
+      "uitleg": "Bij de A geef je jouw eigen oordeel. Je mag zeggen dat je het niet zeker weet.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "AHRQ TeamSTEPPS: SBAR (Engels)",
+        "url": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html"
+      }
+    },
+    {
+      "id": "klinisch-redeneren-12",
+      "les": "klinisch-redeneren-sbar",
+      "vraag": "Je zegt: \"Kunt u binnen tien minuten komen kijken?\" Welke letter is dit?",
+      "goed": "R (aanbeveling of verzoek)",
+      "fout": [
+        {
+          "tekst": "A (inschatting)",
+          "waarom": "Dat is wat je denkt dat er aan de hand is."
+        },
+        {
+          "tekst": "B (achtergrond)",
+          "waarom": "Dat is wat eraan voorafging."
+        },
+        {
+          "tekst": "S (situatie)",
+          "waarom": "Dat is wat er nu speelt."
+        }
+      ],
+      "uitleg": "Zeg duidelijk wat je van de ander vraagt en hoe snel.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "AHRQ TeamSTEPPS: SBAR (Engels)",
+        "url": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html"
+      }
+    },
+    {
+      "id": "klinisch-redeneren-13",
+      "les": "klinisch-redeneren-sbar",
+      "vraag": "Je zegt: \"Mevrouw is sinds een uur erg benauwd.\" Welke letter is dit?",
+      "goed": "S (situatie)",
+      "fout": [
+        {
+          "tekst": "B (achtergrond)",
+          "waarom": "Dat is bijvoorbeeld dat ze hartfalen heeft."
+        },
+        {
+          "tekst": "A (inschatting)",
+          "waarom": "Dat is bijvoorbeeld dat je denkt aan vocht in de longen."
+        },
+        {
+          "tekst": "R (aanbeveling)",
+          "waarom": "Dat is wat je wilt dat er gebeurt."
+        }
+      ],
+      "uitleg": "De S gaat over het probleem van dit moment.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "AHRQ TeamSTEPPS: SBAR (Engels)",
+        "url": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html"
+      }
+    },
+    {
+      "id": "klinisch-redeneren-14",
+      "les": "klinisch-redeneren-sbar",
+      "vraag": "Wat is het grootste voordeel van SBAR?",
+      "goed": "De informatie komt in een vaste, duidelijke volgorde",
+      "fout": [
+        {
+          "tekst": "Je hoeft de patiënt niet meer te bekijken",
+          "waarom": "Je hebt juist actuele observaties nodig."
+        },
+        {
+          "tekst": "De arts hoeft niets meer te vragen",
+          "waarom": "Vragen stellen mag altijd."
+        },
+        {
+          "tekst": "Het vervangt het dossier",
+          "waarom": "Je legt ook daarna alles vast."
+        }
+      ],
+      "uitleg": "Beide kanten weten wat er komt. Zo vergeet je minder.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "AHRQ TeamSTEPPS: SBAR (Engels)",
+        "url": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html"
+      }
+    },
+    {
+      "id": "klinisch-redeneren-15",
+      "les": "klinisch-redeneren-sbar",
+      "vraag": "Waar staat de A van ABCDE voor?",
+      "goed": "Airway: de luchtweg",
+      "fout": [
+        {
+          "tekst": "Arm: de bloeddruk meten",
+          "waarom": "De bloeddruk hoort bij de circulatie."
+        },
+        {
+          "tekst": "Anamnese: het hele verhaal vragen",
+          "waarom": "Dat kan later, als er geen direct gevaar is."
+        },
+        {
+          "tekst": "Alertheid: het bewustzijn",
+          "waarom": "Bewustzijn hoort bij de D."
+        }
+      ],
+      "uitleg": "Je begint bij de luchtweg. Zonder open luchtweg kan iemand niet ademen.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Resuscitation Council UK: ABCDE approach (Engels)",
+        "url": "https://resus.org.uk/node/123"
+      }
+    },
+    {
+      "id": "klinisch-redeneren-16",
+      "les": "klinisch-redeneren-sbar",
+      "vraag": "Welke volgorde klopt bij ABCDE?",
+      "goed": "Luchtweg, ademhaling, circulatie, bewustzijn, hele lichaam",
+      "fout": [
+        {
+          "tekst": "Ademhaling, luchtweg, bewustzijn, circulatie, hele lichaam",
+          "waarom": "De luchtweg komt voor de ademhaling."
+        },
+        {
+          "tekst": "Circulatie, luchtweg, ademhaling, hele lichaam, bewustzijn",
+          "waarom": "Circulatie komt pas na luchtweg en ademhaling."
+        },
+        {
+          "tekst": "Bewustzijn, circulatie, ademhaling, luchtweg, hele lichaam",
+          "waarom": "Dit is bijna omgekeerd."
+        }
+      ],
+      "uitleg": "De letters staan voor Airway, Breathing, Circulation, Disability en Exposure. Volg in de praktijk het protocol.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Resuscitation Council UK: ABCDE approach (Engels)",
+        "url": "https://resus.org.uk/node/123"
+      }
+    },
+    {
+      "id": "klinisch-redeneren-17",
+      "les": "klinisch-redeneren-sbar",
+      "vraag": "Bij welke letter van ABCDE kijk je naar de ademhaling?",
+      "goed": "B",
+      "fout": [
+        {
+          "tekst": "A",
+          "waarom": "Dat is de luchtweg: is die vrij?"
+        },
+        {
+          "tekst": "C",
+          "waarom": "Dat is de circulatie, zoals pols en bloeddruk."
+        },
+        {
+          "tekst": "E",
+          "waarom": "Dan bekijk je de rest van het lichaam."
+        }
+      ],
+      "uitleg": "B staat voor Breathing. Je kijkt hoe snel en hoe moeilijk iemand ademt.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Resuscitation Council UK: ABCDE approach (Engels)",
+        "url": "https://resus.org.uk/node/123"
+      }
+    },
+    {
+      "id": "klinisch-redeneren-18",
+      "les": "klinisch-redeneren-signalen",
+      "vraag": "Een vrouw met een blaasontsteking wordt suf, ademt snel en heeft koorts. Waar denk je aan?",
+      "goed": "Sepsis",
+      "fout": [
+        {
+          "tekst": "Een gewone blaasontsteking die vanzelf overgaat",
+          "waarom": "Suf zijn en snel ademen horen daar niet bij."
+        },
+        {
+          "tekst": "Een hypo door te veel zout",
+          "waarom": "Zout geeft geen hypo."
+        },
+        {
+          "tekst": "Smetplekken",
+          "waarom": "Die geven klachten van de huid."
+        }
+      ],
+      "uitleg": "Een infectie met sufheid en een snelle ademhaling heeft haast. Meld het direct.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb een sepsis",
+        "url": "https://www.thuisarts.nl/sepsis/ik-heb-sepsis"
+      }
+    },
+    {
+      "id": "klinisch-redeneren-19",
+      "les": "klinisch-redeneren-signalen",
+      "vraag": "Een kind heeft hoge koorts en paarse vlekjes die niet wegdrukken. Hoeveel haast heeft dit?",
+      "goed": "Direct, dit is spoed",
+      "fout": [
+        {
+          "tekst": "Binnen een week laten kijken",
+          "waarom": "Elk uur telt hier."
+        },
+        {
+          "tekst": "Pas bij meer vlekjes",
+          "waarom": "Wachten is gevaarlijk."
+        },
+        {
+          "tekst": "Geen haast, het is luieruitslag",
+          "waarom": "Uitslag door luiers geeft geen vlekjes met hoge koorts."
+        }
+      ],
+      "uitleg": "Dit kan passen bij meningitis met sepsis. Bel direct.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Mijn kind heeft misschien hersenvlies-ontsteking",
+        "url": "https://www.thuisarts.nl/hersenvlies-ontsteking/mijn-kind-heeft-misschien-hersenvlies-ontsteking"
+      }
+    },
+    {
+      "id": "klinisch-redeneren-20",
+      "les": "klinisch-redeneren-signalen",
+      "vraag": "Rode vlekjes blijven zichtbaar als je erop drukt. Wat betekent dat?",
+      "goed": "Er zit bloed in de huid",
+      "fout": [
+        {
+          "tekst": "De huid is alleen warm",
+          "waarom": "Gewone roodheid trekt weg als je drukt."
+        },
+        {
+          "tekst": "De huid is te droog",
+          "waarom": "Droge huid schilfert, maar geeft geen vlekjes die blijven."
+        },
+        {
+          "tekst": "Het is altijd een allergie voor eten",
+          "waarom": "Er zijn veel oorzaken, en sommige zijn ernstig."
+        }
+      ],
+      "uitleg": "Kleine bloedinkjes heten petechiën. Laat er altijd snel naar kijken.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Bleeding into the skin",
+        "url": "https://medlineplus.gov/ency/article/003235.htm"
+      }
+    },
+    {
+      "id": "klinisch-redeneren-21",
+      "les": "klinisch-redeneren-signalen",
+      "vraag": "Een tekort aan welke bloedcellen kan kleine huidbloedinkjes geven?",
+      "goed": "Bloedplaatjes",
+      "fout": [
+        {
+          "tekst": "Rode bloedcellen",
+          "waarom": "Een tekort geeft bloedarmoede."
+        },
+        {
+          "tekst": "Zenuwcellen",
+          "waarom": "Dat zijn geen bloedcellen."
+        },
+        {
+          "tekst": "Huidcellen",
+          "waarom": "Dat zijn geen bloedcellen."
+        }
+      ],
+      "uitleg": "Bloedplaatjes dichten kleine lekjes. Zijn er te weinig, dan bloedt iemand sneller.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Platelet Tests",
+        "url": "https://medlineplus.gov/lab-tests/platelet-tests/"
+      }
+    },
+    {
+      "id": "klinisch-redeneren-22",
+      "les": "klinisch-redeneren-signalen",
+      "vraag": "Iemand ligt al dagen in bed en wordt plots benauwd, met pijn bij het ademen. Waar denk je aan?",
+      "goed": "Een longembolie",
+      "fout": [
+        {
+          "tekst": "Een blaasontsteking",
+          "waarom": "Die geeft klachten bij het plassen."
+        },
+        {
+          "tekst": "Een delier",
+          "waarom": "Dan staat verwardheid voorop."
+        },
+        {
+          "tekst": "Een drukplek",
+          "waarom": "Die geeft pijn op de huid, niet plots benauwdheid."
+        }
+      ],
+      "uitleg": "Door stilliggen kan een bloedprop ontstaan, die naar de long schiet. Dit is spoed.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Heb ik een longembolie?",
+        "url": "https://www.thuisarts.nl/longembolie/heb-ik-longembolie"
+      }
+    },
+    {
+      "id": "klinisch-redeneren-23",
+      "les": "klinisch-redeneren-signalen",
+      "vraag": "Een man met insuline is trillerig, zweet en is verward. Wat wil je snel weten?",
+      "goed": "Zijn bloedsuiker",
+      "fout": [
+        {
+          "tekst": "Zijn schoenmaat",
+          "waarom": "Dat helpt nu niet."
+        },
+        {
+          "tekst": "Zijn gewicht van vorig jaar",
+          "waarom": "Dat is nu niet nodig."
+        },
+        {
+          "tekst": "Wanneer hij naar de kapper ging",
+          "waarom": "Dat zegt niets over deze klachten."
+        }
+      ],
+      "uitleg": "Dit past bij een hypo. Meten en volgens protocol handelen heeft haast.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb diabetes type 2 en mijn bloedsuiker is te laag",
+        "url": "https://www.thuisarts.nl/diabetes-type-2/ik-heb-diabetes-type-2-en-mijn-bloedsuiker-is-te-laag"
+      }
+    },
+    {
+      "id": "klinisch-redeneren-24",
+      "les": "klinisch-redeneren-signalen",
+      "vraag": "Een oudere vrouw is misselijk, zweet en is extreem moe. Ze heeft geen pijn op de borst. Kan dit een hartinfarct zijn?",
+      "goed": "Ja, ouderen hebben vaker geen pijn op de borst",
+      "fout": [
+        {
+          "tekst": "Nee, zonder pijn op de borst is het nooit het hart",
+          "waarom": "Een kwart van de mensen heeft die pijn niet."
+        },
+        {
+          "tekst": "Nee, vrouwen krijgen geen infarct",
+          "waarom": "Vrouwen krijgen dat ook."
+        },
+        {
+          "tekst": "Alleen als ze ook koorts heeft",
+          "waarom": "Koorts is geen voorwaarde."
+        }
+      ],
+      "uitleg": "Meld dit direct. Juist bij ouderen zijn de klachten vaak anders.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Wat gebeurt er als ik een hartaanval heb?",
+        "url": "https://www.thuisarts.nl/hartaanval/wat-gebeurt-er-als-ik-hartaanval-heb"
+      }
+    },
+    {
+      "id": "klinisch-redeneren-25",
+      "les": "klinisch-redeneren-signalen",
+      "vraag": "Iemand met COPD hoest ineens veel meer en is veel benauwder dan normaal. Waar denk je aan?",
+      "goed": "Een longaanval",
+      "fout": [
+        {
+          "tekst": "Normale vooruitgang",
+          "waarom": "De klachten worden juist erger."
+        },
+        {
+          "tekst": "Een blaasontsteking",
+          "waarom": "Die geeft klachten bij het plassen."
+        },
+        {
+          "tekst": "MS",
+          "waarom": "Dat is een zenuwziekte."
+        }
+      ],
+      "uitleg": "Hoe eerder een longaanval behandeld wordt, hoe beter. Meld het meteen.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb net gehoord dat ik COPD heb",
+        "url": "https://www.thuisarts.nl/copd/ik-heb-net-gehoord-dat-ik-copd-heb"
+      }
+    },
+    {
+      "id": "klinisch-redeneren-26",
+      "les": "klinisch-redeneren-signalen",
+      "vraag": "Een meneer met hartfalen is in korte tijd zwaarder en benauwder. Welk extra gegeven helpt je het meest?",
+      "goed": "Of zijn enkels dikker zijn",
+      "fout": [
+        {
+          "tekst": "Of hij graag puzzelt",
+          "waarom": "Prettig om te weten, maar nu niet nodig."
+        },
+        {
+          "tekst": "Welke kleur ogen hij heeft",
+          "waarom": "Dat helpt niet."
+        },
+        {
+          "tekst": "Of hij gisteren geslapen heeft in pyjama",
+          "waarom": "Dat helpt niet."
+        }
+      ],
+      "uitleg": "Dikke enkels, meer gewicht en benauwdheid samen wijzen op vocht vasthouden.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb hartfalen",
+        "url": "https://www.thuisarts.nl/hartfalen/ik-heb-hartfalen"
+      }
+    },
+    {
+      "id": "klinisch-redeneren-27",
+      "les": "klinisch-redeneren-signalen",
+      "vraag": "Een kind heeft steeds ergere buikpijn, nu rechtsonder, met koorts. Wat doe je?",
+      "goed": "Dezelfde dag een arts laten kijken",
+      "fout": [
+        {
+          "tekst": "Drie dagen afwachten",
+          "waarom": "Een ontstoken blindedarm kan scheuren."
+        },
+        {
+          "tekst": "Laten springen om te kijken of het overgaat",
+          "waarom": "Bewegen doet juist meer pijn."
+        },
+        {
+          "tekst": "Alleen meer vezels geven",
+          "waarom": "Dit past niet bij gewone verstopping."
+        }
+      ],
+      "uitleg": "De verplaatsing naar rechtsonder en de koorts passen bij een blindedarmontsteking. Bij plotselinge, hevige pijn of sufheid bel je direct.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik denk dat mijn kind een blindedarm-ontsteking heeft",
+        "url": "https://www.thuisarts.nl/blindedarm-ontsteking/ik-denk-dat-mijn-kind-blindedarm-ontsteking-heeft"
+      }
+    },
+    {
+      "id": "klinisch-redeneren-28",
+      "les": "klinisch-redeneren-signalen",
+      "vraag": "Een baby is slap, drinkt niet en ziet grauw. Zijn temperatuur is te laag. Wat klopt?",
+      "goed": "Dit kan een ernstige infectie zijn, ook zonder koorts",
+      "fout": [
+        {
+          "tekst": "Zonder koorts is er geen infectie",
+          "waarom": "Bij baby's kan de temperatuur juist te laag zijn."
+        },
+        {
+          "tekst": "Dit is gewone vermoeidheid",
+          "waarom": "Een grauwe, slappe baby is een alarmsignaal."
+        },
+        {
+          "tekst": "Eerst een nacht goed laten slapen",
+          "waarom": "Wachten is gevaarlijk."
+        }
+      ],
+      "uitleg": "Bel direct. Bij baby's zijn gedrag, kleur en drinken heel belangrijk.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Mijn kind heeft misschien hersenvlies-ontsteking",
+        "url": "https://www.thuisarts.nl/hersenvlies-ontsteking/mijn-kind-heeft-misschien-hersenvlies-ontsteking"
+      }
+    },
+    {
+      "id": "klinisch-redeneren-29",
+      "les": "klinisch-redeneren-signalen",
+      "vraag": "Je hoort van een dochter dat haar vader sinds gisteren anders praat. Wat doe je met die informatie?",
+      "goed": "Serieus nemen en zelf gaan kijken",
+      "fout": [
+        {
+          "tekst": "Negeren, want zij is geen verpleegkundige",
+          "waarom": "Naasten merken verandering vaak als eerste."
+        },
+        {
+          "tekst": "Meteen een diagnose opschrijven",
+          "waarom": "Je hebt nog te weinig gegevens, en een diagnose stelt de arts."
+        },
+        {
+          "tekst": "Zeggen dat het bij ouder worden hoort",
+          "waarom": "Een plotselinge verandering hoort daar niet bij."
+        }
+      ],
+      "uitleg": "Een plotselinge verandering is een belangrijk gegeven. Noteer wie het zei, kijk zelf en meld het.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik wil een delier herkennen bij een oudere",
+        "url": "https://www.thuisarts.nl/delier/ik-wil-delier-herkennen-bij-oudere"
+      }
+    },
+    {
+      "id": "klinisch-redeneren-30",
+      "les": "klinisch-redeneren-signalen",
+      "vraag": "Iemand plast sinds vanochtend nauwelijks, is suf en heeft diarree. Welk verband leg je?",
+      "goed": "Dit past bij uitdroging",
+      "fout": [
+        {
+          "tekst": "Dit past bij te veel vocht",
+          "waarom": "Dan zou je eerder dikke enkels verwachten."
+        },
+        {
+          "tekst": "Dit past bij genoeg drinken",
+          "waarom": "Dan plast iemand juist gewoon."
+        },
+        {
+          "tekst": "Dit past bij een smetplek",
+          "waarom": "Dat is een huidprobleem."
+        }
+      ],
+      "uitleg": "Vochtverlies door diarree plus weinig plassen en sufheid wijst op uitdroging. Meld dit direct.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Hoe zorg ik dat ik niet uitdroog?",
+        "url": "https://www.thuisarts.nl/uitdrogen/hoe-zorg-ik-dat-ik-niet-uitdroog"
+      }
+    },
+    {
+      "id": "klinisch-redeneren-31",
+      "les": "klinisch-redeneren-signalen",
+      "vraag": "Iemand met diabetes is suf, heeft veel dorst en een droge tong. Waar denk je het eerst aan?",
+      "goed": "Een te hoge bloedsuiker",
+      "fout": [
+        {
+          "tekst": "Een te lage bloedsuiker",
+          "waarom": "Daar passen eerder zweten, trillen en honger bij."
+        },
+        {
+          "tekst": "Een drukplek",
+          "waarom": "Die geeft een plek op de huid."
+        },
+        {
+          "tekst": "Smetplekken",
+          "waarom": "Die geven jeuk en branderigheid in huidplooien."
+        }
+      ],
+      "uitleg": "Dit past bij een hyper. Meet de bloedsuiker en handel volgens protocol. Het kan gevaarlijk worden.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb diabetes type 1",
+        "url": "https://www.thuisarts.nl/diabetes-type-1/ik-heb-diabetes-type-1"
+      }
+    }
+  ]
+}

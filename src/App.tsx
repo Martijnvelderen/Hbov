@@ -11,6 +11,7 @@ import { Rekenen, RekenOnderdeel } from './schermen/Rekenen'
 import { Thema } from './schermen/Thema'
 import { Kaartenrace } from './spellen/Kaartenrace'
 import { StapVoorStap } from './spellen/StapVoorStap'
+import { WeetJeHet } from './spellen/WeetJeHet'
 import { Woordlab } from './spellen/Woordlab'
 import { Icoon, type IcoonNaam } from './ui/Icoon'
 import { Leeg } from './ui/ui'
@@ -23,10 +24,11 @@ function Scherm({ pad }: { pad: string[] }) {
     // De sleutel zorgt dat een ander spel altijd vers begint.
     if (b === 'woordlab') return <Woordlab key={c} keuze={c ?? 'alles'} />
     if (b === 'kaartenrace') return <Kaartenrace key={c} keuze={c ?? 'alles'} />
+    if (b === 'weet') return <WeetJeHet key={c} keuze={c ?? 'lichaam'} />
     if (b === 'stap') return <StapVoorStap key={c} keuze={c ?? 'basis'} />
   }
   if (a === 'home') return <Home />
-  if (a === 'leren') return c ? <Les id={c} /> : b ? <Thema id={b} /> : <Leren />
+  if (a === 'leren') return c ? <Les key={c} id={c} thema={b} /> : b ? <Thema id={b} /> : <Leren />
   if (a === 'rekenen') return b ? <RekenOnderdeel id={b} /> : <Rekenen />
   if (a === 'oefenen') return <Oefenen />
   if (a === 'profiel') return <Profiel />

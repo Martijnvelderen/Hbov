@@ -11,9 +11,9 @@ Status: **deels speelbaar** = er is al iets te spelen, maar het onderdeel is nog
 
 | Kernbegrip | Thema | Niveau | Spel | Fase | Status |
 |---|---|---|---|---|---|
-| Zorg uitvoeren | basiszorg, vaardigheden | 1-3 | Handeling op Volgorde, Bacteriejacht, De Dienst | 3-5 | Komt later |
+| Zorg uitvoeren | basiszorg, vaardigheden | 1-3 | Handeling op Volgorde, Bacteriejacht, De Dienst | 3-5 | Deels speelbaar |
 | Visie op verplegen | ethiek-recht, klinisch-redeneren | 1-2 | Dilemma, De Dienst | 3-5 | Komt later |
-| Klinisch redeneren | klinisch-redeneren | 1-4 | Wat valt je op?, Wie eerst?, Code Rood | 3-6 | Komt later |
+| Klinisch redeneren | klinisch-redeneren | 1-4 | Wat valt je op?, Wie eerst?, Code Rood | 3-6 | Deels speelbaar |
 | Verpleegkundig proces | klinisch-redeneren | 1-3 | De Dienst, Overdracht | 3-5 | Komt later |
 | Regie op zorg | samenwerken | 2-4 | Afdeling in Balans, Wie eerst? | 4-6 | Komt later |
 
@@ -37,7 +37,7 @@ Status: **deels speelbaar** = er is al iets te spelen, maar het onderdeel is nog
 |---|---|---|---|---|---|
 | Gezamenlijke besluitvorming | communicatie | 1-3 | Goed Gesprek | 3-5 | Komt later |
 | Professionele zorgrelatie | communicatie, doelgroepen | 1-3 | Goed Gesprek, De Dienst | 3-5 | Komt later |
-| Intraprofessioneel samenwerken | samenwerken | 1-4 | Overdracht, Afdeling in Balans | 3-6 | Komt later |
+| Intraprofessioneel samenwerken | samenwerken | 1-4 | Overdracht, Afdeling in Balans | 3-6 | Deels speelbaar |
 | Interprofessioneel samenwerken | samenwerken | 2-4 | Overdracht, Afdeling in Balans | 4-6 | Komt later |
 
 ## Rol 4: Reflectieve EBP-professional
@@ -59,10 +59,10 @@ Status: **deels speelbaar** = er is al iets te spelen, maar het onderdeel is nog
 
 | Kernbegrip | Thema | Niveau | Spel | Fase | Status |
 |---|---|---|---|---|---|
-| Gezond gedrag bevorderen | preventie | 1-3 | Goed Gesprek, De Dienst | 3-5 | Komt later |
+| Gezond gedrag bevorderen | preventie | 1-3 | Goed Gesprek, De Dienst | 3-5 | Deels speelbaar |
 | Gedragsanalyse | preventie | 1-2 | Goed Gesprek | 3-4 | Komt later |
-| Risicoanalyse | preventie, basiszorg | 1-3 | Wat valt je op?, Bacteriejacht | 3-5 | Komt later |
-| Omgevingsanalyse | preventie, doelgroepen | 1-3 | Wat valt je op? | 3-5 | Komt later |
+| Risicoanalyse | preventie, basiszorg | 1-3 | Wat valt je op?, Bacteriejacht | 3-5 | Deels speelbaar |
+| Omgevingsanalyse | preventie, doelgroepen | 1-3 | Wat valt je op? | 3-5 | Deels speelbaar |
 
 ## Rol 6: Leider
 
@@ -92,20 +92,20 @@ Status: **deels speelbaar** = er is al iets te spelen, maar het onderdeel is nog
 
 | Thema | Bestandsnaam (id) | Geplande niveaus | Speelbaar |
 |---|---|---|---|
-| Het menselijk lichaam | lichaam | 0, 1 | Nog niets |
+| Het menselijk lichaam | lichaam | 0, 1 | Niveau 1: 35 vragen, 4 lessen |
 | Medische taal | medische-taal | 0, 1, 2 | Niveau 0: 40 termen, 5 lessen |
 | Observeren en vitale functies | vitale-functies | 0, 1, 2 | Nog niets |
-| Klinisch redeneren | klinisch-redeneren | 1, 2, 3, 4 | Nog niets |
-| Basiszorg en veiligheid | basiszorg | 0, 1 | Nog niets |
+| Klinisch redeneren | klinisch-redeneren | 1, 2, 3, 4 | Niveau 1: 31 vragen, 3 lessen |
+| Basiszorg en veiligheid | basiszorg | 0, 1 | Niveau 1: 31 vragen, 3 lessen |
 | Verpleegtechnische vaardigheden | vaardigheden | 1, 2 | Nog niets |
-| Ziektebeelden en pathologie | ziektebeelden | 1, 2, 3 | Nog niets |
+| Ziektebeelden en pathologie | ziektebeelden | 1, 2, 3 | Niveau 1: 33 vragen, 3 lessen |
 | Geneesmiddelen | geneesmiddelen | 1, 2, 3 | Nog niets |
 | Acute en complexe zorg | acute-zorg | 1, 2, 3, 4 | Nog niets |
 | Geestelijke gezondheidszorg | ggz | 2, 3 | Nog niets |
-| Doelgroepen en settings | doelgroepen | 1, 2, 3 | Nog niets |
+| Doelgroepen en settings | doelgroepen | 1, 2, 3 | Niveau 1: 31 vragen, 3 lessen |
 | Communicatie | communicatie | 0, 1, 2, 3 | Nog niets |
 | Samenwerken en organiseren | samenwerken | 1, 2, 3, 4 | Nog niets |
-| Preventie en leefstijl | preventie | 1, 2, 3 | Nog niets |
+| Preventie en leefstijl | preventie | 1, 2, 3 | Niveau 1: 31 vragen, 3 lessen |
 | Onderzoek en evidence-based practice | onderzoek | 1, 2, 3, 4 | Nog niets |
 | Kwaliteit, leiderschap en innovatie | kwaliteit | 2, 3, 4 | Nog niets |
 | Beroep, ethiek en recht | ethiek-recht | 1, 2, 3, 4 | Nog niets |
@@ -131,5 +131,5 @@ Status: **deels speelbaar** = er is al iets te spelen, maar het onderdeel is nog
 
 ## Wat ontbreekt
 
-- 25 van de 27 kernbegrippen hebben nog niets speelbaars. De twee andere zijn maar voor een klein deel gedekt.
+- 19 van de 27 kernbegrippen hebben nog niets speelbaars. De andere acht zijn maar voor een deel gedekt, met kennisvragen op niveau 0 of 1.
 - Verpleegkundig Engels (richting B2) en stagevoorbereiding staan in de route, maar hebben nog geen inhoud.

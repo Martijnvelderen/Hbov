@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { deel, term, termen } from '../inhoud'
+import { deel, term, termen, vraag } from '../inhoud'
 import { foutenVan, isSom } from '../opslag/model'
 import { useWinkel } from '../opslag/winkel'
 import { somVanId } from '../rekenen/sommen'
@@ -8,10 +8,11 @@ import { Bron, Later, Leermiddel, Segment } from '../ui/ui'
 
 const kaal = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
 function Fouten() {
-  const f = foutenVan(useWinkel().antwoorden), w = f.filter(x => !isSom(x) && term(x.item)), s = f.filter(x => isSom(x) && somVanId(x.item))
+  const f = foutenVan(useWinkel().antwoorden), w = f.filter(x => !isSom(x) && term(x.item)), s = f.filter(x => isSom(x) && somVanId(x.item)), v = f.filter(x => vraag(x.item))
   return <>
-    {!w.length && !s.length ? <section className="kaart"><h2>Je foutenlijst is leeg</h2><p>Gaat er iets fout in een spel, dan komt het hier te staan. Heb je het daarna goed, dan verdwijnt het weer.</p><button className="knop" onClick={() => ga('leren')}>Kies een spel</button></section> : <>
+    {!w.length && !s.length && !v.length ? <section className="kaart"><h2>Je foutenlijst is leeg</h2><p>Gaat er iets fout in een spel, dan komt het hier te staan. Heb je het daarna goed, dan verdwijnt het weer.</p><button className="knop" onClick={() => ga('leren')}>Kies een spel</button></section> : <>
       {w.length > 0 && <section className="kaart"><h2>Woorden ({w.length})</h2><ul className="woorden">{w.slice(0, 20).map(x => <li key={x.item}><b>{term(x.item)!.term}</b><span>{term(x.item)!.betekenis}</span></li>)}</ul><button className="knop groot" onClick={() => ga('spel/woordlab/fouten')}>Oefen deze woorden</button></section>}
+      {v.length > 0 && <section className="kaart"><h2>Vragen ({v.length})</h2><ul className="woorden">{v.slice(0, 10).map(x => <li key={x.item}><span>{vraag(x.item)!.vraag}</span></li>)}</ul><button className="knop groot" onClick={() => ga('spel/weet/fouten')}>Oefen deze vragen</button></section>}
       {s.length > 0 && <section className="kaart"><h2>Sommen ({s.length})</h2><ul className="woorden">{s.slice(0, 10).map(x => <li key={x.item}><span>{somVanId(x.item)!.vraag}</span></li>)}</ul><button className="knop groot" onClick={() => ga('spel/stap/fouten')}>Maak deze sommen opnieuw</button></section>}</>}
     <section className="kaart"><h2>Slim herhalen <Later /></h2><p className="zacht">Dan komt moeilijke stof vanzelf vaker terug en bekende stof steeds later.</p></section>
   </>

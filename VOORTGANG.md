@@ -19,6 +19,15 @@ In Chromium op 375 pixels en 1280 pixels: alle drie de spellen uitgespeeld, fout
 - Online op https://martijnvelderen.github.io/Hbov/. Elke wijziging op `main` wordt vanzelf gepubliceerd.
 - Niveaus vrijspelen en de instaptoets komen zodra er een thema met twee niveaus is. De 80%-teller werkt al.
 
+## Tussendoor: studiebundel verwerkt (30 december 2026)
+Op verzoek is een studiebundel van een oud-student als onderwerpenlijst gebruikt. De bundel zelf staat niet in deze map.
+- [x] Nieuw spel "Weet je het?": meerkeuze, 8 vragen per potje, met uitleg waarom de andere antwoorden niet kloppen
+- [x] 192 vragen en 19 lessen op niveau 1: lichaam 35, ziektebeelden 33, basiszorg 31, doelgroepen 31, klinisch redeneren 31, preventie 31
+- [x] Foutenlijst, dagmissie, XP en badges werken ook met deze vragen
+- [x] Fout hersteld: van de ene les direct naar de andere sloeg de uitleg over
+- Dit is een voorschot op fase 3. De andere spellen, casussen en het slim herhalen uit fase 3 zijn nog niet gemaakt.
+- Weggelaten: toetsformulieren, casussen met namen, medicatieschema's en alles wat niet te controleren was. Zie `TE-CONTROLEREN.md`.
+
 ## Fase 2 tot en met 7
 Nog niet begonnen. Fase 2 is: rekenen compleet (14 onderdelen, 6 spelvormen).
 

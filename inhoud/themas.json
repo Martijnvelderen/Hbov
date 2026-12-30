@@ -11,7 +11,7 @@
         },
         {
           "niveau": 1,
-          "status": "komt-later"
+          "status": "speelbaar"
         }
       ]
     },
@@ -60,7 +60,7 @@
       "niveaus": [
         {
           "niveau": 1,
-          "status": "komt-later"
+          "status": "speelbaar"
         },
         {
           "niveau": 2,
@@ -87,7 +87,7 @@
         },
         {
           "niveau": 1,
-          "status": "komt-later"
+          "status": "speelbaar"
         }
       ]
     },
@@ -113,7 +113,7 @@
       "niveaus": [
         {
           "niveau": 1,
-          "status": "komt-later"
+          "status": "speelbaar"
         },
         {
           "niveau": 2,
@@ -189,7 +189,7 @@
       "niveaus": [
         {
           "niveau": 1,
-          "status": "komt-later"
+          "status": "speelbaar"
         },
         {
           "niveau": 2,
@@ -254,7 +254,7 @@
       "niveaus": [
         {
           "niveau": 1,
-          "status": "komt-later"
+          "status": "speelbaar"
         },
         {
           "niveau": 2,

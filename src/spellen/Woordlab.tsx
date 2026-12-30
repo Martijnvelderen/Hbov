@@ -12,7 +12,7 @@ export function kiesVoor(keuze: string, n: number) {
   const ids = keuze === 'fouten' ? foutenVan(a).filter(x => !isSom(x) && term(x.item)).map(x => x.item) : termen.filter(t => keuze === 'alles' || t.les === keuze).map(t => t.id)
   return kiesTermen(ids, a, n).map(id => term(id)!)
 }
-export const terugVan = (keuze: string) => keuze === 'fouten' ? 'oefenen' : lessen.some(l => l.id === keuze) ? `leren/medische-taal/${keuze}` : 'leren/medische-taal'
+export const terugVan = (keuze: string) => keuze === 'fouten' ? 'oefenen' : lessen.some(l => l.id === keuze && l.thema === 'medische-taal') ? `leren/medische-taal/${keuze}` : 'leren/medische-taal'
 export const onthoudSpel = (pad: string) => { if (!pad.endsWith('/fouten')) wijzigProfiel(p => ({ ...p, laatsteSpel: pad })) }
 
 type Vraag = { t: TermT; soort: 'bouw'; blokjes: string[] } | { t: TermT; soort: 'betekenis'; opties: TermT[] }

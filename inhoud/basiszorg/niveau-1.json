@@ -1,0 +1,896 @@
+{
+  "thema": "basiszorg",
+  "niveau": 1,
+  "lessen": [
+    {
+      "id": "basiszorg-huid",
+      "titel": "Huid en wonden",
+      "niveau": 1,
+      "uitleg": [
+        "De huid beschermt het lichaam. Bij de dagelijkse zorg zie jij die huid als eerste. Kijk dus goed.",
+        "Een drukplek (decubitus) ontstaat door te lang zitten of liggen. Smetplekken ontstaan waar huid op huid ligt en het vochtig en warm is.",
+        "Bij een wond let je op tekenen van infectie: meer pijn, warm, dik, rood of donkerder, en pus."
+      ],
+      "onthoud": "Drukplek: te lang op één plek. Smetplek: huid op huid, warm en vochtig.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik zorg voor iemand met een drukplek",
+        "url": "https://www.thuisarts.nl/drukplek/ik-zorg-voor-iemand-met-drukplek"
+      }
+    },
+    {
+      "id": "basiszorg-plassen",
+      "titel": "Plassen en incontinentie",
+      "niveau": 1,
+      "uitleg": [
+        "De blaas vult zich en rekt uit. Je bekkenbodemspieren houden de plas tegen tot jij het wilt.",
+        "Bij aandrangsincontinentie trekt de blaas plots samen en ben je te laat. Bij inspanningsincontinentie verlies je plas bij hoesten, lachen, tillen of springen.",
+        "Let bij plas op hoeveelheid, kleur en hoe vaak iemand gaat. Weinig en donkere plas kan een teken van te weinig vocht zijn."
+      ],
+      "onthoud": "Plots nodig is aandrang. Plasverlies bij druk is inspanning.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik moet soms ineens heel erg plassen en ben dan niet op tijd bij de wc (vrouw)",
+        "url": "https://www.thuisarts.nl/urineverlies-bij-vrouwen-incontinentie/ik-moet-soms-ineens-heel-erg-plassen-en-ben-dan-niet-op-tijd"
+      }
+    },
+    {
+      "id": "basiszorg-vocht",
+      "titel": "Vocht, voeding en koorts",
+      "niveau": 1,
+      "uitleg": [
+        "Uitdrogen kan door te weinig drinken of door veel vocht verliezen, zoals bij koorts, braken en diarree. Jonge kinderen en ouderen lopen meer risico.",
+        "Ouderen voelen minder goed dat ze dorst hebben. Bied dus zelf vaak iets aan.",
+        "Bij koorts is de lichaamstemperatuur 38 graden of hoger. Dat geldt voor kinderen en volwassenen. Protocollen kunnen verschillen."
+      ],
+      "onthoud": "Dorst is een laat en onzeker signaal, zeker bij ouderen.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Hoe zorg ik dat ik niet uitdroog?",
+        "url": "https://www.thuisarts.nl/uitdrogen/hoe-zorg-ik-dat-ik-niet-uitdroog"
+      }
+    }
+  ],
+  "vragen": [
+    {
+      "id": "basiszorg-01",
+      "les": "basiszorg-huid",
+      "vraag": "Hoe ontstaat een drukplek?",
+      "goed": "Door te lang zitten of liggen op dezelfde plek",
+      "fout": [
+        {
+          "tekst": "Door te vaak van houding wisselen",
+          "waarom": "Wisselen van houding helpt juist voorkomen."
+        },
+        {
+          "tekst": "Door een schimmel in de huidplooi",
+          "waarom": "Dat past bij smetplekken."
+        },
+        {
+          "tekst": "Door te veel water drinken",
+          "waarom": "Dat veroorzaakt geen drukplek."
+        }
+      ],
+      "uitleg": "De druk op de huid duurt te lang. Daardoor gaat de huid kapot.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik zorg voor iemand met een drukplek",
+        "url": "https://www.thuisarts.nl/drukplek/ik-zorg-voor-iemand-met-drukplek"
+      }
+    },
+    {
+      "id": "basiszorg-02",
+      "les": "basiszorg-huid",
+      "vraag": "Je drukt op een rode plek op de hiel. De roodheid blijft. Wat past hierbij?",
+      "goed": "Het kan een drukplek zijn",
+      "fout": [
+        {
+          "tekst": "De huid is gezond",
+          "waarom": "Bij gezonde huid trekt gewone roodheid weg als je drukt."
+        },
+        {
+          "tekst": "Het is altijd een schimmel",
+          "waarom": "Schimmel zit vaker in huidplooien, en 'altijd' klopt niet."
+        },
+        {
+          "tekst": "Het is een teken van te veel drinken",
+          "waarom": "Dat heeft er niets mee te maken."
+        }
+      ],
+      "uitleg": "Let op: bij een getinte huid zie je dit niet altijd goed. Voel dan of de plek warm, hard of pijnlijk is.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik zorg voor iemand met een drukplek",
+        "url": "https://www.thuisarts.nl/drukplek/ik-zorg-voor-iemand-met-drukplek"
+      }
+    },
+    {
+      "id": "basiszorg-03",
+      "les": "basiszorg-huid",
+      "vraag": "Wat is een goede manier om drukplekken te voorkomen?",
+      "goed": "Regelmatig een andere houding",
+      "fout": [
+        {
+          "tekst": "De dekens strak instoppen",
+          "waarom": "Dat geeft juist meer druk op de voeten."
+        },
+        {
+          "tekst": "Het hoofdeinde zo hoog mogelijk",
+          "waarom": "Dan glijdt iemand naar beneden."
+        },
+        {
+          "tekst": "De hele dag op dezelfde zij",
+          "waarom": "Dan blijft de druk op één plek."
+        }
+      ],
+      "uitleg": "Wissel zittend minstens elke 2 uur van houding, en kijk elke dag naar de huid. Volg altijd het protocol van je afdeling.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik zorg voor iemand met een drukplek",
+        "url": "https://www.thuisarts.nl/drukplek/ik-zorg-voor-iemand-met-drukplek"
+      }
+    },
+    {
+      "id": "basiszorg-04",
+      "les": "basiszorg-huid",
+      "vraag": "Waarom leg je bij iemand op de rug een kussen onder de onderbenen?",
+      "goed": "Dan drukken de hielen niet op het matras",
+      "fout": [
+        {
+          "tekst": "Dan stijgt de bloedsuiker",
+          "waarom": "Daar heeft een kussen geen invloed op."
+        },
+        {
+          "tekst": "Dan hoef je de huid niet meer te bekijken",
+          "waarom": "Je blijft de huid elke dag controleren."
+        },
+        {
+          "tekst": "Dan slaapt iemand niet meer",
+          "waarom": "Dat is niet het doel."
+        }
+      ],
+      "uitleg": "De hiel is een plek met weinig vet en veel druk. Daar ontstaat snel een drukplek.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik zorg voor iemand met een drukplek",
+        "url": "https://www.thuisarts.nl/drukplek/ik-zorg-voor-iemand-met-drukplek"
+      }
+    },
+    {
+      "id": "basiszorg-05",
+      "les": "basiszorg-huid",
+      "vraag": "Waar zitten smetplekken het vaakst?",
+      "goed": "In huidplooien",
+      "fout": [
+        {
+          "tekst": "Op de vingertoppen",
+          "waarom": "Daar ligt geen huid op huid."
+        },
+        {
+          "tekst": "Op de neus",
+          "waarom": "Daar ligt geen huid op huid."
+        },
+        {
+          "tekst": "Op de knieschijf",
+          "waarom": "Daar schuurt eerder kleding."
+        }
+      ],
+      "uitleg": "Denk aan de liezen, onder de borsten en onder een buikplooi. Daar is het warm en vochtig.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb smetplekken",
+        "url": "https://www.thuisarts.nl/smetplekken/ik-heb-smetplekken"
+      }
+    },
+    {
+      "id": "basiszorg-06",
+      "les": "basiszorg-huid",
+      "vraag": "Wat hoort bij goede verzorging van een smetplek?",
+      "goed": "De huid zonder zeep wassen en goed drogen",
+      "fout": [
+        {
+          "tekst": "De plek vochtig houden met een nat gaas",
+          "waarom": "Vocht maakt smetplekken juist erger."
+        },
+        {
+          "tekst": "Strakke kleding dragen",
+          "waarom": "Kleding moet ruim zitten, zodat er lucht bij kan."
+        },
+        {
+          "tekst": "Veel zeep gebruiken en niet afspoelen",
+          "waarom": "Zeep haalt het beschermende vetlaagje weg."
+        }
+      ],
+      "uitleg": "Pak voor de smetplek elke keer een schone, aparte handdoek.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb smetplekken",
+        "url": "https://www.thuisarts.nl/smetplekken/ik-heb-smetplekken"
+      }
+    },
+    {
+      "id": "basiszorg-07",
+      "les": "basiszorg-huid",
+      "vraag": "Wat doe je als eerste met een kleine, vieze snijwond?",
+      "goed": "Spoelen met lauw kraanwater",
+      "fout": [
+        {
+          "tekst": "Alcohol in de wond gieten",
+          "waarom": "Gebruik alleen water om de wond schoon te maken."
+        },
+        {
+          "tekst": "Meteen een pleister over het vuil plakken",
+          "waarom": "Eerst moet het vuil eruit."
+        },
+        {
+          "tekst": "De wond open laten bloeden tot het stopt",
+          "waarom": "Je spoelt en drukt de wond dan dicht."
+        }
+      ],
+      "uitleg": "Eén tot twee minuten spoelen is genoeg. Druk de wond daarna dicht tot het bloeden stopt.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb een wond",
+        "url": "https://www.thuisarts.nl/wonden/ik-heb-wond"
+      }
+    },
+    {
+      "id": "basiszorg-08",
+      "les": "basiszorg-huid",
+      "vraag": "Welk teken past bij een ontstoken wond?",
+      "goed": "Er komt pus uit",
+      "fout": [
+        {
+          "tekst": "De wond is droog en gesloten",
+          "waarom": "Dat is juist een goed teken."
+        },
+        {
+          "tekst": "De pijn wordt elke dag minder",
+          "waarom": "Bij een ontsteking wordt de pijn vaak erger."
+        },
+        {
+          "tekst": "Er vormt zich een litteken",
+          "waarom": "Dat hoort bij genezing."
+        }
+      ],
+      "uitleg": "Andere tekenen zijn meer pijn, warmte, zwelling, roodheid of een donkere kleur, en koorts.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Mijn wond is gehecht",
+        "url": "https://www.thuisarts.nl/wonden/mijn-wond-is-gehecht"
+      }
+    },
+    {
+      "id": "basiszorg-09",
+      "les": "basiszorg-huid",
+      "vraag": "Iemand heeft een gehechte wond. Wat is een goed advies voor de eerste 24 uur?",
+      "goed": "Houd de wond droog",
+      "fout": [
+        {
+          "tekst": "Ga lekker lang in bad",
+          "waarom": "Baden mag pas als de hechtingen eruit zijn."
+        },
+        {
+          "tekst": "Ga zwemmen, dat spoelt schoon",
+          "waarom": "Ook zwemmen mag nog niet."
+        },
+        {
+          "tekst": "Haal de hechtingen er zelf uit",
+          "waarom": "De arts bepaalt wanneer ze eruit mogen."
+        }
+      ],
+      "uitleg": "Daarna mag kort douchen, hoogstens 10 minuten. Dep de wond voorzichtig droog.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Mijn wond is gehecht",
+        "url": "https://www.thuisarts.nl/wonden/mijn-wond-is-gehecht"
+      }
+    },
+    {
+      "id": "basiszorg-10",
+      "les": "basiszorg-plassen",
+      "vraag": "Iemand verliest plas bij hoesten en lachen. Welke vorm past hierbij?",
+      "goed": "Inspanningsincontinentie",
+      "fout": [
+        {
+          "tekst": "Aandrangsincontinentie",
+          "waarom": "Dan voel je plots hevige aandrang en ben je te laat."
+        },
+        {
+          "tekst": "Nycturie",
+          "waarom": "Dat is 's nachts wakker worden om te plassen."
+        },
+        {
+          "tekst": "Anurie",
+          "waarom": "Dan komt er (bijna) geen plas."
+        }
+      ],
+      "uitleg": "Door druk in de buik houdt een verzwakte sluitspier de plas niet tegen.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik kan mijn plas niet goed ophouden bij bijvoorbeeld hoesten, lachen of sporten (vrouw)",
+        "url": "https://www.thuisarts.nl/urineverlies-bij-vrouwen-incontinentie/ik-kan-mijn-plas-niet-goed-ophouden-bij-bijvoorbeeld-hoesten"
+      }
+    },
+    {
+      "id": "basiszorg-11",
+      "les": "basiszorg-plassen",
+      "vraag": "Iemand voelt ineens hevige aandrang en haalt het toilet niet. Wat gebeurt er?",
+      "goed": "De blaasspier trekt plots samen",
+      "fout": [
+        {
+          "tekst": "De nieren stoppen met werken",
+          "waarom": "Dan zou er juist weinig plas zijn."
+        },
+        {
+          "tekst": "De bekkenbodem is te sterk",
+          "waarom": "Dat verklaart het verlies niet."
+        },
+        {
+          "tekst": "De blaas is altijd leeg",
+          "waarom": "Er zit juist plas in die eruit geperst wordt."
+        }
+      ],
+      "uitleg": "De blaas is te actief. Dit heet urineverlies bij aandrang.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik moet soms ineens heel erg plassen en ben dan niet op tijd bij de wc (vrouw)",
+        "url": "https://www.thuisarts.nl/urineverlies-bij-vrouwen-incontinentie/ik-moet-soms-ineens-heel-erg-plassen-en-ben-dan-niet-op-tijd"
+      }
+    },
+    {
+      "id": "basiszorg-12",
+      "les": "basiszorg-plassen",
+      "vraag": "Welke spieren kun je zelf aanspannen om je plas op te houden?",
+      "goed": "De bekkenbodemspieren",
+      "fout": [
+        {
+          "tekst": "De spieren van de blaaswand",
+          "waarom": "Die werken vanzelf, zonder dat je erbij nadenkt."
+        },
+        {
+          "tekst": "Het middenrif",
+          "waarom": "Dat is een ademspier."
+        },
+        {
+          "tekst": "De spieren van de urineleider",
+          "waarom": "Ook die werken vanzelf."
+        }
+      ],
+      "uitleg": "De bekkenbodem sluit de plasbuis af en steunt blaas en darm. Oefenen kan helpen.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik kan mijn plas niet goed ophouden bij bijvoorbeeld hoesten, lachen of sporten (vrouw)",
+        "url": "https://www.thuisarts.nl/urineverlies-bij-vrouwen-incontinentie/ik-kan-mijn-plas-niet-goed-ophouden-bij-bijvoorbeeld-hoesten"
+      }
+    },
+    {
+      "id": "basiszorg-13",
+      "les": "basiszorg-plassen",
+      "vraag": "Iemand met urineverlies wil minder gaan drinken. Wat is een goed antwoord?",
+      "goed": "Blijf genoeg drinken, minder helpt niet",
+      "fout": [
+        {
+          "tekst": "Goed idee, drink zo min mogelijk",
+          "waarom": "Dat lost het verlies niet op en geeft kans op uitdroging."
+        },
+        {
+          "tekst": "Drink vooral veel koffie",
+          "waarom": "Cafeïne kan de aandrang erger maken."
+        },
+        {
+          "tekst": "Drink alleen nog 's avonds",
+          "waarom": "Dan moet iemand juist 's nachts plassen."
+        }
+      ],
+      "uitleg": "Minder drinken zorgt niet dat je je plas beter ophoudt. Bij sommige ziektes geldt een eigen drinkadvies. Vraag dat na.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik kan mijn plas niet goed ophouden bij bijvoorbeeld hoesten, lachen of sporten (vrouw)",
+        "url": "https://www.thuisarts.nl/urineverlies-bij-vrouwen-incontinentie/ik-kan-mijn-plas-niet-goed-ophouden-bij-bijvoorbeeld-hoesten"
+      }
+    },
+    {
+      "id": "basiszorg-14",
+      "les": "basiszorg-plassen",
+      "vraag": "Welke klachten passen bij een blaasontsteking?",
+      "goed": "Vaak plassen met een branderig gevoel",
+      "fout": [
+        {
+          "tekst": "Zonder pijn één keer per dag veel plassen",
+          "waarom": "Dit is niet het bekende patroon."
+        },
+        {
+          "tekst": "Een droge hoest",
+          "waarom": "Dat hoort bij de luchtwegen."
+        },
+        {
+          "tekst": "Een dikke, pijnlijke kuit",
+          "waarom": "Dat kan passen bij trombose."
+        }
+      ],
+      "uitleg": "Er kan ook bloed in de plas zitten of pijn in de onderbuik zijn. Bij koorts of zieker worden: dezelfde dag contact met de arts.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb blaasontsteking (vrouw)",
+        "url": "https://www.thuisarts.nl/blaasontsteking-bij-vrouwen/ik-heb-blaasontsteking-vrouw"
+      }
+    },
+    {
+      "id": "basiszorg-15",
+      "les": "basiszorg-plassen",
+      "vraag": "Iemand moet heel nodig, maar er komt geen plas. De onderbuik doet pijn. Wat doe je?",
+      "goed": "Direct melden, dit heeft haast",
+      "fout": [
+        {
+          "tekst": "Afwachten tot morgen",
+          "waarom": "De blaas blijft zich vullen. Dit kan niet wachten."
+        },
+        {
+          "tekst": "Extra laten drinken",
+          "waarom": "Dan wordt de blaas nog voller."
+        },
+        {
+          "tekst": "Zeggen dat iemand hard moet persen",
+          "waarom": "Persen wordt juist afgeraden."
+        }
+      ],
+      "uitleg": "De blaas kan zich niet legen. Meestal is een katheter nodig om de plas te laten aflopen.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik kan opeens niet meer plassen (man)",
+        "url": "https://www.thuisarts.nl/problemen-met-plassen-bij-mannen/ik-kan-opeens-niet-meer-plassen-man"
+      }
+    },
+    {
+      "id": "basiszorg-16",
+      "les": "basiszorg-plassen",
+      "vraag": "Wat betekent nycturie?",
+      "goed": "'s Nachts wakker worden om te plassen",
+      "fout": [
+        {
+          "tekst": "Pijn bij het plassen",
+          "waarom": "Dat heet dysurie."
+        },
+        {
+          "tekst": "Bloed in de plas",
+          "waarom": "Dat heet hematurie."
+        },
+        {
+          "tekst": "Helemaal geen plas",
+          "waarom": "Dat heet anurie."
+        }
+      ],
+      "uitleg": "Nyct verwijst naar nacht, -urie naar plas.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Frequent or urgent urination",
+        "url": "https://medlineplus.gov/ency/article/003140.htm"
+      }
+    },
+    {
+      "id": "basiszorg-17",
+      "les": "basiszorg-plassen",
+      "vraag": "Plas is veel donkerder en minder dan normaal. Waar denk je het eerst aan?",
+      "goed": "Te weinig vocht",
+      "fout": [
+        {
+          "tekst": "Te veel gedronken",
+          "waarom": "Dan is plas juist licht van kleur."
+        },
+        {
+          "tekst": "Een te sterke bekkenbodem",
+          "waarom": "Die bepaalt de kleur niet."
+        },
+        {
+          "tekst": "Genoeg gegeten",
+          "waarom": "Dat verklaart het niet."
+        }
+      ],
+      "uitleg": "Bij te weinig vocht houden de nieren water vast. Meld het, want weinig plas kan ook op iets ernstigs wijzen.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Urine output - decreased",
+        "url": "https://medlineplus.gov/ency/article/003147.htm"
+      }
+    },
+    {
+      "id": "basiszorg-18",
+      "les": "basiszorg-vocht",
+      "vraag": "Vanaf welke lichaamstemperatuur spreek je bij kinderen en volwassenen van koorts?",
+      "goed": "38 graden of hoger",
+      "fout": [
+        {
+          "tekst": "36,5 graden of hoger",
+          "waarom": "Dat is een gewone temperatuur."
+        },
+        {
+          "tekst": "37 graden of hoger",
+          "waarom": "Dat is een gewone temperatuur."
+        },
+        {
+          "tekst": "40 graden of hoger",
+          "waarom": "Dan heeft iemand al ruim koorts."
+        }
+      ],
+      "uitleg": "Deze grens geldt voor de temperatuur gemeten via de anus. Andere meetmethoden en protocollen kunnen verschillen.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb koorts",
+        "url": "https://www.thuisarts.nl/koorts/ik-heb-koorts"
+      }
+    },
+    {
+      "id": "basiszorg-19",
+      "les": "basiszorg-vocht",
+      "vraag": "Hoe meet je de temperatuur het betrouwbaarst?",
+      "goed": "Via de anus",
+      "fout": [
+        {
+          "tekst": "Met een oorthermometer",
+          "waarom": "Die is minder betrouwbaar."
+        },
+        {
+          "tekst": "Met je hand op het voorhoofd",
+          "waarom": "Zo voel je warmte, maar meet je niets."
+        },
+        {
+          "tekst": "Door te vragen of iemand het warm heeft",
+          "waarom": "Een gevoel is geen meting."
+        }
+      ],
+      "uitleg": "Bij baby's jonger dan 3 maanden werkt alleen meten via de anus goed. Volg op je afdeling het protocol.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Mijn kind heeft koorts",
+        "url": "https://www.thuisarts.nl/kind-met-koorts/mijn-kind-heeft-koorts"
+      }
+    },
+    {
+      "id": "basiszorg-20",
+      "les": "basiszorg-vocht",
+      "vraag": "Wat is koorts meestal?",
+      "goed": "Een normale reactie op een infectie",
+      "fout": [
+        {
+          "tekst": "Een teken dat de hersenen beschadigd raken",
+          "waarom": "Koorts door een infectie is op zich niet schadelijk voor de hersenen."
+        },
+        {
+          "tekst": "Een gevolg van te veel slapen",
+          "waarom": "Slaap veroorzaakt geen koorts."
+        },
+        {
+          "tekst": "Een ziekte op zichzelf",
+          "waarom": "Het is een verschijnsel, geen ziekte."
+        }
+      ],
+      "uitleg": "Bij een hogere temperatuur kan het lichaam virussen en bacteriën beter bestrijden.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb koorts",
+        "url": "https://www.thuisarts.nl/koorts/ik-heb-koorts"
+      }
+    },
+    {
+      "id": "basiszorg-21",
+      "les": "basiszorg-vocht",
+      "vraag": "Waarom drogen ouderen sneller uit?",
+      "goed": "Ze voelen minder goed dat ze dorst hebben",
+      "fout": [
+        {
+          "tekst": "Ze zweten altijd meer dan kinderen",
+          "waarom": "Dat is niet de reden."
+        },
+        {
+          "tekst": "Hun lichaam heeft geen vocht nodig",
+          "waarom": "Iedereen heeft vocht nodig."
+        },
+        {
+          "tekst": "Hun nieren houden te veel water vast",
+          "waarom": "Nieren werken op hoge leeftijd juist vaak minder goed."
+        }
+      ],
+      "uitleg": "Ook vergeten te drinken en plaspillen spelen soms mee.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Hoe zorg ik dat ik niet uitdroog?",
+        "url": "https://www.thuisarts.nl/uitdrogen/hoe-zorg-ik-dat-ik-niet-uitdroog"
+      }
+    },
+    {
+      "id": "basiszorg-22",
+      "les": "basiszorg-vocht",
+      "vraag": "Welk teken past bij uitdroging?",
+      "goed": "Een droge mond en weinig plassen",
+      "fout": [
+        {
+          "tekst": "Veel lichte plas",
+          "waarom": "Dat past bij genoeg drinken."
+        },
+        {
+          "tekst": "Dikke enkels",
+          "waarom": "Dat past bij te veel vocht in de weefsels."
+        },
+        {
+          "tekst": "Snel zwaarder worden",
+          "waarom": "Bij uitdrogen word je eerder lichter."
+        }
+      ],
+      "uitleg": "Later kan iemand suf of verward worden of flauwvallen. Dan is direct hulp nodig.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Hoe zorg ik dat ik niet uitdroog?",
+        "url": "https://www.thuisarts.nl/uitdrogen/hoe-zorg-ik-dat-ik-niet-uitdroog"
+      }
+    },
+    {
+      "id": "basiszorg-23",
+      "les": "basiszorg-vocht",
+      "vraag": "Wanneer moet je juist oppassen met veel laten drinken?",
+      "goed": "Bij hartfalen of een nierziekte",
+      "fout": [
+        {
+          "tekst": "Bij koorts",
+          "waarom": "Dan is extra drinken meestal juist nodig."
+        },
+        {
+          "tekst": "Bij warm weer",
+          "waarom": "Ook dan is meer drinken nodig."
+        },
+        {
+          "tekst": "Bij diarree",
+          "waarom": "Dan verliest iemand veel vocht."
+        }
+      ],
+      "uitleg": "Bij hartfalen en nierziekte kan iemand vocht vasthouden. Vraag naar het drinkadvies van de arts.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Hoe zorg ik dat ik niet uitdroog?",
+        "url": "https://www.thuisarts.nl/uitdrogen/hoe-zorg-ik-dat-ik-niet-uitdroog"
+      }
+    },
+    {
+      "id": "basiszorg-24",
+      "les": "basiszorg-vocht",
+      "vraag": "Een oudere valt af en heeft weinig trek. Welke voeding helpt om spieren te behouden?",
+      "goed": "Eten met veel eiwit",
+      "fout": [
+        {
+          "tekst": "Alleen heldere soep",
+          "waarom": "Daar zit weinig eiwit en energie in."
+        },
+        {
+          "tekst": "Alleen thee en water",
+          "waarom": "Die geven vocht, maar geen eiwit."
+        },
+        {
+          "tekst": "Vooral light-producten",
+          "waarom": "Die geven juist weinig energie."
+        }
+      ],
+      "uitleg": "Denk aan ei, zuivel, vis, vlees, bonen en noten. Overleg met een diëtist als dat nodig is.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb weinig zin in eten en wil een goed gewicht houden",
+        "url": "https://www.thuisarts.nl/te-veel-afgevallen/ik-heb-weinig-zin-in-eten-en-wil-goed-gewicht-houden"
+      }
+    },
+    {
+      "id": "basiszorg-25",
+      "les": "basiszorg-vocht",
+      "vraag": "Wat helpt iemand die weinig zin heeft in eten?",
+      "goed": "Samen eten en het gezellig maken",
+      "fout": [
+        {
+          "tekst": "Alleen laten eten in stilte",
+          "waarom": "Samen eten helpt juist vaak beter."
+        },
+        {
+          "tekst": "Maaltijden overslaan",
+          "waarom": "Dan krijgt iemand nog minder binnen."
+        },
+        {
+          "tekst": "Alleen warme maaltijden met weinig vet",
+          "waarom": "Extra vet en eiwit zijn hier juist nuttig."
+        }
+      ],
+      "uitleg": "Vaste tijden, tussendoortjes en eten dat iemand lekker vindt, helpen ook.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb weinig zin in eten en wil een goed gewicht houden",
+        "url": "https://www.thuisarts.nl/te-veel-afgevallen/ik-heb-weinig-zin-in-eten-en-wil-goed-gewicht-houden"
+      }
+    },
+    {
+      "id": "basiszorg-26",
+      "les": "basiszorg-vocht",
+      "vraag": "Waarom vraag je iemand die ongewild afvalt om een week op te schrijven wat hij eet?",
+      "goed": "Dan zie je samen wat er beter kan",
+      "fout": [
+        {
+          "tekst": "Dan hoef je niet meer te wegen",
+          "waarom": "Wegen blijft nuttig."
+        },
+        {
+          "tekst": "Dan weet je zijn bloeddruk",
+          "waarom": "Daar zegt een eetlijst niets over."
+        },
+        {
+          "tekst": "Dan stopt het afvallen vanzelf",
+          "waarom": "De lijst is een hulpmiddel, geen behandeling."
+        }
+      ],
+      "uitleg": "Schrijf ook drankjes en tussendoortjes op, met tijdstip en hoeveelheid.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb weinig zin in eten en wil een goed gewicht houden",
+        "url": "https://www.thuisarts.nl/te-veel-afgevallen/ik-heb-weinig-zin-in-eten-en-wil-goed-gewicht-houden"
+      }
+    },
+    {
+      "id": "basiszorg-27",
+      "les": "basiszorg-vocht",
+      "vraag": "Waar heb je eiwit vooral voor nodig?",
+      "goed": "Voor bouwen en herstellen",
+      "fout": [
+        {
+          "tekst": "Alleen voor de smaak",
+          "waarom": "Eiwit is een onmisbare voedingsstof."
+        },
+        {
+          "tekst": "Voor het vervoer van lucht door de luchtpijp",
+          "waarom": "Dat doet de ademhaling."
+        },
+        {
+          "tekst": "Om plas donker te maken",
+          "waarom": "Dat heeft er niets mee te maken."
+        }
+      ],
+      "uitleg": "Je lichaam gebruikt eiwit voor spieren, huid, botten en afweer.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Dietary Proteins",
+        "url": "https://medlineplus.gov/dietaryproteins.html"
+      }
+    },
+    {
+      "id": "basiszorg-28",
+      "les": "basiszorg-vocht",
+      "vraag": "Welke voedingsstof levert per gram de meeste energie?",
+      "goed": "Vet",
+      "fout": [
+        {
+          "tekst": "Eiwit",
+          "waarom": "Vet levert ongeveer twee keer zoveel calorieën per gram."
+        },
+        {
+          "tekst": "Koolhydraten",
+          "waarom": "Ook die leveren per gram ongeveer de helft van vet."
+        },
+        {
+          "tekst": "Water",
+          "waarom": "Water levert geen energie."
+        }
+      ],
+      "uitleg": "Daarom kan wat extra vet helpen als iemand ongewild afvalt.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "MedlinePlus: Dietary Fats",
+        "url": "https://medlineplus.gov/dietaryfats.html"
+      }
+    },
+    {
+      "id": "basiszorg-29",
+      "les": "basiszorg-huid",
+      "vraag": "Op welke plek ontstaat makkelijk een drukplek?",
+      "goed": "Op de stuit",
+      "fout": [
+        {
+          "tekst": "Op de buik",
+          "waarom": "Daar zit zacht weefsel en lig je meestal niet op."
+        },
+        {
+          "tekst": "Op de bovenlip",
+          "waarom": "Daar komt bij liggen geen druk op."
+        },
+        {
+          "tekst": "In de handpalm",
+          "waarom": "Daar rust het lichaam niet op."
+        }
+      ],
+      "uitleg": "Drukplekken ontstaan waar bot dicht onder de huid zit: stuit, hielen, heupen, enkels, ellebogen.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik zorg voor iemand met een drukplek",
+        "url": "https://www.thuisarts.nl/drukplek/ik-zorg-voor-iemand-met-drukplek"
+      }
+    },
+    {
+      "id": "basiszorg-30",
+      "les": "basiszorg-vocht",
+      "vraag": "Je helpt iemand die al dagen diarree heeft. Waar let je extra op?",
+      "goed": "Op drinken en plassen",
+      "fout": [
+        {
+          "tekst": "Op de lengte van de nagels",
+          "waarom": "Nagelzorg is nuttig, maar heeft nu geen haast."
+        },
+        {
+          "tekst": "Op de kleur van de ogen",
+          "waarom": "Dat zegt hier niets."
+        },
+        {
+          "tekst": "Op het aantal bezoekers",
+          "waarom": "Dat zegt niets over vochtverlies."
+        }
+      ],
+      "uitleg": "Bij diarree verliest iemand veel vocht. Weinig plassen, een droge mond of sufheid passen bij uitdroging.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Hoe zorg ik dat ik niet uitdroog?",
+        "url": "https://www.thuisarts.nl/uitdrogen/hoe-zorg-ik-dat-ik-niet-uitdroog"
+      }
+    },
+    {
+      "id": "basiszorg-31",
+      "les": "basiszorg-vocht",
+      "vraag": "Iemand met koorts wil in bed onder drie dekens. Wat klopt?",
+      "goed": "Het lichaam moet warmte kwijt kunnen",
+      "fout": [
+        {
+          "tekst": "Hoe warmer, hoe sneller de koorts weg is",
+          "waarom": "Extra inpakken helpt niet tegen de koorts."
+        },
+        {
+          "tekst": "Drinken is dan niet meer nodig",
+          "waarom": "Bij koorts is genoeg drinken juist belangrijk."
+        },
+        {
+          "tekst": "Iemand moet verplicht in bed blijven",
+          "waarom": "Meer rust is goed, maar in bed blijven hoeft niet."
+        }
+      ],
+      "uitleg": "Zweten koelt het lichaam af. Bij koude rillingen kan iemand het tijdelijk wel heel koud hebben.",
+      "status": "concept",
+      "controledatum": "2026-12-30",
+      "bron": {
+        "naam": "Thuisarts.nl: Ik heb koorts",
+        "url": "https://www.thuisarts.nl/koorts/ik-heb-koorts"
+      }
+    }
+  ]
+}
